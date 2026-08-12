@@ -4,6 +4,10 @@ A public, independent index and archive of German-language FIGU and BEAM source 
 
 **Deutsch:** Dieses Repository sammelt auffindbare Originalquellen von FIGU und dem BEAM-Portal: Weblinks, RSS-Feeds, Metadaten, Prüfsummen und die aktuell archivierte Sammlung direkt verlinkter PDFs. Es ist kein offizielles FIGU- oder BEAM-Projekt.
 
+![Screenshot der lokalen FIGU/BEAM-Suche](docs/streamlit-search-ui.png)
+
+Die lokale Streamlit-Oberfläche durchsucht den SQLite-FTS5-Index seitenweise und bietet Ordnerfilter, Trefferbegrenzung sowie direkten Zugriff auf lokale PDFs und Originalquellen.
+
 ## Contents
 
 - `catalog/sources.csv` - curated source pages and feeds
@@ -98,3 +102,5 @@ The batch command scans every URL in `catalog/sources.csv`, downloads direct PDF
 ## Search terms
 
 `FIGU`, `BEAM`, `Billy Eduard Albert Meier`, `Billy Meier`, `German sources`, `deutsche Texte`, `Originalquellen`, `PDF archive`, `source archive`.
+
+O
