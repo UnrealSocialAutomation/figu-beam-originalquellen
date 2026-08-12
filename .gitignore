@@ -12,3 +12,7 @@ __pycache__/
 
 # Local reports
 reports/
+
+# Generated local search index
+catalog/search-index.sqlite3
+catalog/search-index.sqlite3-*

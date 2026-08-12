@@ -20,6 +20,7 @@ A public, independent index and archive of German-language FIGU and BEAM source 
 - [Contribution guide](CONTRIBUTING.md)
 - [Content and rights notice](CONTENT-LICENSE.md)
 - [FIGU/BEAM source notes](docs/source-notes.md)
+- [Search workflows](docs/search-workflows.md)
 
 ## Scope
 
@@ -68,6 +69,19 @@ flowchart TD
 Files are preserved for source discovery and research. Downloadability from a website does **not** by itself grant permission to redistribute a file in another repository. The repository therefore records the original URL and rights status for every document. Do not assume that the MIT license for the helper scripts applies to the PDFs or to third-party text.
 
 Before enabling public distribution, verify the rights for the specific PDF collection with the rights holder. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md) and [NOTICE.md](NOTICE.md).
+
+## Search Options
+
+Choose the search variant that fits your workflow:
+
+- **Fast discovery:** `rga -i -n "frieden" documents/`
+- **Page-aware search:** `python scripts/search_pdfs.py "frieden" documents/`
+- **Repeated searches:** `python scripts/build_search_index.py` followed by `python scripts/search_text_index.py frieden`
+- **Scanned PDFs:** add `--ocr` to the page-aware search or index build after installing Tesseract
+- **Small local UI:** install `requirements-search.txt`, build the index, then run `streamlit run app.py`
+
+See [Search workflows](docs/search-workflows.md) for setup, trade-offs, JSON
+output, OCR, and quote-review guidance.
 
 ## Updating the catalog
 
