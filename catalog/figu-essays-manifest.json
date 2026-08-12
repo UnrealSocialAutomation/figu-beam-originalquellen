@@ -1,0 +1,85 @@
+{
+  "page_url": "https://www.figu.org/artikel-und-essays",
+  "fetched_at": "2026-08-12T09:00:18.856613+00:00",
+  "local_directory": "documents/figu-essays",
+  "pdf_count": 11,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/bevoelkerungswachstum_schweiz.pdf",
+      "filename": "bevoelkerungswachstum_schweiz.pdf",
+      "status": "skipped_existing",
+      "bytes": 451253,
+      "sha256": "1f72c0a5fd3bc50f8236d9ec14af1a53fd40f4d901b04ff30654f9ad4cd6d303"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/billymeiercase_true_or_hoax_.pdf",
+      "filename": "billymeiercase_true_or_hoax_.pdf",
+      "status": "skipped_existing",
+      "bytes": 7485315,
+      "sha256": "0fbed287424096585233b0fd5ddade435ae68ec0b9c6ed2853ce7e5a3f4c1c3a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/friedensmeditation_20201115.pdf",
+      "filename": "friedensmeditation_20201115.pdf",
+      "status": "skipped_existing",
+      "bytes": 173715,
+      "sha256": "423b1851e94ee2f9e32473f6e4f58436db2e894be12355e62aedee2bf8208625"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/logische_fragen_fragen.pdf",
+      "filename": "logische_fragen_fragen.pdf",
+      "status": "skipped_existing",
+      "bytes": 8177483,
+      "sha256": "86938e9f8d3fcfa756d81793a0519e669bf495c970b7fe53dbef8c73d64795a1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/peacemeditation_20201115.pdf",
+      "filename": "peacemeditation_20201115.pdf",
+      "status": "skipped_existing",
+      "bytes": 311935,
+      "sha256": "f67daf5824819191c8913e85551965cdf17b8446abf11fc747fced6899f6dc62"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/photo-index_bmf_bmc.pdf",
+      "filename": "photo-index_bmf_bmc.pdf",
+      "status": "skipped_existing",
+      "bytes": 2036498,
+      "sha256": "1276681d857fb4784d2840d2415311a42872ba1049b06b680a441882edf187d4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/was_in_der_welt_auch_geschieht.pdf",
+      "filename": "was_in_der_welt_auch_geschieht.pdf",
+      "status": "skipped_existing",
+      "bytes": 96353,
+      "sha256": "061577f59bdb861a3f8f1b40a9a3834385419d9be11580a7af8a2d10dd33af4d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/wat_er_ook_gebeurt_in_de_wereld.pdf",
+      "filename": "wat_er_ook_gebeurt_in_de_wereld.pdf",
+      "status": "skipped_existing",
+      "bytes": 70242,
+      "sha256": "51a8e2fd52452f04c9be36e7f10ddb5cba318b8f22081c994bacb1ed8880e97c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_artikelundessays/whatever_happens_in_the_world.pdf",
+      "filename": "whatever_happens_in_the_world.pdf",
+      "status": "skipped_existing",
+      "bytes": 78586,
+      "sha256": "e263a907a6fee6c6de3cc7d32c1b3be7ea92ef38bd1bc95e0d672ed576541024"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

@@ -1,0 +1,1268 @@
+{
+  "page_url": "https://www.figu.org/figu-kontaktberichte",
+  "fetched_at": "2026-08-12T09:00:19.642102+00:00",
+  "local_directory": "documents/figu-contact-reports",
+  "pdf_count": 180,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_934.pdf",
+      "filename": "figu_kontaktbericht_934.pdf",
+      "status": "skipped_existing",
+      "bytes": 1136049,
+      "sha256": "8fb59b9c7a05b66f3d5fd23aed78b077f6b1cbb802eef440f381f5cdf55a3c47"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_933.pdf",
+      "filename": "figu_kontaktbericht_933.pdf",
+      "status": "skipped_existing",
+      "bytes": 1010951,
+      "sha256": "fd39c4a4bcdd1256d7e052d72fcac5d0d6fdc80973e2fbe27bb108fc90f37a2f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_932.pdf",
+      "filename": "figu_kontaktbericht_932.pdf",
+      "status": "skipped_existing",
+      "bytes": 771987,
+      "sha256": "f4d0d3e38f4ad0f8d00a40e93e2a5dad0b1ab62a3f9b1d90917ff4d5e41726a0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_931.pdf",
+      "filename": "figu_kontaktbericht_931.pdf",
+      "status": "skipped_existing",
+      "bytes": 754379,
+      "sha256": "cfc10c66df0d8cf57a9aa7f3cc3200e8590cdadd4d909f3bee0191adcd0577e1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_930.pdf",
+      "filename": "figu_kontaktbericht_930.pdf",
+      "status": "skipped_existing",
+      "bytes": 696501,
+      "sha256": "4177ccff296d88d3eee6e68d78f4440b6985e63bb3338b4ec70e0b3af4534936"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_929.pdf",
+      "filename": "figu_kontaktbericht_929.pdf",
+      "status": "skipped_existing",
+      "bytes": 950068,
+      "sha256": "6c570ca88dd830feefdd82be4a09db15526479cacd1e67e694061967f06c8964"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_928.pdf",
+      "filename": "figu_kontaktbericht_928.pdf",
+      "status": "skipped_existing",
+      "bytes": 796471,
+      "sha256": "3ce2f9eff7e235c95faae2a1e07119f80b3823e4ed23d2e8922287d3e70653b5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_927.pdf",
+      "filename": "figu_kontaktbericht_927.pdf",
+      "status": "skipped_existing",
+      "bytes": 810996,
+      "sha256": "0b139b0dffb2b8bfa2f363e59446a7b45b2378bb4557e2093438292bda7c7acf"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_926.pdf",
+      "filename": "figu_kontaktbericht_926.pdf",
+      "status": "skipped_existing",
+      "bytes": 874752,
+      "sha256": "7ac864b3ecbfb671598d0c99573a318494ef0f4de4b9560bd21b12c8dc37a6ef"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_925.pdf",
+      "filename": "figu_kontaktbericht_925.pdf",
+      "status": "skipped_existing",
+      "bytes": 3916285,
+      "sha256": "a35567cebde25e2c9a6c0f7ab5d27a952e6ffab212aedde135dea4d5332cdf8f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_924.pdf",
+      "filename": "figu_kontaktbericht_924.pdf",
+      "status": "skipped_existing",
+      "bytes": 1156449,
+      "sha256": "5199f7035b776999f3219e45c33641dfe6d6ca15ec53fe54bbd776780d740621"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_923.pdf",
+      "filename": "figu_kontaktbericht_923.pdf",
+      "status": "skipped_existing",
+      "bytes": 774185,
+      "sha256": "290ccc48b2eb166c7778052820a45da4e1482e0b3336fcb70afbc14d99aeb5cd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_922.pdf",
+      "filename": "figu_kontaktbericht_922.pdf",
+      "status": "skipped_existing",
+      "bytes": 813386,
+      "sha256": "334c5e204ab55e586b4d7f40688894e289c0c8c8ac431f19d4f4331fad9a32c6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_921.pdf",
+      "filename": "figu_kontaktbericht_921.pdf",
+      "status": "skipped_existing",
+      "bytes": 2356993,
+      "sha256": "3e3528a2fef3df085536be8a7a704423d1e41bea95563f2089a2080e88d7b0cb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_920.pdf",
+      "filename": "figu_kontaktbericht_920.pdf",
+      "status": "skipped_existing",
+      "bytes": 2064862,
+      "sha256": "75f7d7ee9306486618858d0516818c4b7ffe0c29b04809765c4699282dc5335d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_919.pdf",
+      "filename": "figu_kontaktbericht_919.pdf",
+      "status": "skipped_existing",
+      "bytes": 891166,
+      "sha256": "1529463aa11b0a9310f88f22af020c99888cf9e7c73e2266f56628c9009aae38"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_918.pdf",
+      "filename": "figu_kontaktbericht_918.pdf",
+      "status": "skipped_existing",
+      "bytes": 1011302,
+      "sha256": "cb7dea5bca5092cabb7c293b19230bc4cc31239a8103009465b111388bedac32"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_917.pdf",
+      "filename": "figu_kontaktbericht_917.pdf",
+      "status": "skipped_existing",
+      "bytes": 2577321,
+      "sha256": "0462d9606530af5271d6d7193759deec4ab0db82e165cf4e7b18431c57ed2f31"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_916.pdf",
+      "filename": "figu_kontaktbericht_916.pdf",
+      "status": "skipped_existing",
+      "bytes": 1317131,
+      "sha256": "17e71b72a4dcd1b99e1c43debac436bea7fb9c2f4fec6949a3a3947b62441219"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_915.pdf",
+      "filename": "figu_kontaktbericht_915.pdf",
+      "status": "skipped_existing",
+      "bytes": 2936186,
+      "sha256": "487bfd2545aaaab10256c0e9281fcd8d2256d246435fe4ecd81b0bc7ee6a4a54"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_914.pdf",
+      "filename": "figu_kontaktbericht_914.pdf",
+      "status": "skipped_existing",
+      "bytes": 605887,
+      "sha256": "e36573d5cd51ae87cd369ad4a6e998cf0b54ff2778af54e2e1067528aa44a6d9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_913.pdf",
+      "filename": "figu_kontaktbericht_913.pdf",
+      "status": "skipped_existing",
+      "bytes": 2745747,
+      "sha256": "6ec921e028cec6ac9b568bc8f4f7d10be37ec7d61816007d4ceb8a26d5779722"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_912.pdf",
+      "filename": "figu_kontaktbericht_912.pdf",
+      "status": "skipped_existing",
+      "bytes": 1249276,
+      "sha256": "81ab0402769894e6865e6536e8cd2a4f29d0df0f0a7119f8d239a460641325a3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_911.pdf",
+      "filename": "figu_kontaktbericht_911.pdf",
+      "status": "skipped_existing",
+      "bytes": 3396507,
+      "sha256": "e6f9ba5cec9ffaa1ba2ecc87960463d2ce76cd3b6ce4805276dce32b071b0dd6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_910.pdf",
+      "filename": "figu_kontaktbericht_910.pdf",
+      "status": "skipped_existing",
+      "bytes": 1280072,
+      "sha256": "d8ab51503a1c9d29059c03b0de659df827113381f5a69f5372fa1eed8cbc9d4c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_909.pdf",
+      "filename": "figu_kontaktbericht_909.pdf",
+      "status": "skipped_existing",
+      "bytes": 2769337,
+      "sha256": "0fd38ae62603488f3aee7b1ff8648c0ca29f028425e555977811590b84773429"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_908.pdf",
+      "filename": "figu_kontaktbericht_908.pdf",
+      "status": "skipped_existing",
+      "bytes": 806050,
+      "sha256": "22f1297e8e6936e52f667b4475e312be67aad1553ad873c27309afce189afe8d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_907.pdf",
+      "filename": "figu_kontaktbericht_907.pdf",
+      "status": "skipped_existing",
+      "bytes": 1004581,
+      "sha256": "4773ff83e0e8406b8eb1e4c0b32a2e98a66f1115233439e5ae0e0c08bf41d48c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_906.pdf",
+      "filename": "figu_kontaktbericht_906.pdf",
+      "status": "skipped_existing",
+      "bytes": 636934,
+      "sha256": "c38d5c7be50d5c9b3f9a2beae31ff797d3c181e14885b421eaba3af5c910eb88"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_905.pdf",
+      "filename": "figu_kontaktbericht_905.pdf",
+      "status": "skipped_existing",
+      "bytes": 1450297,
+      "sha256": "d56f1761e258f4ff165d7e97828d5433c3d78c4e385ed7fbfd8a61a0aa2ff8bb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_904.pdf",
+      "filename": "figu_kontaktbericht_904.pdf",
+      "status": "skipped_existing",
+      "bytes": 1312311,
+      "sha256": "9a854516ca990042ce84bde6d47e142b8abe4f3854735deb2de724f951100ef4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_903.pdf",
+      "filename": "figu_kontaktbericht_903.pdf",
+      "status": "skipped_existing",
+      "bytes": 641858,
+      "sha256": "739af114a54cb63b4df8012005134c9139a086ec3b38316e9dfb6c8d0615b745"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_902.pdf",
+      "filename": "figu_kontaktbericht_902.pdf",
+      "status": "skipped_existing",
+      "bytes": 2258115,
+      "sha256": "91d7137ab8c71605d2e38529f67ea2db7da7d507229033adffc6670c2ab75660"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_901.pdf",
+      "filename": "figu_kontaktbericht_901.pdf",
+      "status": "skipped_existing",
+      "bytes": 875904,
+      "sha256": "eaa8df4c8437ee4f734b92df06a0020f31bec1906ad7d145a994e76edeed6896"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_900.pdf",
+      "filename": "figu_kontaktbericht_900.pdf",
+      "status": "skipped_existing",
+      "bytes": 1068318,
+      "sha256": "c5b1d046d1051da3a3062cab58b01e21ca9552ee956dd4536498b80e07f4861c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_899.pdf",
+      "filename": "figu_kontaktbericht_899.pdf",
+      "status": "skipped_existing",
+      "bytes": 626440,
+      "sha256": "65236adb161e286c9d58de826da1da87cc08cb4c7596ecfeca34f64f6177a1ba"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_898.pdf",
+      "filename": "figu_kontaktbericht_898.pdf",
+      "status": "skipped_existing",
+      "bytes": 750261,
+      "sha256": "468bcb26f37e9ae25a123117b1cb36c050cd30cc4487ed0db68c2aa76542bbc0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_897.pdf",
+      "filename": "figu_kontaktbericht_897.pdf",
+      "status": "skipped_existing",
+      "bytes": 644021,
+      "sha256": "9c73567a09bf04a9bde230d53e1dd259f25422d07862ed69e6c114df84dd2837"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_896.pdf",
+      "filename": "figu_kontaktbericht_896.pdf",
+      "status": "skipped_existing",
+      "bytes": 2037921,
+      "sha256": "8931a11eae9716e9378b2d4ddb1819d0225cfce30743b818b5d3a8a0eaf5ba1a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_895.pdf",
+      "filename": "figu_kontaktbericht_895.pdf",
+      "status": "skipped_existing",
+      "bytes": 1441863,
+      "sha256": "8e085205021b03c0df451558b006f1d7baf2906fd19da1710b57a03c18c1949b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_894.pdf",
+      "filename": "figu_kontaktbericht_894.pdf",
+      "status": "skipped_existing",
+      "bytes": 349764,
+      "sha256": "66c2fb4fd3f9614dd78adf3900e7ab9d6bf3b93a634887dee26ad9ffae3e30ec"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_893.pdf",
+      "filename": "figu_kontaktbericht_893.pdf",
+      "status": "skipped_existing",
+      "bytes": 419557,
+      "sha256": "73e79bdfa2dc09f1c12af4828c88b04269b4f4a089e9e3414fa16b34a64ce2a1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_892.pdf",
+      "filename": "figu_kontaktbericht_892.pdf",
+      "status": "skipped_existing",
+      "bytes": 411272,
+      "sha256": "553a0889ef6af4601c172dbed252d178eb787ef93b7f07488260d18a56a3b3a0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_891_.pdf",
+      "filename": "figu_kontaktbericht_891_.pdf",
+      "status": "skipped_existing",
+      "bytes": 296099,
+      "sha256": "84610cdee795fe8cf4a31c703f23b96d266b4732c923dcbb8c93a9eb70b3f7ee"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_890.pdf",
+      "filename": "figu_kontaktbericht_890.pdf",
+      "status": "skipped_existing",
+      "bytes": 330778,
+      "sha256": "78235deadd4017037182fefeb892a6bbdd10020b136c95ca6f4069e13e983b07"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_889.pdf",
+      "filename": "figu_kontaktbericht_889.pdf",
+      "status": "skipped_existing",
+      "bytes": 330749,
+      "sha256": "8da4fef14929db98411bb6a43bf66597ce48107e51e2015cdd67dacd15641b4f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_888.pdf",
+      "filename": "figu_kontaktbericht_888.pdf",
+      "status": "skipped_existing",
+      "bytes": 3759149,
+      "sha256": "250ac555eff827369694d4e38df1b8111a76739c3bfc68b5fa0896864780fa60"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_887.pdf",
+      "filename": "figu_kontaktbericht_887.pdf",
+      "status": "skipped_existing",
+      "bytes": 522915,
+      "sha256": "959f3c7b94e9e7373525bb563416c0d4412c1be54b91e9159b0d7bbfa251c0ef"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_886.pdf",
+      "filename": "figu_kontaktbericht_886.pdf",
+      "status": "skipped_existing",
+      "bytes": 980310,
+      "sha256": "a5668fdc79b55bd9a79f217682d87817be13eef564b82fd817c9e9d06cb9a7e7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_885.pdf",
+      "filename": "figu_kontaktbericht_885.pdf",
+      "status": "skipped_existing",
+      "bytes": 913505,
+      "sha256": "50b891799768bb25cde6936a829fc7f079c4b9ad99746b5a0da88bfcb3fe0df5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_884.pdf",
+      "filename": "figu_kontaktbericht_884.pdf",
+      "status": "skipped_existing",
+      "bytes": 217797,
+      "sha256": "2141b6315e2b32ea50c7b01b5f6d293cf6d7cb4f69e88e195dd4e35d5635d523"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_883.pdf",
+      "filename": "figu_kontaktbericht_883.pdf",
+      "status": "skipped_existing",
+      "bytes": 375637,
+      "sha256": "26d68b8d763dcbeb059c2bbc909cd49acd5859fc19d19ff02dd438b90209df01"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_882.pdf",
+      "filename": "figu_kontaktbericht_882.pdf",
+      "status": "skipped_existing",
+      "bytes": 2884116,
+      "sha256": "fb514c8b6578d1dadcc35f192505642e73ae8b5e027b5386146a447435da49ae"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_881.pdf",
+      "filename": "figu_kontaktbericht_881.pdf",
+      "status": "skipped_existing",
+      "bytes": 1894267,
+      "sha256": "9e07c5a030676d3cf605f0e40449cc5919e2c893c3c44cdaf68b1c86978c3b53"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_880.pdf",
+      "filename": "figu_kontaktbericht_880.pdf",
+      "status": "skipped_existing",
+      "bytes": 1343221,
+      "sha256": "3560cabff73de1f50d61b1b5e935f0f305a8e76f9ca75a6d09ddd278172f78cf"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_879.pdf",
+      "filename": "figu_kontaktbericht_879.pdf",
+      "status": "skipped_existing",
+      "bytes": 1873305,
+      "sha256": "f710b888e529dbb80a4c26590e53b247306365d697c7b749fb2bdd8aab54e341"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_878.pdf",
+      "filename": "figu_kontaktbericht_878.pdf",
+      "status": "skipped_existing",
+      "bytes": 983112,
+      "sha256": "e5856270665afc69441059c0ea4ea0f8b2671174f8ce92f1d73deb71e949fc05"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_877.pdf",
+      "filename": "figu_kontaktbericht_877.pdf",
+      "status": "skipped_existing",
+      "bytes": 1860711,
+      "sha256": "d37298e3d6d3049aef7d8822d05f805b1e24cd835597a0c0308dc95a3672f99f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_876.pdf",
+      "filename": "figu_kontaktbericht_876.pdf",
+      "status": "skipped_existing",
+      "bytes": 1034673,
+      "sha256": "998b73e451f56a3724793ea7515a0ace99f7623b2a972ecf0acf5658eacd87c8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_875.pdf",
+      "filename": "figu_kontaktbericht_875.pdf",
+      "status": "skipped_existing",
+      "bytes": 1500353,
+      "sha256": "bba4a251d1fd3079926e6373f392f2a46a352aa97494e244c7772108a049606f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_874.pdf",
+      "filename": "figu_kontaktbericht_874.pdf",
+      "status": "skipped_existing",
+      "bytes": 889773,
+      "sha256": "dff0b85567a6a126b8352f22d8ff975c5421b7dfa6d7332aca18728eaf02e802"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_873.pdf",
+      "filename": "figu_kontaktbericht_873.pdf",
+      "status": "skipped_existing",
+      "bytes": 1655077,
+      "sha256": "b8885f4e314ac639fb6a71ccac1e27ac7c4622344601348eeb6c2d8af402c4ee"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_872.pdf",
+      "filename": "figu_kontaktbericht_872.pdf",
+      "status": "skipped_existing",
+      "bytes": 413337,
+      "sha256": "46da49c4a72e301b2c88f846f67fcff2d489991fe9e99c59cf6a2c7ab6dababf"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_871.pdf",
+      "filename": "figu_kontaktbericht_871.pdf",
+      "status": "skipped_existing",
+      "bytes": 1783463,
+      "sha256": "ed18d65f4fd5ef2dc00f24fc90fcbb5c4fb815bf44ec580fdaa2d5a96200856b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_870.pdf",
+      "filename": "figu_kontaktbericht_870.pdf",
+      "status": "skipped_existing",
+      "bytes": 1531474,
+      "sha256": "4360f53f8a5c0a96fed75ee2ff4b53b4012e592017c70a6d7805cda8d3d6070a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_869.pdf",
+      "filename": "figu_kontaktbericht_869.pdf",
+      "status": "skipped_existing",
+      "bytes": 433163,
+      "sha256": "71a90491669c209ae2ef8715b67def17cb1ceabf64f930f7430b107440bbcdd0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_868.pdf",
+      "filename": "figu_kontaktbericht_868.pdf",
+      "status": "skipped_existing",
+      "bytes": 1355984,
+      "sha256": "25e9cca5723abba5f2db38ec9e755dd516601747e1f332f2630c4542b4cdcb2b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_867.pdf",
+      "filename": "figu_kontaktbericht_867.pdf",
+      "status": "skipped_existing",
+      "bytes": 422890,
+      "sha256": "5c54084a2271c1ebe552c0a39a777b5ddf4fcb47475e8d335ebf50bae6fbcbfb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_866.pdf",
+      "filename": "figu_kontaktbericht_866.pdf",
+      "status": "skipped_existing",
+      "bytes": 487699,
+      "sha256": "6e8cf28bd51d7f7418cd4bbed0d91ff42c2086001bf3d7e3cd497f6e81c9908a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_865.pdf",
+      "filename": "figu_kontaktbericht_865.pdf",
+      "status": "skipped_existing",
+      "bytes": 866583,
+      "sha256": "18eec2d51e0ce7f8d865fce2792083575833742356cf7d9af355de036e4221c6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_864.pdf",
+      "filename": "figu_kontaktbericht_864.pdf",
+      "status": "skipped_existing",
+      "bytes": 518819,
+      "sha256": "16fc4aae3a399d279da4defcc70f50ea3d061d3d57059948f68bc99b5f24c30e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_863.pdf",
+      "filename": "figu_kontaktbericht_863.pdf",
+      "status": "skipped_existing",
+      "bytes": 500278,
+      "sha256": "d0c0fd81573876e41c143296d1a3310cd98204f4d162f0199040440cee1c22d7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_862.pdf",
+      "filename": "figu_kontaktbericht_862.pdf",
+      "status": "skipped_existing",
+      "bytes": 2626258,
+      "sha256": "416c1dc76eade1acae96033cea7683ae56e1c42fa672ab99709912f884da6863"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_861.pdf",
+      "filename": "figu_kontaktbericht_861.pdf",
+      "status": "skipped_existing",
+      "bytes": 264306,
+      "sha256": "860dcb68a07b4a913f8c3ebfa36b22d6f25f43ab7fe7d2ece8d3533a9d751811"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_860.pdf",
+      "filename": "figu_kontaktbericht_860.pdf",
+      "status": "skipped_existing",
+      "bytes": 338316,
+      "sha256": "ad1b33cb189a3048ebd0eaffcabc2c521bc34ba4119d2953f89fee4bcebfdbcd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_859.pdf",
+      "filename": "figu_kontaktbericht_859.pdf",
+      "status": "skipped_existing",
+      "bytes": 66153,
+      "sha256": "da8749e65ee67c21ba5431e8cd8b581cf5078ff54d423da527e53af82ac10413"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_858.pdf",
+      "filename": "figu_kontaktbericht_858.pdf",
+      "status": "skipped_existing",
+      "bytes": 2823940,
+      "sha256": "5ba7fb7db79aa38298e2b1a3412c63b8fb1c4be0408cf2807785300eddd07f4a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_857.pdf",
+      "filename": "figu_kontaktbericht_857.pdf",
+      "status": "skipped_existing",
+      "bytes": 325515,
+      "sha256": "ef8fa1c72431a0a2c8775705005efe6f184c56921ece2e8ea4981bcb620c95f4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_856.pdf",
+      "filename": "figu_kontaktbericht_856.pdf",
+      "status": "skipped_existing",
+      "bytes": 662753,
+      "sha256": "e007677f63f01e87a425c6173cfd10831a453fb46ca03292183a48998c559d37"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_855.pdf",
+      "filename": "figu_kontaktbericht_855.pdf",
+      "status": "skipped_existing",
+      "bytes": 181043,
+      "sha256": "8fd165b2522bfe6e66f004544e83d74fe6581c63b80ebabeea4703c4f11039ab"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_854.pdf",
+      "filename": "figu_kontaktbericht_854.pdf",
+      "status": "skipped_existing",
+      "bytes": 317976,
+      "sha256": "49f183d0cb5dac41893b78697faad75464148fd5ecacf384dcd9f945d58c21ae"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_853.pdf",
+      "filename": "figu_kontaktbericht_853.pdf",
+      "status": "skipped_existing",
+      "bytes": 3745104,
+      "sha256": "a4cd6a3a57704c85a83e79e04d0a12df64613c10d668d5631a33fcf88aa8b148"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_852.pdf",
+      "filename": "figu_kontaktbericht_852.pdf",
+      "status": "skipped_existing",
+      "bytes": 437342,
+      "sha256": "de77223af7d5384f2f8b5476bf5503614ecfc57bf486a58522597f35058ad5c5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_851.pdf",
+      "filename": "figu_kontaktbericht_851.pdf",
+      "status": "skipped_existing",
+      "bytes": 709963,
+      "sha256": "d45be291539087c4b45be8abd4255238ff3bc76d5519befc30e787a90dd36dbe"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_850.pdf",
+      "filename": "figu_kontaktbericht_850.pdf",
+      "status": "skipped_existing",
+      "bytes": 1701231,
+      "sha256": "63a37f0dcd092df0e37623fb3d6225e03b5b52db735a48f931a49b7d3e9b4a06"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_849.pdf",
+      "filename": "figu_kontaktbericht_849.pdf",
+      "status": "skipped_existing",
+      "bytes": 463007,
+      "sha256": "f3b46d167fcb8e9274c35f8f7ed9b337c09e7bfec3d615c28ee7ff05bc3fb084"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_848.pdf",
+      "filename": "figu_kontaktbericht_848.pdf",
+      "status": "skipped_existing",
+      "bytes": 1364852,
+      "sha256": "8c0d63c5c2db42a22b7e3fbca0fb541e7eb41430b919d6194e8e964e76aab295"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_847.pdf",
+      "filename": "figu_kontaktbericht_847.pdf",
+      "status": "skipped_existing",
+      "bytes": 382309,
+      "sha256": "870158510aa9c4b37dda1b15d0a6a4b89601c2f1aacc9d750f95b02c229dc9e7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_846.pdf",
+      "filename": "figu_kontaktbericht_846.pdf",
+      "status": "skipped_existing",
+      "bytes": 417875,
+      "sha256": "5b52857a0c01c4599e41f0062d02810ef304b5bd4fbb6c367005c0e3603ea7d4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_845.pdf",
+      "filename": "figu_kontaktbericht_845.pdf",
+      "status": "skipped_existing",
+      "bytes": 411924,
+      "sha256": "76d37fc6c5eda0124c3b2f360efc47d5b4deb9f17e7e1eebcc8ce043317ad87e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_844.pdf",
+      "filename": "figu_kontaktbericht_844.pdf",
+      "status": "skipped_existing",
+      "bytes": 898712,
+      "sha256": "f295b3fe980fd0df4bb4855211610c66eefe87bfa979e1170c90a62226953c50"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_843.pdf",
+      "filename": "figu_kontaktbericht_843.pdf",
+      "status": "skipped_existing",
+      "bytes": 495829,
+      "sha256": "24d96a3e81feeecd4a4830dc11affb96e48b5abf1feef2c43dcd5aa3212d717e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_842.pdf",
+      "filename": "figu_kontaktbericht_842.pdf",
+      "status": "skipped_existing",
+      "bytes": 376118,
+      "sha256": "e4ac64c5d9eec7a2c48cfe540d73b04eba6fdc9525fc882ed840dfd38231829a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_841.pdf",
+      "filename": "figu_kontaktbericht_841.pdf",
+      "status": "skipped_existing",
+      "bytes": 377598,
+      "sha256": "e1cf1a76aab5fc63cf1f76f6033ab3dcbf02390b8e8a5ed98ae4dc8fa6f62be8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_840.pdf",
+      "filename": "figu_kontaktbericht_840.pdf",
+      "status": "skipped_existing",
+      "bytes": 361548,
+      "sha256": "f1ed0f39ec2b2eb4eae3c4b4e4355be84f5464b96066f39f7a171cd0b0ee3062"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_839.pdf",
+      "filename": "figu_kontaktbericht_839.pdf",
+      "status": "skipped_existing",
+      "bytes": 2730599,
+      "sha256": "f920d8c2ad446c09436e93cc801a9634dc26c026d64c9bd38aa1e8212ec84b0e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_838.pdf",
+      "filename": "figu_kontaktbericht_838.pdf",
+      "status": "skipped_existing",
+      "bytes": 488029,
+      "sha256": "bfde9a0022307d2d0ca5756c51ed689fa39028b52151935ff553d686b87e8686"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_837.pdf",
+      "filename": "figu_kontaktbericht_837.pdf",
+      "status": "skipped_existing",
+      "bytes": 335701,
+      "sha256": "d6825f29020dc7f32da6297239a0310d4f267f71a9724aa0969d101cbea5db15"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_836.pdf",
+      "filename": "figu_kontaktbericht_836.pdf",
+      "status": "skipped_existing",
+      "bytes": 4116587,
+      "sha256": "fcdaa54fabe9fac5ef46e5fb10da755318fe1ad74127fb2eb50cdee5bce1a053"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_835.pdf",
+      "filename": "figu_kontaktbericht_835.pdf",
+      "status": "skipped_existing",
+      "bytes": 1406227,
+      "sha256": "bdd5672096a0c903be25373ef2b29d6f66c9e80d3bcd7157fc8cd0f562ae8934"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_834.pdf",
+      "filename": "figu_kontaktbericht_834.pdf",
+      "status": "skipped_existing",
+      "bytes": 383063,
+      "sha256": "4b5a4fea689034f8a9ec21f8abfdcd34456b756e06f3faf0c07518046c01131b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_833.pdf",
+      "filename": "figu_kontaktbericht_833.pdf",
+      "status": "skipped_existing",
+      "bytes": 3455974,
+      "sha256": "f84fb98ceb1e28a589a0a93bbc3256c0022f6da723c1ce3442b42f13eadad668"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_832.pdf",
+      "filename": "figu_kontaktbericht_832.pdf",
+      "status": "skipped_existing",
+      "bytes": 1662706,
+      "sha256": "d052730237f1ca614231c4001d236b5b3150c0d48bee278a5417ab6b5a40fec6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_831.pdf",
+      "filename": "figu_kontaktbericht_831.pdf",
+      "status": "skipped_existing",
+      "bytes": 559096,
+      "sha256": "bc5259e3e9655b8dc4e855d68340ed0dfe8544626de0b2693571dd543ae3bb91"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_830.pdf",
+      "filename": "figu_kontaktbericht_830.pdf",
+      "status": "skipped_existing",
+      "bytes": 3299497,
+      "sha256": "e3750c11fe322fd30c6255c9c90b9f03e125054312e37268d765661ebbd3f776"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_829.pdf",
+      "filename": "figu_kontaktbericht_829.pdf",
+      "status": "skipped_existing",
+      "bytes": 652298,
+      "sha256": "95c7cd6ad0b7a0f7ae6b342f40c77378ab12bd99553501034c465d96b8b93dd5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_828.pdf",
+      "filename": "figu_kontaktbericht_828.pdf",
+      "status": "skipped_existing",
+      "bytes": 349662,
+      "sha256": "0ddf1bbdeb75c936e0f1c4b327a288101a3a410ca9a57b9b2522c6d1a5d3e744"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_827.pdf",
+      "filename": "figu_kontaktbericht_827.pdf",
+      "status": "skipped_existing",
+      "bytes": 474250,
+      "sha256": "6dd2ee95db7f7944b372c409ee84ffbd4261e6389b7b7779d34cde67322df9ed"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_826.pdf",
+      "filename": "figu_kontaktbericht_826.pdf",
+      "status": "skipped_existing",
+      "bytes": 425888,
+      "sha256": "fd09f0b60b65e249d9390752e7d405147f9cea23838c56a667a107e92c585bce"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_825.pdf",
+      "filename": "figu_kontaktbericht_825.pdf",
+      "status": "skipped_existing",
+      "bytes": 410172,
+      "sha256": "28c49a4adeb6fc5c9621209a2a0664058b55cf8b22043f525efd07f0f77eb46d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_824.pdf",
+      "filename": "figu_kontaktbericht_824.pdf",
+      "status": "skipped_existing",
+      "bytes": 526022,
+      "sha256": "4bd93b6858a023a7dcc373102a84f8c1d416e5466fd920a6562b5e47e1a3ed22"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_823.pdf",
+      "filename": "figu_kontaktbericht_823.pdf",
+      "status": "skipped_existing",
+      "bytes": 420055,
+      "sha256": "bb7abfd8edf5311af0220c7a28fca25844240ec41b1105b9b3866ce886a47a76"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_822.pdf",
+      "filename": "figu_kontaktbericht_822.pdf",
+      "status": "skipped_existing",
+      "bytes": 358785,
+      "sha256": "e28f2474e266388f350379a9fc2d8fb6e4323922512b024934fc00ac9c8d4974"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_821.pdf",
+      "filename": "figu_kontaktbericht_821.pdf",
+      "status": "skipped_existing",
+      "bytes": 4523796,
+      "sha256": "a78f05ccb49ee6a6d89e3f358d1b6d700b005efabca9eeca8cc1aa87119d5887"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_820.pdf",
+      "filename": "figu_kontaktbericht_820.pdf",
+      "status": "skipped_existing",
+      "bytes": 374949,
+      "sha256": "13874e6a8cca16b040d4bf0933f0a3ed4fa0bc0311f3ecee17cd091c005aeb27"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_819.pdf",
+      "filename": "figu_kontaktbericht_819.pdf",
+      "status": "skipped_existing",
+      "bytes": 470375,
+      "sha256": "ac6492c28bafb423a52eb7714d367ebc142c1087697bad820583a8b51b3b4fc6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_818.pdf",
+      "filename": "figu_kontaktbericht_818.pdf",
+      "status": "skipped_existing",
+      "bytes": 351837,
+      "sha256": "acc18eb5f8e59e7be4701b6a7b86118f84cb7ab4412870c39b40d5fa60c9c91a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_817.pdf",
+      "filename": "figu_kontaktbericht_817.pdf",
+      "status": "skipped_existing",
+      "bytes": 638751,
+      "sha256": "ac60f33f88907c8ea529a7ef3ff7834faa691aa2c7809897f9e9a92642065012"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_816.pdf",
+      "filename": "figu_kontaktbericht_816.pdf",
+      "status": "skipped_existing",
+      "bytes": 417054,
+      "sha256": "d12c93cc30f37def6f7373384eaf698be34fe43280e95bc4d4fa3e7ef0e642c2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_815.pdf",
+      "filename": "figu_kontaktbericht_815.pdf",
+      "status": "skipped_existing",
+      "bytes": 407000,
+      "sha256": "ad382b800a1b40fa067944b32045dad4c3f5b0604514320aa9de26f86e1870e8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_814.pdf",
+      "filename": "figu_kontaktbericht_814.pdf",
+      "status": "skipped_existing",
+      "bytes": 767918,
+      "sha256": "189d95b52b0c8934ee4aae60ece5204cfe8586db56be939338b95c660e9d8191"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_813.pdf",
+      "filename": "figu_kontaktbericht_813.pdf",
+      "status": "skipped_existing",
+      "bytes": 298627,
+      "sha256": "5b9770e9e4a4c29265a801c89d60c0051feed509952fbe45f2b5a4d395713713"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_812.pdf",
+      "filename": "figu_kontaktbericht_812.pdf",
+      "status": "skipped_existing",
+      "bytes": 1060269,
+      "sha256": "ac6299a2e3ac0f1d70607d81b023d1e8f46d56281e92d894030d924e8facadc6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_811.pdf",
+      "filename": "figu_kontaktbericht_811.pdf",
+      "status": "skipped_existing",
+      "bytes": 374527,
+      "sha256": "dc202400543f30f041f0293a14937efe79e13d9cc5aa4285ff1d7e97a45eedf2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_810.pdf",
+      "filename": "figu_kontaktbericht_810.pdf",
+      "status": "skipped_existing",
+      "bytes": 342245,
+      "sha256": "d1a10f0ea3cb0a1f544bd374fe1db574e8eeebc797f354a6a8df77a90d27514f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_809.pdf",
+      "filename": "figu_kontaktbericht_809.pdf",
+      "status": "skipped_existing",
+      "bytes": 336544,
+      "sha256": "da82cab4cfd77f056cd9b1a5c7d553732dc19c88b79176dbcfd0e4787bd1876d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_808.pdf",
+      "filename": "figu_kontaktbericht_808.pdf",
+      "status": "skipped_existing",
+      "bytes": 829906,
+      "sha256": "6b660c9816657fd71b0fcafe15608adb652821cb68d78bcf5431a2e5a7ae0c2c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_807.pdf",
+      "filename": "figu_kontaktbericht_807.pdf",
+      "status": "skipped_existing",
+      "bytes": 357243,
+      "sha256": "fbb6b830066e5739f2c4a5ce3a878e8b2b4f9f878ba9d1887201b54a72ac4221"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_806.pdf",
+      "filename": "figu_kontaktbericht_806.pdf",
+      "status": "skipped_existing",
+      "bytes": 392920,
+      "sha256": "75631fe0275001fe137c140b96a2b2be69a2d025811979aa201673d5a375e426"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_805.pdf",
+      "filename": "figu_kontaktbericht_805.pdf",
+      "status": "skipped_existing",
+      "bytes": 339163,
+      "sha256": "6397093f5885155829dba9bf524444fa5412651b78467e6d216671f1c1ba6a02"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_804.pdf",
+      "filename": "figu_kontaktbericht_804.pdf",
+      "status": "skipped_existing",
+      "bytes": 304553,
+      "sha256": "215af7c8588110d7636ced80970c615d48e5667b8c63b1f8a9b36087bd043d08"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_803.pdf",
+      "filename": "figu_kontaktbericht_803.pdf",
+      "status": "skipped_existing",
+      "bytes": 325299,
+      "sha256": "34e642183db087d2cd2800f5769e87b677a0d6be9d20a765aeffd833bdb3145f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_802.pdf",
+      "filename": "figu_kontaktbericht_802.pdf",
+      "status": "skipped_existing",
+      "bytes": 533524,
+      "sha256": "07058bbb91f469106957a7bc127a4447d18b9e6043cb7b0c3c14d342de9c81d5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_801.pdf",
+      "filename": "figu_kontaktbericht_801.pdf",
+      "status": "skipped_existing",
+      "bytes": 373338,
+      "sha256": "03819452c4196274be4a9eb744fae06dd5db0b513771cf29685025d058651fdf"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_800.pdf",
+      "filename": "figu_kontaktbericht_800.pdf",
+      "status": "skipped_existing",
+      "bytes": 325339,
+      "sha256": "f0e0cc5c1745b523d264a1e7bfe83d44138e7f29dc7ab935f7e267fd14da7ed2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_799.pdf",
+      "filename": "figu_kontaktbericht_799.pdf",
+      "status": "skipped_existing",
+      "bytes": 553378,
+      "sha256": "fb3dffd46c9378b05ff262c6dc77fe11c378e5daa36f71d55035cf18ec45aac4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_798.pdf",
+      "filename": "figu_kontaktbericht_798.pdf",
+      "status": "skipped_existing",
+      "bytes": 455020,
+      "sha256": "c7d5bf6633bd5b3177f9f2c6dafd2f56099b94cbea20f0be62b5d64ef9c380fc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_797.pdf",
+      "filename": "figu_kontaktbericht_797.pdf",
+      "status": "skipped_existing",
+      "bytes": 470836,
+      "sha256": "777e73439a2e61e148ddf3b2479c065efd53437145140c345372f19b5ee95eb1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_796.pdf",
+      "filename": "figu_kontaktbericht_796.pdf",
+      "status": "skipped_existing",
+      "bytes": 353421,
+      "sha256": "25f61a6a044a1b3a033b96e8feea17ab7cbd03c68c58f766b94e4013ed5d8500"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_795.pdf",
+      "filename": "figu_kontaktbericht_795.pdf",
+      "status": "skipped_existing",
+      "bytes": 1691021,
+      "sha256": "88fcff31898394a95379ad00ffac96c451a3f3da458d3f3a404da81e93d8b2e4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_794.pdf",
+      "filename": "figu_kontaktbericht_794.pdf",
+      "status": "skipped_existing",
+      "bytes": 416138,
+      "sha256": "4e45c7de088042469b3b6c009541760eaafc9a203309d89b37403ac6d8007b7f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_793.pdf",
+      "filename": "figu_kontaktbericht_793.pdf",
+      "status": "skipped_existing",
+      "bytes": 375546,
+      "sha256": "7e828391d4f5c018ba9fd0e14f925118709cbc9da672704fdbd7f030fd7d4f94"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_792.pdf",
+      "filename": "figu_kontaktbericht_792.pdf",
+      "status": "skipped_existing",
+      "bytes": 491940,
+      "sha256": "8e2671a0738c478a9e5a72ed7e29034e930cd75594e53dacbb713f37ec528116"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_791.pdf",
+      "filename": "figu_kontaktbericht_791.pdf",
+      "status": "skipped_existing",
+      "bytes": 571494,
+      "sha256": "969b8d759af0d155c3f3bb3ce91d4b690bb5c3a7f92c5ce8ba966d94c0aeec63"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_790.pdf",
+      "filename": "figu_kontaktbericht_790.pdf",
+      "status": "skipped_existing",
+      "bytes": 1275155,
+      "sha256": "4ab98c9ea62668ec9e0f6fd4576be5033b2a46b9904ca4a63a23fc9c1e05bf58"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_789.pdf",
+      "filename": "figu_kontaktbericht_789.pdf",
+      "status": "skipped_existing",
+      "bytes": 408587,
+      "sha256": "237eb6a52bfdb858e3d24d1915c3cbf2685720868c0b09a67b7481d16cf75f6b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_788.pdf",
+      "filename": "figu_kontaktbericht_788.pdf",
+      "status": "skipped_existing",
+      "bytes": 446316,
+      "sha256": "bb0b10e10fc2ecddb7d5e06abe48664a473d5807f079510983c2b00140fc585f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_787.pdf",
+      "filename": "figu_kontaktbericht_787.pdf",
+      "status": "skipped_existing",
+      "bytes": 203874,
+      "sha256": "bdf0e37b4f4cba0f5714a52298dcb05a9831e6a626ec43d83ce29fbf55b2545e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_786.pdf",
+      "filename": "figu_kontaktbericht_786.pdf",
+      "status": "skipped_existing",
+      "bytes": 460985,
+      "sha256": "f6d810053b048c22e541ad9af21351da12c3972f7f78719d720c6fb5779e7575"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_785.pdf",
+      "filename": "figu_kontaktbericht_785.pdf",
+      "status": "skipped_existing",
+      "bytes": 320464,
+      "sha256": "4b408dd728ffa058bf65a7a7c3c1d317f71e6d3b76ff7e02b2b550814e2e8ff8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_784.pdf",
+      "filename": "figu_kontaktbericht_784.pdf",
+      "status": "skipped_existing",
+      "bytes": 333607,
+      "sha256": "43dcd21461f5acd222a5e666538caea424a76cff0e2ef3f9a7b92eaf1f5ec358"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_783.pdf",
+      "filename": "figu_kontaktbericht_783.pdf",
+      "status": "skipped_existing",
+      "bytes": 370688,
+      "sha256": "131747df3cb37c713366bd8b1819e874b7a15c015dc0eaff7d8efd95e3da36c4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_782.pdf",
+      "filename": "figu_kontaktbericht_782.pdf",
+      "status": "skipped_existing",
+      "bytes": 457149,
+      "sha256": "0ed0541930ab906bd3143dd764f73c35f4bdba7de24d32ba459020c06180a5d6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_781.pdf",
+      "filename": "figu_kontaktbericht_781.pdf",
+      "status": "skipped_existing",
+      "bytes": 511541,
+      "sha256": "c634a3edb5cfa3d6f2d8f70d035ea67fb473fbda7c1915ed088e69e45d364a4b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_780.pdf",
+      "filename": "figu_kontaktbericht_780.pdf",
+      "status": "skipped_existing",
+      "bytes": 422317,
+      "sha256": "8b7c6f7a0cba16628117371108064a1194cca350c77b1e2c8513335d41272e98"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_777.pdf",
+      "filename": "figu_kontaktbericht_777.pdf",
+      "status": "skipped_existing",
+      "bytes": 1226852,
+      "sha256": "f5338a989b80df0b3c44f0578bcf06759bae2b61e0552a897fb0319dfd053f6c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_776.pdf",
+      "filename": "figu_kontaktbericht_776.pdf",
+      "status": "skipped_existing",
+      "bytes": 3180546,
+      "sha256": "36bb3ec38ea916563ef37685f85d35a1368c49dbfd902b7712d7e674f76519c5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_775.pdf",
+      "filename": "figu_kontaktbericht_775.pdf",
+      "status": "skipped_existing",
+      "bytes": 556128,
+      "sha256": "feacb4845e84e9fcb36a3451c471ba91a84af12d09e8b2b9762f2ecb9546365f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_774.pdf",
+      "filename": "figu_kontaktbericht_774.pdf",
+      "status": "skipped_existing",
+      "bytes": 4876151,
+      "sha256": "636f954ad7ac856cede008c27187df5a54e51cad172d77fd0c36586b7d80c549"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_773.pdf",
+      "filename": "figu_kontaktbericht_773.pdf",
+      "status": "skipped_existing",
+      "bytes": 4324847,
+      "sha256": "976f21c8844c6b2ce7ca9fb35dbefcde4873c0cd855cbe5c47b89473fcff103b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_772.pdf",
+      "filename": "figu_kontaktbericht_772.pdf",
+      "status": "skipped_existing",
+      "bytes": 996726,
+      "sha256": "47fd1fe6452550b30461255b1d34001bb2650590c926371d9d5f1b8766c9885d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_771.pdf",
+      "filename": "figu_kontaktbericht_771.pdf",
+      "status": "skipped_existing",
+      "bytes": 488049,
+      "sha256": "52c113ca0fc8ebd2e397d7d3ca534f4258ef6b16c97ab92f4cc6bb19980a779f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_770.pdf",
+      "filename": "figu_kontaktbericht_770.pdf",
+      "status": "skipped_existing",
+      "bytes": 2044193,
+      "sha256": "774a1c29fd8a24b107da90951717aba405dd90b8abe0831499948a0bc565ed65"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_769.pdf",
+      "filename": "figu_kontaktbericht_769.pdf",
+      "status": "skipped_existing",
+      "bytes": 1126946,
+      "sha256": "0912c2891670797349094c666f9a8234f36b448c6ce09bca33d905b84ee7559b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_768.pdf",
+      "filename": "figu_kontaktbericht_768.pdf",
+      "status": "skipped_existing",
+      "bytes": 2214474,
+      "sha256": "66abb70ed4f7b9196616f6a0e05422430a0073cfd081da95ca31f5f1f7f0ee73"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_767.pdf",
+      "filename": "figu_kontaktbericht_767.pdf",
+      "status": "skipped_existing",
+      "bytes": 635210,
+      "sha256": "3bd7169ed6d11fe6128e645a8a214f5b231bb467ecb960586714d44d583aed0c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_766.pdf",
+      "filename": "figu_kontaktbericht_766.pdf",
+      "status": "skipped_existing",
+      "bytes": 465631,
+      "sha256": "e20e9caa3e2fd90d1f94d82159536d3eb48f3a475ca915b7b843cee47e027e1d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_765.pdf",
+      "filename": "figu_kontaktbericht_765.pdf",
+      "status": "skipped_existing",
+      "bytes": 693850,
+      "sha256": "0a86fa2071b07084c2c858e93fd039392de009a7f2bcccd2004db1baadde1864"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_764.pdf",
+      "filename": "figu_kontaktbericht_764.pdf",
+      "status": "skipped_existing",
+      "bytes": 401796,
+      "sha256": "fa62c8a616aa42ef51419ab62e859f208b5b363cd93b1a4d9cbb6153c427cc04"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_763.pdf",
+      "filename": "figu_kontaktbericht_763.pdf",
+      "status": "skipped_existing",
+      "bytes": 1481362,
+      "sha256": "4c072b14419becaec9f285cc8abe26f32394ffc2d1467b84ec6395761df2fb9d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_761-762.pdf",
+      "filename": "figu_kontaktbericht_761-762.pdf",
+      "status": "skipped_existing",
+      "bytes": 396644,
+      "sha256": "6f820ce8cc47db3708dd89f88567eb642b4967c57b80ac2ae7808b311ce7c025"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_760.pdf",
+      "filename": "figu_kontaktbericht_760.pdf",
+      "status": "skipped_existing",
+      "bytes": 392942,
+      "sha256": "35be677cd207bf2bb0d9c09da91a02ba3ff2e036f10207af7566374c71d9cf11"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_759.pdf",
+      "filename": "figu_kontaktbericht_759.pdf",
+      "status": "skipped_existing",
+      "bytes": 3013744,
+      "sha256": "bf69d1a436314f1b6a63a2711961c745c8cec62b9205dac698bcd1c59cb5c263"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_758.pdf",
+      "filename": "figu_kontaktbericht_758.pdf",
+      "status": "skipped_existing",
+      "bytes": 1359209,
+      "sha256": "c94588a00de2e11344ec61b3838371e845af372fdcb1fe188cd087c6c60edda9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_757.pdf",
+      "filename": "figu_kontaktbericht_757.pdf",
+      "status": "skipped_existing",
+      "bytes": 632193,
+      "sha256": "881571be8a9ab5b057752ff8190694d3088c0cedfc69411aa5a76483bf516d6e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_756.pdf",
+      "filename": "figu_kontaktbericht_756.pdf",
+      "status": "skipped_existing",
+      "bytes": 536643,
+      "sha256": "a0eed389b03fc7563a3b6b0540ad6f1ac4bac43b2e847d6b057a7c482fccb6a2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_755.pdf",
+      "filename": "figu_kontaktbericht_755.pdf",
+      "status": "skipped_existing",
+      "bytes": 350665,
+      "sha256": "4ca30f7723b4a5d302b4e575f6c7afaa1fea737fe6eb662614d6c6ea2f931bd4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_kontaktberichte/figu_kontaktbericht_754.pdf",
+      "filename": "figu_kontaktbericht_754.pdf",
+      "status": "skipped_existing",
+      "bytes": 840753,
+      "sha256": "6fe0a914bd739e7c5fd648cf97b696cb9d57cc61869e97f94b71e334afca341a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "page_url": "https://www.figu.org/leseproben",
+  "fetched_at": "2026-08-12T09:00:21.066808+00:00",
+  "local_directory": "documents/figu-reading-samples",
+  "pdf_count": 94,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/61_jahre_gedichte_0.pdf",
+      "filename": "61_jahre_gedichte_0.pdf",
+      "status": "skipped_existing",
+      "bytes": 90882,
+      "sha256": "f1dcadaef989ea3ecc50b7488205195ea4cab41d4c11052fb78250f278ba1b06"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/Ein_Leben_B1_Leseprobe.pdf",
+      "filename": "Ein_Leben_B1_Leseprobe.pdf",
+      "status": "skipped_existing",
+      "bytes": 1607414,
+      "sha256": "b7b2ffef60966bd94bdc14c86088268e0b8fef5e339fb9401b4193ed57739ad0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/Lehre_der_Schoepfungsenergie_lp.pdf",
+      "filename": "Lehre_der_Schoepfungsenergie_lp.pdf",
+      "status": "skipped_existing",
+      "bytes": 194953,
+      "sha256": "08d3b4a3851d006e6c05adf8e228a9a0e9a5d19a0630845e9df92c5ae81c28a6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/Leseprobe_Wie_der_Mensch_denkt.pdf",
+      "filename": "Leseprobe_Wie_der_Mensch_denkt.pdf",
+      "status": "skipped_existing",
+      "bytes": 1518357,
+      "sha256": "6bc9b180c43f16d9ec7baba73115860f610d9622ea00390a98d078975e25b455"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/Ueberbevoelkerung_Band_1_leseprobe.pdf",
+      "filename": "Ueberbevoelkerung_Band_1_leseprobe.pdf",
+      "status": "skipped_existing",
+      "bytes": 91472,
+      "sha256": "d7fd13833fe47d5d4415dc83f3996a8bc6c0d18b14f1e2fcdc9c78dc60527669"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/annaeherung_an_die_wirklichkeit_lesem.pdf",
+      "filename": "annaeherung_an_die_wirklichkeit_lesem.pdf",
+      "status": "skipped_existing",
+      "bytes": 418258,
+      "sha256": "54c2e97423d515cc72ab9ee0a1b3b9886c774b168ab2e53319db88dfb22e3f42"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/aphorismen_gedanken_und_sinnsprueche.pdf",
+      "filename": "aphorismen_gedanken_und_sinnsprueche.pdf",
+      "status": "skipped_existing",
+      "bytes": 23007,
+      "sha256": "85ab376eb13e5651c43fc039552481d30b95500f858ec59173f3f7a50f3c9b24"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/arahat_athersata.pdf",
+      "filename": "arahat_athersata.pdf",
+      "status": "skipped_existing",
+      "bytes": 16098,
+      "sha256": "2a68e505ede643cdf93f573f778b0e0c76e196f0f344f55ba75612d0339c01c6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/arahat_athersata_de-en_lesem.pdf",
+      "filename": "arahat_athersata_de-en_lesem.pdf",
+      "status": "skipped_existing",
+      "bytes": 917592,
+      "sha256": "4a162f0f39a6a0003cc1647926ed5b61aeee2b7454c99a50a994f66ee3c72fcb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/atlanta.pdf",
+      "filename": "atlanta.pdf",
+      "status": "skipped_existing",
+      "bytes": 17539,
+      "sha256": "bb949a4074445e450c788c80ab0e54a04d4b60990a93739381a38a45f77502ee"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/aus_den_tiefen_des_weltenraums.pdf",
+      "filename": "aus_den_tiefen_des_weltenraums.pdf",
+      "status": "skipped_existing",
+      "bytes": 22860,
+      "sha256": "6bc80cfa8862517b76911a7c0cf6dbd7e77572b979d9b2eaf79adbf25657a21c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/contatto_con_i_plejaren_fotoalbum.pdf",
+      "filename": "contatto_con_i_plejaren_fotoalbum.pdf",
+      "status": "skipped_existing",
+      "bytes": 4396804,
+      "sha256": "3fe95663f3b955fa1a5c4833b8d7aecd166bfcc1005b1c70b1ea5561197ce3c4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/contatto_con_i_plejaren_fotoalbum_0.pdf",
+      "filename": "contatto_con_i_plejaren_fotoalbum_0.pdf",
+      "status": "skipped_existing",
+      "bytes": 4396804,
+      "sha256": "3fe95663f3b955fa1a5c4833b8d7aecd166bfcc1005b1c70b1ea5561197ce3c4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/das_phantom__der_maedchenhaendler.pdf",
+      "filename": "das_phantom__der_maedchenhaendler.pdf",
+      "status": "skipped_existing",
+      "bytes": 22774,
+      "sha256": "9ba32faa8e617be2ce83ec67c6f6cfc71ea2a2aafff23517c50bd404d8b97e4f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/decalogue_dodecalogue_61-62_leseprobe.pdf",
+      "filename": "decalogue_dodecalogue_61-62_leseprobe.pdf",
+      "status": "skipped_existing",
+      "bytes": 872399,
+      "sha256": "668be62704fa3a6677e2502956d242cc5e54c37dcf4943c80ade00ab998a6bcc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/dekalog.pdf",
+      "filename": "dekalog.pdf",
+      "status": "skipped_existing",
+      "bytes": 16590,
+      "sha256": "fce7aa854fd440c8bd7bdbf34f7ad8bcf3c24a3d025ca1de3bd48f8f57a2571f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/der_mensch_muss_in_seinem_leben_alles_bejahend_undbewusst_tun.pdf",
+      "filename": "der_mensch_muss_in_seinem_leben_alles_bejahend_undbewusst_tun.pdf",
+      "status": "skipped_existing",
+      "bytes": 64265,
+      "sha256": "dbbb497bcba30ffb6a30bd64af5632b7c12194ab3e398583e80ad0d057505677"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/der_rosarote_kristall.pdf",
+      "filename": "der_rosarote_kristall.pdf",
+      "status": "skipped_existing",
+      "bytes": 117073,
+      "sha256": "601ea6781f0549ad40968eff2428083cfcf6425a956cb613b7abc27174b4fe3e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/die_art_zu_leben.pdf",
+      "filename": "die_art_zu_leben.pdf",
+      "status": "skipped_existing",
+      "bytes": 16232,
+      "sha256": "ef434a28775625c57fc0b47475bb4ced44f20f365936489c1273c55bbb80a4f5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/die_geschichte_nokodemions.pdf",
+      "filename": "die_geschichte_nokodemions.pdf",
+      "status": "skipped_existing",
+      "bytes": 33843,
+      "sha256": "1471495ab40dc66cc3c7c1f21dd2e18c0460c3566a3420dfcaafdd362bfdb98d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/die_psyche.pdf",
+      "filename": "die_psyche.pdf",
+      "status": "skipped_existing",
+      "bytes": 14264,
+      "sha256": "5c79b71efc06d67fc1dcb4603966f1092297f2f8e6313612b4a6fbeae765d506"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/die_wahrheit_ueber_die_plejaden.pdf",
+      "filename": "die_wahrheit_ueber_die_plejaden.pdf",
+      "status": "skipped_existing",
+      "bytes": 87832,
+      "sha256": "951ed301b72a9cd5f881e5c95c47e7ecb8e72f8808c2877d63d4a878752a8dd1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/direktiven.pdf",
+      "filename": "direktiven.pdf",
+      "status": "skipped_existing",
+      "bytes": 13171,
+      "sha256": "788b8e20ab37881b261bb0ef0e558448c6c810ffafc54b5d6f398bf23db2ba39"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/ein_offenes_wort.pdf",
+      "filename": "ein_offenes_wort.pdf",
+      "status": "skipped_existing",
+      "bytes": 131176,
+      "sha256": "dcafd9cad382a93d13c0f9c3952d7bbb9fe04996592a0699fccac4b86e14c40a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/ein_quentchen_wissen_sinn_und_weisheit.pdf",
+      "filename": "ein_quentchen_wissen_sinn_und_weisheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 15152,
+      "sha256": "2f50822983aa2d9f4b1c49190fca8956183a937facc6e1f49824505a323612fd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/einfuehrung_in_die_meditation.pdf",
+      "filename": "einfuehrung_in_die_meditation.pdf",
+      "status": "skipped_existing",
+      "bytes": 139818,
+      "sha256": "b7a84d0baf5dfbf18d1a97022fcafbd04d2b488eebc3a23a6280008733798596"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/erziehung_der_kinder_jugendlichen_und_erwachsenen.pdf",
+      "filename": "erziehung_der_kinder_jugendlichen_und_erwachsenen.pdf",
+      "status": "skipped_existing",
+      "bytes": 41494,
+      "sha256": "256ea02b54551ad15413424c952fec87ebc9715d7a63fa7c0c9b8743d0dc54f5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/existentes_leben_im_universum.pdf",
+      "filename": "existentes_leben_im_universum.pdf",
+      "status": "skipped_existing",
+      "bytes": 22037,
+      "sha256": "1f6967c248e6f8a7c6b296eb59410950d4ce807ee2e0644faf978c73fb1f07cd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/fahr_zur_hoelle_gelion__kraft_des_gesetzes.pdf",
+      "filename": "fahr_zur_hoelle_gelion__kraft_des_gesetzes.pdf",
+      "status": "skipped_existing",
+      "bytes": 57987,
+      "sha256": "9a485a4f9942ddbe575531803806172e692bfa75ac7b32f9c2a006a921534c3d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/figu_lesemuster_might_of_the_thoughts.pdf",
+      "filename": "figu_lesemuster_might_of_the_thoughts.pdf",
+      "status": "skipped_existing",
+      "bytes": 1817354,
+      "sha256": "482c7fd4c86965eeeb06bd38b785121b5da98312a148c2506ee1b71c476ece92"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/figu_lesemuster_the_psyche.pdf",
+      "filename": "figu_lesemuster_the_psyche.pdf",
+      "status": "skipped_existing",
+      "bytes": 1854281,
+      "sha256": "18c687758cc87f429f4824a1c5e812d14bb89aca4bff28b2f11142a57a984257"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/figu_nokodemion_lesemuster.pdf",
+      "filename": "figu_nokodemion_lesemuster.pdf",
+      "status": "skipped_existing",
+      "bytes": 42606,
+      "sha256": "d7b6724e0ca74e1134474474a62b0d37aefbfc1d27fd9e59d89cae67d179796d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/flugreisen_durch_zeit_und_raum.pdf",
+      "filename": "flugreisen_durch_zeit_und_raum.pdf",
+      "status": "skipped_existing",
+      "bytes": 13201,
+      "sha256": "5e067981b9daf060ceeff0ba4e4ded0f4ef67be46c0cfa4ef5f115ee62428964"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/geheimnisse_des_gemeindepfarrers.pdf",
+      "filename": "geheimnisse_des_gemeindepfarrers.pdf",
+      "status": "skipped_existing",
+      "bytes": 26737,
+      "sha256": "4b5fd6362755090a1f903c057c36913132ab030e5a7a282a8844aa31d67187ca"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/gesetz_der_liebe.pdf",
+      "filename": "gesetz_der_liebe.pdf",
+      "status": "skipped_existing",
+      "bytes": 15939,
+      "sha256": "7b8a4ff9d3cca63dcb7b35bb7e0592aee57d7ca5c143c1fe92af1f0741a68481"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/gesetze_und_gebote_des_verhaltens_lesemuster.pdf",
+      "filename": "gesetze_und_gebote_des_verhaltens_lesemuster.pdf",
+      "status": "skipped_existing",
+      "bytes": 60967,
+      "sha256": "a55564c3d84eebecb21588fc107b488a653e5875ae1f699478a0d2337a6ffbb3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/gotteswahn_und_gotteswahnkrankheit.pdf",
+      "filename": "gotteswahn_und_gotteswahnkrankheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 49125,
+      "sha256": "6d74a7fe3e4fcc5dc6b8b0f53b9201f206aa8d070ff6ba9af8335dcbd45533a2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/kalender.pdf",
+      "filename": "kalender.pdf",
+      "status": "skipped_existing",
+      "bytes": 54669,
+      "sha256": "8aaa1aa63349241b1cfb502ea65ac2e0b30d7a197156b02a7e631f4b8177676e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/kelch-der-wahrheit_0.pdf",
+      "filename": "kelch-der-wahrheit_0.pdf",
+      "status": "skipped_existing",
+      "bytes": 6631341,
+      "sha256": "dcdb0f252211c4177c8d4a28874613c15d7ba8eb24f1c73654c18a1333da3e24"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leben_und_tod.pdf",
+      "filename": "leben_und_tod.pdf",
+      "status": "skipped_existing",
+      "bytes": 11157,
+      "sha256": "8662fb67f301337ea485d4be526c33b7d5890dd64ec59ccfca847968a0a240a7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lehre_und_kuender_der_wahrheit.pdf",
+      "filename": "lehre_und_kuender_der_wahrheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 28426,
+      "sha256": "ff9fcd8474ff6bc3c44fa1600f6fddc20120408f20962bb954b6babca326ad96"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_Deprssionen.pdf",
+      "filename": "lesemuster_Deprssionen.pdf",
+      "status": "skipped_existing",
+      "bytes": 53151,
+      "sha256": "db478576e5006b7c4973ba23b8926cc9a30e59faf6344af95cdeae32bad769bb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_abenteuer_eines_globetrotter.pdf",
+      "filename": "lesemuster_abenteuer_eines_globetrotter.pdf",
+      "status": "skipped_existing",
+      "bytes": 229876,
+      "sha256": "795d786db710f86843425d0b0474aff6093528fabe9cb34adeb19bed67e4e07c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_ausschnitte_aus_zeitungen.pdf",
+      "filename": "lesemuster_ausschnitte_aus_zeitungen.pdf",
+      "status": "skipped_existing",
+      "bytes": 563805,
+      "sha256": "844eb9e73bfb201cd9ea4f31155252a5c954580eebbae8508c4b753b7f725887"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_existentes_leben_im_universum.pdf",
+      "filename": "lesemuster_existentes_leben_im_universum.pdf",
+      "status": "skipped_existing",
+      "bytes": 55450,
+      "sha256": "a094b0f2747bdfaf7c6c430ff34a67886e02fea2a66b5968df35c9e9cfea3737"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_genesis.pdf",
+      "filename": "lesemuster_genesis.pdf",
+      "status": "skipped_existing",
+      "bytes": 52076,
+      "sha256": "f61c3048f8853a690f30a18d179f684741dd19846aa5362158c0f1b94569fbd1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_lehrschrift_wahrheit-geistes-lebens.pdf",
+      "filename": "lesemuster_lehrschrift_wahrheit-geistes-lebens.pdf",
+      "status": "skipped_existing",
+      "bytes": 69183,
+      "sha256": "6bafed1ea397e1e3eed049e6f67c9f365ef0f2035ae95b1473e54f808ac74c5f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_namensbuecher.pdf",
+      "filename": "lesemuster_namensbuecher.pdf",
+      "status": "skipped_existing",
+      "bytes": 1608127,
+      "sha256": "bcc8af21f0728f65a732394f20a71cde6e664e95ae097d36f9ec21e262de1e24"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_om_2011.pdf",
+      "filename": "lesemuster_om_2011.pdf",
+      "status": "skipped_existing",
+      "bytes": 370857,
+      "sha256": "8f7479d9255858ca4ab7f96bed02f86264e9f1bea8356321ae861e737ed6271e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_ur-srung.pdf",
+      "filename": "lesemuster_ur-srung.pdf",
+      "status": "skipped_existing",
+      "bytes": 122559,
+      "sha256": "7abd5f36233b7618f6bc98f802df19d82fbeffab45b16c7aba3376276f71017e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/lesemuster_weisheiten_und_wissenswertes_des_lebens.pdf",
+      "filename": "lesemuster_weisheiten_und_wissenswertes_des_lebens.pdf",
+      "status": "skipped_existing",
+      "bytes": 52010,
+      "sha256": "ef1c14ac7ca45aecf29e5c5980c617b22c25de1cda820f51457b245f22f10897"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_aus_den_tiefen_des_weltenraums_ru.pdf",
+      "filename": "leseprobe_aus_den_tiefen_des_weltenraums_ru.pdf",
+      "status": "skipped_existing",
+      "bytes": 5716247,
+      "sha256": "6797bf40258ced85eb94eaddc7cf3bffe1a53a51a5564c6a8b3a0425ab5a5d80"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_das_leben_richtig_leben.pdf",
+      "filename": "leseprobe_das_leben_richtig_leben.pdf",
+      "status": "skipped_existing",
+      "bytes": 71385,
+      "sha256": "c3fa346bb805bb25a9fd8715512e71d72b05f16bf6e1bcdb32db6d5f27bd540d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_decalogue_dodecalogue_de-en.pdf",
+      "filename": "leseprobe_decalogue_dodecalogue_de-en.pdf",
+      "status": "skipped_existing",
+      "bytes": 2814886,
+      "sha256": "72bbd8f7cb2c2bdea9b9d94e0194c8e111258107c19d7488e3501aa5bf15fc95"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_diversikum.pdf",
+      "filename": "leseprobe_diversikum.pdf",
+      "status": "skipped_existing",
+      "bytes": 1425402,
+      "sha256": "e4b0324da21d2e0e0fa1398f07e5dff7c8df1b750bb5c055b003b512671b4908"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_figu_kelch_der_wahrheit-goblet_of_the_truth.pdf",
+      "filename": "leseprobe_figu_kelch_der_wahrheit-goblet_of_the_truth.pdf",
+      "status": "skipped_existing",
+      "bytes": 805729,
+      "sha256": "496d4569e958f4ab1ed82c88f64ca8460bbd4db3479c091a61ae41d1f25dd9ad"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_fragen_an_billy.pdf",
+      "filename": "leseprobe_fragen_an_billy.pdf",
+      "status": "skipped_existing",
+      "bytes": 83067,
+      "sha256": "bb00b1cb364475176c75a34f30afefd9e27834cd63a666f4b78f11ffc4252942"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_plejadische-plejarische_kontaktberichte_15.pdf",
+      "filename": "leseprobe_plejadische-plejarische_kontaktberichte_15.pdf",
+      "status": "skipped_existing",
+      "bytes": 71671,
+      "sha256": "cf45cdba04aa43861a06376761d3f94784914199ba3360434a8ecf251359f941"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_standpunkte_zur_person_BEAM.pdf",
+      "filename": "leseprobe_standpunkte_zur_person_BEAM.pdf",
+      "status": "skipped_existing",
+      "bytes": 71185,
+      "sha256": "c5de1d9abe755feae403a4bbc13fa3e38d5f8e86be170b544de3de0f1af26171"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/leseprobe_und_sie_fliegen_doch_2012.pdf",
+      "filename": "leseprobe_und_sie_fliegen_doch_2012.pdf",
+      "status": "skipped_existing",
+      "bytes": 67221,
+      "sha256": "d436d7cb26bedddc725bf6a0a47def5552ec3c2cab400a47fc8ca10aaad5154b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/macht_der_gedanken.pdf",
+      "filename": "macht_der_gedanken.pdf",
+      "status": "skipped_existing",
+      "bytes": 14206,
+      "sha256": "c8b15946bdba3c085f9294284eb8ec1fe0e13a391142ef21f7a020609afc8739"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/meditation_aus_klarer_sicht.pdf",
+      "filename": "meditation_aus_klarer_sicht.pdf",
+      "status": "skipped_existing",
+      "bytes": 29694,
+      "sha256": "c191b56ff2ffe9cb4f881efa358f60b261fec52e156d7b220df33cc6c103c21a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/mensch_der_erde_ich_wuensche_dir.pdf",
+      "filename": "mensch_der_erde_ich_wuensche_dir.pdf",
+      "status": "skipped_existing",
+      "bytes": 26558,
+      "sha256": "6cea86e76ecc51940e371d232f4b8bd82167856ce0e7e4e16dc2151d4c9faff1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/might_of_the_thoughts_lesemuster.pdf",
+      "filename": "might_of_the_thoughts_lesemuster.pdf",
+      "status": "skipped_existing",
+      "bytes": 1817354,
+      "sha256": "482c7fd4c86965eeeb06bd38b785121b5da98312a148c2506ee1b71c476ece92"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/namensbuecher.pdf",
+      "filename": "namensbuecher.pdf",
+      "status": "skipped_existing",
+      "bytes": 33223,
+      "sha256": "73130db48f7d0678239fb2653f1b5a19f7fa3faa25fb3d132d6d5dbe975f6c27"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/photobuch.pdf",
+      "filename": "photobuch.pdf",
+      "status": "skipped_existing",
+      "bytes": 533784,
+      "sha256": "5c61490f5fd6aa2ea59f010a7581ad9f2586afc547abf44ccfebde7ea7d84418"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/photobuch_0.pdf",
+      "filename": "photobuch_0.pdf",
+      "status": "skipped_existing",
+      "bytes": 533784,
+      "sha256": "5c61490f5fd6aa2ea59f010a7581ad9f2586afc547abf44ccfebde7ea7d84418"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/photoinventarium_lesemuster.pdf",
+      "filename": "photoinventarium_lesemuster.pdf",
+      "status": "skipped_existing",
+      "bytes": 1716766,
+      "sha256": "2d95168cf3339f25fa0f9775b44feb911f785a72a048f5b65ddeb732c0ad0021"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/photoverzeichnis.pdf",
+      "filename": "photoverzeichnis.pdf",
+      "status": "skipped_existing",
+      "bytes": 53531,
+      "sha256": "1628815d4e265ee0545a6f4832f6d69580be8ca5d8df57bef0fe49e20a866a04"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_0.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_0.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_1.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_1.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_2.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_2.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_3.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_3.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_4.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_4.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_5.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_5.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_6.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_6.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_7.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_7.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_8.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_8.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_9.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_9.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejadisch_plejarische_kontaktberichte_10.pdf",
+      "filename": "plejadisch_plejarische_kontaktberichte_10.pdf",
+      "status": "skipped_existing",
+      "bytes": 20398,
+      "sha256": "4fcf59705c215163c94fe62228916b186b0536dea4888e01a9537597d9e9bac0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/plejarische_kb_18_lesemuster.pdf",
+      "filename": "plejarische_kb_18_lesemuster.pdf",
+      "status": "skipped_existing",
+      "bytes": 1546017,
+      "sha256": "b6dbd4c9e164b886c23611783aea70a5bc0d29801494963d47ebdedf27b05075"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/prophetien.pdf",
+      "filename": "prophetien.pdf",
+      "status": "skipped_existing",
+      "bytes": 23773,
+      "sha256": "67b6bcd6aa3a729414f5c442ccfa6ab3e4d48bf469c61160bf86b536fcfe77e0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/rund_um_die_fluidalenergie.pdf",
+      "filename": "rund_um_die_fluidalenergie.pdf",
+      "status": "skipped_existing",
+      "bytes": 34287,
+      "sha256": "195a9329874d430ad2cd680b304d5177294f1bcf6dbc0adba378b50e77c2dd89"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/sinnvolles_wuerdevolles_wertvolles.pdf",
+      "filename": "sinnvolles_wuerdevolles_wertvolles.pdf",
+      "status": "skipped_existing",
+      "bytes": 61059,
+      "sha256": "be4c1f7bef1c6e3a2eedbcccb2faa44b739b4c820e44160f6783b863c792039e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/symbole_der_geisteslehre.pdf",
+      "filename": "symbole_der_geisteslehre.pdf",
+      "status": "skipped_existing",
+      "bytes": 20144,
+      "sha256": "63ccb74e0a7071095ec7333862b491f8084936bd7e6839aa49e6421286479135"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/talmud_jmmanuel.pdf",
+      "filename": "talmud_jmmanuel.pdf",
+      "status": "skipped_existing",
+      "bytes": 82720,
+      "sha256": "ced38e26177cfb33b7b391ad5bffde720cc3ac38665b4fbca3dfb75992799e53"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/the_psyche_lesemuster.pdf",
+      "filename": "the_psyche_lesemuster.pdf",
+      "status": "skipped_existing",
+      "bytes": 1854281,
+      "sha256": "18c687758cc87f429f4824a1c5e812d14bb89aca4bff28b2f11142a57a984257"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/und_sie_fliegen_doch.pdf",
+      "filename": "und_sie_fliegen_doch.pdf",
+      "status": "skipped_existing",
+      "bytes": 107050,
+      "sha256": "ffbc9f7dab930c18a5f931ed4212198bf9f46aeccf2527aac04865f18b16dc35"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/wiedergeburt_leben_sterben_tod_und_trauer.pdf",
+      "filename": "wiedergeburt_leben_sterben_tod_und_trauer.pdf",
+      "status": "skipped_existing",
+      "bytes": 18553,
+      "sha256": "b07f08726e18e515696989dbedea09251244248712c2158b120ffb2a0673e767"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/zeugenbuch.pdf",
+      "filename": "zeugenbuch.pdf",
+      "status": "skipped_existing",
+      "bytes": 33564,
+      "sha256": "28e9b4b10498f3f6e6ebeaaec09b0c541db0471fec9df510818fbed4175cd7bd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leseproben/zur_besinnung_leseprobe.pdf",
+      "filename": "zur_besinnung_leseprobe.pdf",
+      "status": "skipped_existing",
+      "bytes": 104159,
+      "sha256": "0ab88e7ba8b6f56ac7ad9c943da0bc405b6c4e8c4835aa2bae84dea874216ae7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

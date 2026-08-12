@@ -1,0 +1,169 @@
+{
+  "page_url": "https://www.figu.org/offener-brief",
+  "fetched_at": "2026-08-12T09:00:19.836602+00:00",
+  "local_directory": "documents/figu-open-letter",
+  "pdf_count": 23,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_021.pdf",
+      "filename": "figu_offener_brief_021.pdf",
+      "status": "skipped_existing",
+      "bytes": 1963253,
+      "sha256": "5bcc8d050803c18bf4bfba425453d74c7b6f30fd7c6b381c9d771ed396b09e1b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_020.pdf",
+      "filename": "figu_offener_brief_020.pdf",
+      "status": "skipped_existing",
+      "bytes": 471308,
+      "sha256": "42dda2dbc7093cc108856308375b5d9bff859c3346bc81dbe0ffad3e70a68815"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_019.pdf",
+      "filename": "figu_offener_brief_019.pdf",
+      "status": "skipped_existing",
+      "bytes": 443823,
+      "sha256": "3a6ec3f38dbdf079ff08e43368346bbfdc54dd76bf98ce0e24aa7f9ce6abe9dc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_018.pdf",
+      "filename": "figu_offener_brief_018.pdf",
+      "status": "skipped_existing",
+      "bytes": 2624365,
+      "sha256": "f07535c78d2429676b413806385784347a98e563ed09700d22f51c4df1e8fec7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_017.pdf",
+      "filename": "figu_offener_brief_017.pdf",
+      "status": "skipped_existing",
+      "bytes": 494363,
+      "sha256": "bd8180b3d520db0a9366fca391f92f459a5e9b722e5dfb93cbc164c42db92f99"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_016.pdf",
+      "filename": "figu_offener_brief_016.pdf",
+      "status": "skipped_existing",
+      "bytes": 1124812,
+      "sha256": "b9af42316a243a4ee23684200856c4fba8124f4fa697fb7bb5006f3036edc05f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_015.pdf",
+      "filename": "figu_offener_brief_015.pdf",
+      "status": "skipped_existing",
+      "bytes": 1102318,
+      "sha256": "10e6b7dda71fec8f8a322753967391bb999a947bceeed1f9368af5f4bbf2f017"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_014.pdf",
+      "filename": "figu_offener_brief_014.pdf",
+      "status": "skipped_existing",
+      "bytes": 1471184,
+      "sha256": "c5accd154c3a0667629f33ea7c75022712e5eb4c7feeb4a6d6cf30cecf01421a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_013.pdf",
+      "filename": "figu_offener_brief_013.pdf",
+      "status": "skipped_existing",
+      "bytes": 254247,
+      "sha256": "68194a7f46f11478daa9dac72955590466aa97607f3875128220f7e204c34f99"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_012.pdf",
+      "filename": "figu_offener_brief_012.pdf",
+      "status": "skipped_existing",
+      "bytes": 412101,
+      "sha256": "2c0cd722ce6e692d7684c253267a5e60f80987d8e08341be43f62a07c65f88f5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_011.pdf",
+      "filename": "figu_offener_brief_011.pdf",
+      "status": "skipped_existing",
+      "bytes": 419494,
+      "sha256": "b22ce24a690db11729245b9e6ba08de0da51d821411b4492d0f59bbfed5d419e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_010.pdf",
+      "filename": "figu_offener_brief_010.pdf",
+      "status": "skipped_existing",
+      "bytes": 69719,
+      "sha256": "6d3686a1835bd68be975850b945d9e64672b7ebbf8c89b4dbeb0db9e8949fd22"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_009.pdf",
+      "filename": "figu_offener_brief_009.pdf",
+      "status": "skipped_existing",
+      "bytes": 79911,
+      "sha256": "522958c68160721a33a38bfcab494c1052cd2d96624fdf8857428ff6cab07f0c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_008.pdf",
+      "filename": "figu_offener_brief_008.pdf",
+      "status": "skipped_existing",
+      "bytes": 95883,
+      "sha256": "665b2684f1bf9b69aa4190be2cf316ebce1f60a7072f374bb1f7869dfa7418ee"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_007.pdf",
+      "filename": "figu_offener_brief_007.pdf",
+      "status": "skipped_existing",
+      "bytes": 3582729,
+      "sha256": "117e1df66d922e5823d7659f94fe263f47312a586c96b70f39aec9f4491704dd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_006.pdf",
+      "filename": "figu_offener_brief_006.pdf",
+      "status": "skipped_existing",
+      "bytes": 192893,
+      "sha256": "3460d75a34d5316fbce6c63f1ee5b423c59a5cd903e2ab66f37305a67c0408e9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_005.pdf",
+      "filename": "figu_offener_brief_005.pdf",
+      "status": "skipped_existing",
+      "bytes": 63925,
+      "sha256": "b3d2f631761788b5a2d493dab46e0e5e1cfd2bf5171b31cb6faf81106f68fd32"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_004.pdf",
+      "filename": "figu_offener_brief_004.pdf",
+      "status": "skipped_existing",
+      "bytes": 83903,
+      "sha256": "1a747e89ab78cdb4bcaa31457ba501c9b1172975dce008a97e963d1180ab2914"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_003.pdf",
+      "filename": "figu_offener_brief_003.pdf",
+      "status": "skipped_existing",
+      "bytes": 155233,
+      "sha256": "958bb5230cf700ef43f2548d23d15853e3cef07c801e3cfca2822da98b055858"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_002.pdf",
+      "filename": "figu_offener_brief_002.pdf",
+      "status": "skipped_existing",
+      "bytes": 124705,
+      "sha256": "c51c87947b1acb1ecf63aae3fe6c38b917cffed63ac24b530287b77b314f4bce"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offenerbrief/figu_offener_brief_001.pdf",
+      "filename": "figu_offener_brief_001.pdf",
+      "status": "skipped_existing",
+      "bytes": 148415,
+      "sha256": "492972a2dd699eeddfe3b420ff832cbc2d21323e3c33b5319e001a4855be068f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "page_url": "https://www.figu.org/informationsschriften",
+  "fetched_at": "2026-08-12T09:00:20.758992+00:00",
+  "local_directory": "documents/figu-information-writings",
+  "pdf_count": 4,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_infoschriften/interview.pdf",
+      "filename": "interview.pdf",
+      "status": "skipped_existing",
+      "bytes": 125387,
+      "sha256": "01a4b55b0813fafdc45d549c5ea124b25a1c60cb963f1e9bc7dfe0d0f8859d30"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_infoschriften/voraussagen_des_propheten_jeremia_de_en.pdf",
+      "filename": "voraussagen_des_propheten_jeremia_de_en.pdf",
+      "status": "skipped_existing",
+      "bytes": 401216,
+      "sha256": "3ca6519e692b1899f0fff203102aa1f61e93f9c2685529027a3add92c8661647"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

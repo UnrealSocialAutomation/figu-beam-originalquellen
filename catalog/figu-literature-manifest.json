@@ -1,0 +1,43 @@
+{
+  "page_url": "https://www.figu.org/literatur",
+  "fetched_at": "2026-08-12T09:00:21.336878+00:00",
+  "local_directory": "documents/figu-literature",
+  "pdf_count": 5,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/meditaton_und_das_leben.pdf",
+      "filename": "meditaton_und_das_leben.pdf",
+      "status": "skipped_existing",
+      "bytes": 127148,
+      "sha256": "de54fdfe34c37016045cb826eddb7cf690d31a8fa0ff645bddca2090cd82cb56"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/und_es_sei_frieden_auf_erden.pdf",
+      "filename": "und_es_sei_frieden_auf_erden.pdf",
+      "status": "skipped_existing",
+      "bytes": 96426,
+      "sha256": "e3205378916a9f5fa20df279cb9b3d64ede847e46a8abb79b73dd8933ffac921"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/dreht_das_falsche_friedens-symbol_auf_den_Kopf.pdf",
+      "filename": "dreht_das_falsche_friedens-symbol_auf_den_Kopf.pdf",
+      "status": "skipped_existing",
+      "bytes": 267782,
+      "sha256": "ea229cfa1684d6b17623945ff903ec9977bcf70d5ce16a115703ede449837244"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

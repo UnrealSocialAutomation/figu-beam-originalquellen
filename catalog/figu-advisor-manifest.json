@@ -1,0 +1,141 @@
+{
+  "page_url": "https://www.figu.org/ratgeber",
+  "fetched_at": "2026-08-12T09:00:20.026736+00:00",
+  "local_directory": "documents/figu-advisor",
+  "pdf_count": 19,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_017.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_017.pdf",
+      "status": "skipped_existing",
+      "bytes": 1911827,
+      "sha256": "e924799fd20f99fcf014df0ec6b14a0f1af7a11eb043ca8781ae01745a9cce58"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_016.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_016.pdf",
+      "status": "skipped_existing",
+      "bytes": 508315,
+      "sha256": "088f9ff45547a9cb3e490815b2969d8cd485feb695f47a0cb72752042afcd68e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_015.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_015.pdf",
+      "status": "skipped_existing",
+      "bytes": 1498221,
+      "sha256": "35b55ac2acb23cfb7221111b993f7903876d2cd886484678397b7b2dfa893436"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_014.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_014.pdf",
+      "status": "skipped_existing",
+      "bytes": 1002334,
+      "sha256": "b5a893dec969d8b7b7fc585857a2caf3b8fd4d4ccf9acaab168b28472f9f6ccc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_013.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_013.pdf",
+      "status": "skipped_existing",
+      "bytes": 1715295,
+      "sha256": "ebdeac38118e0b15f28831369aad4eb7160486f136666852b5880dcee03c61de"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_012.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_012.pdf",
+      "status": "skipped_existing",
+      "bytes": 3342229,
+      "sha256": "43de0f3214c93d13db6897de3a17ba607025fb3a4db59e9a8fdd927c41abc3d1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_011.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_011.pdf",
+      "status": "skipped_existing",
+      "bytes": 669936,
+      "sha256": "686918b59ee1c5e02d786abecd8fc3b810e1fb19a5d995605efd7d9fb9a0b272"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_010.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_010.pdf",
+      "status": "skipped_existing",
+      "bytes": 1027072,
+      "sha256": "9bc9bae6a9ae1520bb9e2aa0478b7599ed9ad122902295c697398697e952d7a4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_009.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_009.pdf",
+      "status": "skipped_existing",
+      "bytes": 1515393,
+      "sha256": "9d30467de0751f714fe0bf6dc02033eb952f4f5f9869e5204ab60d3ba6893336"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_008.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_008.pdf",
+      "status": "skipped_existing",
+      "bytes": 515472,
+      "sha256": "b00cd3a15aef1db26269819539565cbd81f440717d34370e90b93de6d5fe7a72"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_007.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_007.pdf",
+      "status": "skipped_existing",
+      "bytes": 1282638,
+      "sha256": "11202ccc5cc0e3ec71ecfc4b8d722f9ddfc3036f2b7f04b0b0531f8083e7e55d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_006.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_006.pdf",
+      "status": "skipped_existing",
+      "bytes": 1392908,
+      "sha256": "cdd978fa4388aeb9453c2e29d454b0811eca2215d3fa5d6e8116c116f1c835ee"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_005.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_005.pdf",
+      "status": "skipped_existing",
+      "bytes": 2595633,
+      "sha256": "0059cf4bbdd719ab1b353705222651f816f5c5997386588ac704675cb8e571b7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_004.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_004.pdf",
+      "status": "skipped_existing",
+      "bytes": 516504,
+      "sha256": "b299175cbc3e5d9e39525f274eab5d8ad471eaca626b4d2b799c273a357051e2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_003.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_003.pdf",
+      "status": "skipped_existing",
+      "bytes": 420124,
+      "sha256": "0120e6a733bdc8c15c5de0a98a9cdcc35d3ee46fead18d877d35205606b98636"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_002.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_002.pdf",
+      "status": "skipped_existing",
+      "bytes": 417518,
+      "sha256": "23064b6162045077b176fecdcf33aea56a7de4561f948b5dc194dc53686534a5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_ratgeber/figu_ratgeber_zum_wohlbefinden_001.pdf",
+      "filename": "figu_ratgeber_zum_wohlbefinden_001.pdf",
+      "status": "skipped_existing",
+      "bytes": 288551,
+      "sha256": "2a6f68a00c41443ff93df296db0aef51ad2d7ef68081ca4f827c2a237f9ed659"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

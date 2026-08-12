@@ -1,0 +1,778 @@
+{
+  "page_url": "https://www.figu.org/sonder-bulletin",
+  "fetched_at": "2026-08-12T09:00:19.286561+00:00",
+  "local_directory": "documents/figu-special-bulletin",
+  "pdf_count": 110,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_106.pdf",
+      "filename": "figu_sonder_bulletin_106.pdf",
+      "status": "skipped_existing",
+      "bytes": 1855987,
+      "sha256": "72e3affb85a13731f60ed9bbcbf48fbb7fbcce22711d5d4506d72a162714f7e3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_105.pdf",
+      "filename": "figu_sonder_bulletin_105.pdf",
+      "status": "skipped_existing",
+      "bytes": 626797,
+      "sha256": "bfc937514f813d8e21c6d9414bd748741b326346a33e622d67672487b274379a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_104.pdf",
+      "filename": "figu_sonder_bulletin_104.pdf",
+      "status": "skipped_existing",
+      "bytes": 955963,
+      "sha256": "bd41afd35c55feab1a7216f402aae42e2334f0386d96cfa404ab54c818714b91"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_103.pdf",
+      "filename": "figu_sonder_bulletin_103.pdf",
+      "status": "skipped_existing",
+      "bytes": 324555,
+      "sha256": "f306d7dee10f3aee6748944f6f9a8e1c36a60de87ba324fdcd3b75b6d3598c55"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_102.pdf",
+      "filename": "figu_sonder_bulletin_102.pdf",
+      "status": "skipped_existing",
+      "bytes": 701312,
+      "sha256": "640f02c133c8ad5940be09d267f18a138637bae398fd40a7dde710c320dda568"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_101.pdf",
+      "filename": "figu_sonder_bulletin_101.pdf",
+      "status": "skipped_existing",
+      "bytes": 233122,
+      "sha256": "192d85bbbb9f416c6012cc37bf540ec1e1b56f9247171f3d71f6c1f6651e5544"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_100.pdf",
+      "filename": "figu_sonder_bulletin_100.pdf",
+      "status": "skipped_existing",
+      "bytes": 422331,
+      "sha256": "4b0bdfe45233fbb0a957382b4c7571dc205ba5a5daa1330ca19a6c621dcc4d70"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_099.pdf",
+      "filename": "figu_sonder_bulletin_099.pdf",
+      "status": "skipped_existing",
+      "bytes": 983537,
+      "sha256": "ca59bcda8e5cacb0627f129977eeded5a93c99e68e91eb189c2ac5b137792070"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_098.pdf",
+      "filename": "figu_sonder_bulletin_098.pdf",
+      "status": "skipped_existing",
+      "bytes": 235410,
+      "sha256": "52496776b299e7282a7e319760ccfaad00663e477c5d2288820dd3081d5dbb8a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_097.pdf",
+      "filename": "figu_sonder_bulletin_097.pdf",
+      "status": "skipped_existing",
+      "bytes": 396532,
+      "sha256": "8580535c6f6835eade397d4aa11ea950a6b04b9bbf9194467316a41db108fec4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_096.pdf",
+      "filename": "figu_sonder_bulletin_096.pdf",
+      "status": "skipped_existing",
+      "bytes": 333776,
+      "sha256": "d2cd2490667814446eec11e2110d7dafafada9ed36ccb5d6418309431f626872"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_095.pdf",
+      "filename": "figu_sonder_bulletin_095.pdf",
+      "status": "skipped_existing",
+      "bytes": 761198,
+      "sha256": "5f735815feec7d31e8256e7754d11a378d3e66b7e878d1bba50d4308b030b230"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_094.pdf",
+      "filename": "figu_sonder_bulletin_094.pdf",
+      "status": "skipped_existing",
+      "bytes": 1153704,
+      "sha256": "0579ee622adfcac45a5ad11932a047044f8e3d88db141cd1c34cc413ca533866"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_093.pdf",
+      "filename": "figu_sonder_bulletin_093.pdf",
+      "status": "skipped_existing",
+      "bytes": 279512,
+      "sha256": "22bc8cc6532cc5d55948853f29e3fe5bc22b44b416117f8bf5104e7c5de45007"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_092.pdf",
+      "filename": "figu_sonder_bulletin_092.pdf",
+      "status": "skipped_existing",
+      "bytes": 308892,
+      "sha256": "91b6bf04217b0ca028524997bb1b53e3f76a0cba19381e6639373a9224ce5d2d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_091.pdf",
+      "filename": "figu_sonder_bulletin_091.pdf",
+      "status": "skipped_existing",
+      "bytes": 1339493,
+      "sha256": "9406aa051c259295c24284f57290cffb9ce75ed82badc60c3e845a81f4b875df"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_090.pdf",
+      "filename": "figu_sonder_bulletin_090.pdf",
+      "status": "skipped_existing",
+      "bytes": 1236326,
+      "sha256": "9b83781104bcdeb4f0c945d254b94697670f8ca934a1271d98d94c1cff43b46c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_089.pdf",
+      "filename": "figu_sonder_bulletin_089.pdf",
+      "status": "skipped_existing",
+      "bytes": 599951,
+      "sha256": "68df6e5e211a62374131984bef8b7f2725d410699f16677d1e980fe931d3e3f8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_088.pdf",
+      "filename": "figu_sonder_bulletin_088.pdf",
+      "status": "skipped_existing",
+      "bytes": 648426,
+      "sha256": "efc12be64c010caa16ee5327f474d02d01887cf2b5d10e1bd7c65ee4e90fd779"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_087.pdf",
+      "filename": "figu_sonder_bulletin_087.pdf",
+      "status": "skipped_existing",
+      "bytes": 309317,
+      "sha256": "5b5e695de0adf7d498b5c4c6087a51deb7bd899945beecbff927cd63e3b05da3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_086.pdf",
+      "filename": "figu_sonder_bulletin_086.pdf",
+      "status": "skipped_existing",
+      "bytes": 1544272,
+      "sha256": "fe8a67816df19f3413cb4c66459f48e1ae748cf4609db3cb619ed5f84210ee4a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_086-2.pdf",
+      "filename": "figu_sonder_bulletin_086-2.pdf",
+      "status": "skipped_existing",
+      "bytes": 314097,
+      "sha256": "0eb76cd9c76c33a669370d4f96fc5bdceb6c8798f40fa0a7dd76b150c51fd18f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_085.pdf",
+      "filename": "figu_sonder_bulletin_085.pdf",
+      "status": "skipped_existing",
+      "bytes": 502984,
+      "sha256": "95571aae8dbe732b780ac8b829c13cef95b9ee5fd9d4c58b6a4de1f4dacf70a5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_084.pdf",
+      "filename": "figu_sonder_bulletin_084.pdf",
+      "status": "skipped_existing",
+      "bytes": 380086,
+      "sha256": "2c5d29f72f792c1e788c48ce3c93f0e852d627b1290d6f66af47d8aac6a46d12"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_083.pdf",
+      "filename": "figu_sonder_bulletin_083.pdf",
+      "status": "skipped_existing",
+      "bytes": 271777,
+      "sha256": "c8f548b342abd615f213b98a109c260cf27daa1d8821b329c36f59b7e799170f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_082.pdf",
+      "filename": "figu_sonder_bulletin_082.pdf",
+      "status": "skipped_existing",
+      "bytes": 623442,
+      "sha256": "98cb8b37496a44a12f07fbf433c721fe1f1f5c755106e091491d6850dd80c322"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_081.pdf",
+      "filename": "figu_sonder_bulletin_081.pdf",
+      "status": "skipped_existing",
+      "bytes": 223472,
+      "sha256": "0c0fe5027feed907a66a8316fb66ec37437ddce4dd894b5c7274cd5e6ef07549"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_080.pdf",
+      "filename": "figu_sonder_bulletin_080.pdf",
+      "status": "skipped_existing",
+      "bytes": 335105,
+      "sha256": "8a175e08e5ecefeffbe7b5668430af669b1df1b78f18a5f88f1c5272f453da59"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_079.pdf",
+      "filename": "figu_sonder_bulletin_079.pdf",
+      "status": "skipped_existing",
+      "bytes": 500674,
+      "sha256": "284625bf5214ddb37281add78df78a550ce4af06e42c9e51883cb691bff9bb64"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_078.pdf",
+      "filename": "figu_sonder_bulletin_078.pdf",
+      "status": "skipped_existing",
+      "bytes": 233544,
+      "sha256": "9a72de6783b5a0dfdbdb2d890d1de181424dfbee13adea4675516130bdd6ed3e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_077.pdf",
+      "filename": "figu_sonder_bulletin_077.pdf",
+      "status": "skipped_existing",
+      "bytes": 184142,
+      "sha256": "7d78518fccd6d74da0f76696e42f4ba961713364b19234ee2957af369422b571"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_076.pdf",
+      "filename": "figu_sonder_bulletin_076.pdf",
+      "status": "skipped_existing",
+      "bytes": 283151,
+      "sha256": "79cf9a7a6de8cc2f1a2af0f4b94c531586313fbe12e326c8922d4754821b1dc9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_075.pdf",
+      "filename": "figu_sonder_bulletin_075.pdf",
+      "status": "skipped_existing",
+      "bytes": 718787,
+      "sha256": "83ec40b6ddbdf5e06398f960a9a154fe0acebe8f866ccb2d8e2b9dcd20ff73b8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_075-2.pdf",
+      "filename": "figu_sonder_bulletin_075-2.pdf",
+      "status": "skipped_existing",
+      "bytes": 872749,
+      "sha256": "1bf9b0b9b599ff3a7662d4e44fc917f79fc64bd0abefc20dcb5460f793b32a13"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_074.pdf",
+      "filename": "figu_sonder_bulletin_074.pdf",
+      "status": "skipped_existing",
+      "bytes": 436312,
+      "sha256": "6309a877f4b3bb5884508b92e3532d1adcc78413cac75a6ce3e2c0d5f1fa84aa"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_073.pdf",
+      "filename": "figu_sonder_bulletin_073.pdf",
+      "status": "skipped_existing",
+      "bytes": 277183,
+      "sha256": "a49c7374e57865324cef4a9396c2c8ce9fbc5d49d12837e195a8e7673d80075a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_072.pdf",
+      "filename": "figu_sonder_bulletin_072.pdf",
+      "status": "skipped_existing",
+      "bytes": 222711,
+      "sha256": "4f0351e1b7297c354d25c37ad41b9ae21646415c9a36e0bdec04f90b149a67cc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_071.pdf",
+      "filename": "figu_sonder_bulletin_071.pdf",
+      "status": "skipped_existing",
+      "bytes": 194326,
+      "sha256": "7c835202829f32aa348f1328270504c1ba734432820087ed497da732e3ac90af"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_070.pdf",
+      "filename": "figu_sonder_bulletin_070.pdf",
+      "status": "skipped_existing",
+      "bytes": 543195,
+      "sha256": "8f197c865d36329a5c37d730343dc737af836c5c6c8ee475b6558a4b5e168bf7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_069.pdf",
+      "filename": "figu_sonder_bulletin_069.pdf",
+      "status": "skipped_existing",
+      "bytes": 267727,
+      "sha256": "47ff1a7936707747eee2cbf8e8ff7ccc4092168682869396123feace61a20fb8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_068.pdf",
+      "filename": "figu_sonder_bulletin_068.pdf",
+      "status": "skipped_existing",
+      "bytes": 195212,
+      "sha256": "9da6f791de34e0bab60540cb0a1603084cbf5c9cbd7ba62f4c32b9a025d741c7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_067.pdf",
+      "filename": "figu_sonder_bulletin_067.pdf",
+      "status": "skipped_existing",
+      "bytes": 99012,
+      "sha256": "856849c8024d353b8598ea046e889b37e105e7785349d7ca08d86dc06d5d86f3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_066.pdf",
+      "filename": "figu_sonder_bulletin_066.pdf",
+      "status": "skipped_existing",
+      "bytes": 132240,
+      "sha256": "448dcf4c6d1445d409a93bc00a1cc5c1adbdd087184fc070037cbcde1360b3ea"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_065.pdf",
+      "filename": "figu_sonder_bulletin_065.pdf",
+      "status": "skipped_existing",
+      "bytes": 139043,
+      "sha256": "fa2f02986e201deb28cbb04c87ec049099c74afef211ea116e2bc23be5907f42"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_064.pdf",
+      "filename": "figu_sonder_bulletin_064.pdf",
+      "status": "skipped_existing",
+      "bytes": 670075,
+      "sha256": "80b1670e5355876f57523a5af8324da1ca65c74eab42d9678ecc204e6015ffcf"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_063.pdf",
+      "filename": "figu_sonder_bulletin_063.pdf",
+      "status": "skipped_existing",
+      "bytes": 310560,
+      "sha256": "61a033095cfd550d0fb53dfdf722b408858cf4cfc5338fc7bcb57b523add48ba"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_062.pdf",
+      "filename": "figu_sonder_bulletin_062.pdf",
+      "status": "skipped_existing",
+      "bytes": 350615,
+      "sha256": "95a934a1ca8a32172f9db8a3a99e003fc84b96c3c8c08dc8218f446b74397a3c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_061.pdf",
+      "filename": "figu_sonder_bulletin_061.pdf",
+      "status": "skipped_existing",
+      "bytes": 188185,
+      "sha256": "b71d08af9105f18b5fe7fbfa5366122e23b2c1f42e9a4f54f8ef4c78c26fa964"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_060.pdf",
+      "filename": "figu_sonder_bulletin_060.pdf",
+      "status": "skipped_existing",
+      "bytes": 271145,
+      "sha256": "efedebda4bc56bd00e7947df9e058f0eae377e9cca3446d5f3673a7397e2a202"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_059.pdf",
+      "filename": "figu_sonder_bulletin_059.pdf",
+      "status": "skipped_existing",
+      "bytes": 1272990,
+      "sha256": "0cc5e20fd6b855f756577417ae817c52c3a048e009dd18f2a5b1b5259768c90e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_058.pdf",
+      "filename": "figu_sonder_bulletin_058.pdf",
+      "status": "skipped_existing",
+      "bytes": 156093,
+      "sha256": "6d76357fe4cd1c1a982e32ea758ff0dd5e796e8965d7bc095bbf410f24070af0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_057.pdf",
+      "filename": "figu_sonder_bulletin_057.pdf",
+      "status": "skipped_existing",
+      "bytes": 393006,
+      "sha256": "c58a814e42dcbbbf25acae536756f2514ffb92a2385b76f9ce1d6f00d6866dc6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_056.pdf",
+      "filename": "figu_sonder_bulletin_056.pdf",
+      "status": "skipped_existing",
+      "bytes": 257740,
+      "sha256": "6122c6d1ef8bb03ea32d2f7961774c75d63e334a12e596e324dabbabc9484028"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_055.pdf",
+      "filename": "figu_sonder_bulletin_055.pdf",
+      "status": "skipped_existing",
+      "bytes": 285577,
+      "sha256": "6b81c3a98790a9cebbf94a9714a58921a770ddaa24571ee58233dd7614bf9506"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_054.pdf",
+      "filename": "figu_sonder_bulletin_054.pdf",
+      "status": "skipped_existing",
+      "bytes": 268350,
+      "sha256": "d7dc0f620bd94de32ffbaca4e8d259f2d93b6c6c5a6a89013cd08304df8e5718"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_053.pdf",
+      "filename": "figu_sonder_bulletin_053.pdf",
+      "status": "skipped_existing",
+      "bytes": 641132,
+      "sha256": "5d06cd2fd3230925361874c3fd42959ede80da523cfb4411dc3e0aeda3844894"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_052.pdf",
+      "filename": "figu_sonder_bulletin_052.pdf",
+      "status": "skipped_existing",
+      "bytes": 256480,
+      "sha256": "1f6e786a347fbb30e9c3cdf7d3fb71a16ae989af9cc781759d8a4327fda87c4d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_051.pdf",
+      "filename": "figu_sonder_bulletin_051.pdf",
+      "status": "skipped_existing",
+      "bytes": 223755,
+      "sha256": "8ad192d93aa39f1fa6759b1dfdedcf298bd7ba3498452fd685acbe2248c47b33"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_050.pdf",
+      "filename": "figu_sonder_bulletin_050.pdf",
+      "status": "skipped_existing",
+      "bytes": 524436,
+      "sha256": "0b98a3ce6b0aa2a1907a1b2c2d5402fb617809a2a7cc3d521332992f63979b6f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_049.pdf",
+      "filename": "figu_sonder_bulletin_049.pdf",
+      "status": "skipped_existing",
+      "bytes": 469860,
+      "sha256": "20d0904f687c081b9ff479d476a87a8a440cdd7b8521bcae48574639c3c298c1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_048.pdf",
+      "filename": "figu_sonder_bulletin_048.pdf",
+      "status": "skipped_existing",
+      "bytes": 1009590,
+      "sha256": "24c23f678ced31c7ced5722d84574ff319ed1cef8e786013fb7677799f2f4796"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_047.pdf",
+      "filename": "figu_sonder_bulletin_047.pdf",
+      "status": "skipped_existing",
+      "bytes": 440189,
+      "sha256": "5b92a585876aabd96c3cea91c5fa91435afa87dbb3ac55d73d1cd89111dd05db"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_046.pdf",
+      "filename": "figu_sonder_bulletin_046.pdf",
+      "status": "skipped_existing",
+      "bytes": 1462199,
+      "sha256": "6e778a02f7ff827505c42f854c23803ee7d935139028c20a9f8972c14c24cdfb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_045.pdf",
+      "filename": "figu_sonder_bulletin_045.pdf",
+      "status": "skipped_existing",
+      "bytes": 139288,
+      "sha256": "821f2b7387680245ed515ade2bfbc147dc01566122111e33d908b1dd1e7e143a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_044.pdf",
+      "filename": "figu_sonder_bulletin_044.pdf",
+      "status": "skipped_existing",
+      "bytes": 280756,
+      "sha256": "5f67bd12a427fef8575c953c910c4eee0b8157d3cd0e05c01ba9d8a89ed61739"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_043.pdf",
+      "filename": "figu_sonder_bulletin_043.pdf",
+      "status": "skipped_existing",
+      "bytes": 100210,
+      "sha256": "3a2e4d870f783a74b8be0e0fb39f9fa4f1ebe59e713baf5470e16909386c011b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_042.pdf",
+      "filename": "figu_sonder_bulletin_042.pdf",
+      "status": "skipped_existing",
+      "bytes": 137634,
+      "sha256": "add8d7d2a840438154c30030dd369443e63320fc27a7fc2015eaa71372fa845b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_041.pdf",
+      "filename": "figu_sonder_bulletin_041.pdf",
+      "status": "skipped_existing",
+      "bytes": 146370,
+      "sha256": "53f22d0fc59060af5263e5440d9c20a3ee5b9807698caf783b4a7ba686b34130"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_040.pdf",
+      "filename": "figu_sonder_bulletin_040.pdf",
+      "status": "skipped_existing",
+      "bytes": 145407,
+      "sha256": "4607467c692b74f13a8933c842dadcf75bb67c17bb1dac14957661156dac46cc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_039.pdf",
+      "filename": "figu_sonder_bulletin_039.pdf",
+      "status": "skipped_existing",
+      "bytes": 715628,
+      "sha256": "060fc2f7f7bb11a79ee769991b1c97399a08da1b762fb910d2110aba8436afbc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_038.pdf",
+      "filename": "figu_sonder_bulletin_038.pdf",
+      "status": "skipped_existing",
+      "bytes": 762867,
+      "sha256": "64ccfd44274ef7611ff2c6f156eb78cc2a61d616b819f46b463b8b622eb31912"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_037.pdf",
+      "filename": "figu_sonder_bulletin_037.pdf",
+      "status": "skipped_existing",
+      "bytes": 130334,
+      "sha256": "cfa40af9ed8be392cebd83e48a658d59d0387936ac3ca0367bef2da6107dc5ce"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_036.pdf",
+      "filename": "figu_sonder_bulletin_036.pdf",
+      "status": "skipped_existing",
+      "bytes": 139891,
+      "sha256": "bee091c1694815f9144a21aa14e764365f5a26ca9b65910c1e3803b56ca598fb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_035.pdf",
+      "filename": "figu_sonder_bulletin_035.pdf",
+      "status": "skipped_existing",
+      "bytes": 386040,
+      "sha256": "7aa5094495588835e6d6bff25b43419f4685044f0bc70ee2249c4693788bc1c9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_034.pdf",
+      "filename": "figu_sonder_bulletin_034.pdf",
+      "status": "skipped_existing",
+      "bytes": 427501,
+      "sha256": "ac1cceeb9c24eb02ca2cf6e338f2438eea274d0cea75c854bb8a4146708c466f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_033.pdf",
+      "filename": "figu_sonder_bulletin_033.pdf",
+      "status": "skipped_existing",
+      "bytes": 199668,
+      "sha256": "15f18988d7101545fbb0fcf0846192bc779e0ceb3b4e8c41a11bb933750e05a0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_032.pdf",
+      "filename": "figu_sonder_bulletin_032.pdf",
+      "status": "skipped_existing",
+      "bytes": 119468,
+      "sha256": "d2d2a8a3c1dab8b492bf756b676a5fdcf8bbe086b13337a9e0cab2275d8c1783"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_031.pdf",
+      "filename": "figu_sonder_bulletin_031.pdf",
+      "status": "skipped_existing",
+      "bytes": 126173,
+      "sha256": "e864470703c74c4c127ad3ee68973fd510df83c115b02f9f63de25e9c862a878"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_030.pdf",
+      "filename": "figu_sonder_bulletin_030.pdf",
+      "status": "skipped_existing",
+      "bytes": 182482,
+      "sha256": "a4c811f6a8f120c4b16514ad6f3777e4292e1a549dac7f73a36047b5957e15c0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_029.pdf",
+      "filename": "figu_sonder_bulletin_029.pdf",
+      "status": "skipped_existing",
+      "bytes": 137886,
+      "sha256": "eeeb5e4e4c485a30c65de3f531ba1f83a34190408256205a838a06012dc081ad"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_028.pdf",
+      "filename": "figu_sonder_bulletin_028.pdf",
+      "status": "skipped_existing",
+      "bytes": 365112,
+      "sha256": "3deb47d2b7f8fa3ca8cd108af746d1791781977bd8811facf3168f0c1f960d7d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_027.pdf",
+      "filename": "figu_sonder_bulletin_027.pdf",
+      "status": "skipped_existing",
+      "bytes": 114866,
+      "sha256": "c465c3b2cf13f8b6192ce108af0fa4866bd6ef7786650e45e352e335af9a4e05"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_026.pdf",
+      "filename": "figu_sonder_bulletin_026.pdf",
+      "status": "skipped_existing",
+      "bytes": 91024,
+      "sha256": "d174b0fac6365a133f755b0e75a25952c04bc0075ff73c58d30dfdb412640bc7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_025.pdf",
+      "filename": "figu_sonder_bulletin_025.pdf",
+      "status": "skipped_existing",
+      "bytes": 102624,
+      "sha256": "5e57e038b65b9e386548f73d66b2233b4ca8aad348075c0c672fd720bedcb154"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_024.pdf",
+      "filename": "figu_sonder_bulletin_024.pdf",
+      "status": "skipped_existing",
+      "bytes": 59976,
+      "sha256": "60b127bbfd6095a64436bf34632fc048abf33d4476a13e9d35f713b2dc08a9e8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_023.pdf",
+      "filename": "figu_sonder_bulletin_023.pdf",
+      "status": "skipped_existing",
+      "bytes": 753797,
+      "sha256": "312db6b9889a00ce6e8caabfd30ee981f673533c2452c57dfa9e118a2f5f3d96"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_022.pdf",
+      "filename": "figu_sonder_bulletin_022.pdf",
+      "status": "skipped_existing",
+      "bytes": 82144,
+      "sha256": "809ce0a0f19aae490e2b830cc1ab54d5d29c86d75d565159fa05a204235ab727"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_021.pdf",
+      "filename": "figu_sonder_bulletin_021.pdf",
+      "status": "skipped_existing",
+      "bytes": 120831,
+      "sha256": "fbaea2c70d1975e4b3e73cdfcf0d88e275c4bbe7abfb5273975a69d4f1267f2a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_020.pdf",
+      "filename": "figu_sonder_bulletin_020.pdf",
+      "status": "skipped_existing",
+      "bytes": 508600,
+      "sha256": "3502c806627350ebc371d2ce23cc13231d8e1e330e301dd31353af40f6508d3f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_019.pdf",
+      "filename": "figu_sonder_bulletin_019.pdf",
+      "status": "skipped_existing",
+      "bytes": 958250,
+      "sha256": "ac6c95e8a354c8c010f981ca734ffc83297ec3746c86606a6b9090cf9de3963d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_018.pdf",
+      "filename": "figu_sonder_bulletin_018.pdf",
+      "status": "skipped_existing",
+      "bytes": 142874,
+      "sha256": "378c9963856cb410af35df299890fa8433a2c44dd7b4822ed6cadc7b6cc493c7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_017.pdf",
+      "filename": "figu_sonder_bulletin_017.pdf",
+      "status": "skipped_existing",
+      "bytes": 313385,
+      "sha256": "d183894518ae0b59e2db3134105e08133422d89796b183b943f97f83a303b0b8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_016.pdf",
+      "filename": "figu_sonder_bulletin_016.pdf",
+      "status": "skipped_existing",
+      "bytes": 192302,
+      "sha256": "566e2f9ca8a5c8396237ca93cc91c8c7e32511568f68fac888ff61f55628dd26"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_015.pdf",
+      "filename": "figu_sonder_bulletin_015.pdf",
+      "status": "skipped_existing",
+      "bytes": 196294,
+      "sha256": "d4fafdb93a91d4af14b3100294c3760d4c90fe6c8f0a180d06ec99b1cc7a667e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_014.pdf",
+      "filename": "figu_sonder_bulletin_014.pdf",
+      "status": "skipped_existing",
+      "bytes": 675502,
+      "sha256": "1fb3a789fc9015bee1b1c129fbf3469653049bcfadc317d271b9d47345688161"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_013.pdf",
+      "filename": "figu_sonder_bulletin_013.pdf",
+      "status": "skipped_existing",
+      "bytes": 100464,
+      "sha256": "4e0a2320832a6a7e373cbe93802f8326935e40fa8bdaffd545482ec04fd66671"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_012.pdf",
+      "filename": "figu_sonder_bulletin_012.pdf",
+      "status": "skipped_existing",
+      "bytes": 534564,
+      "sha256": "418099277cfd9293fa2162d487380f6c0b370fb2f66ba8d84df296cc3ab4fdcf"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_011.pdf",
+      "filename": "figu_sonder_bulletin_011.pdf",
+      "status": "skipped_existing",
+      "bytes": 334430,
+      "sha256": "305d6063d4e2539720e84059b9b722c8750406eef301e41d3fa86e6235171e17"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_010.pdf",
+      "filename": "figu_sonder_bulletin_010.pdf",
+      "status": "skipped_existing",
+      "bytes": 834230,
+      "sha256": "ae14ffb7c21394bb20d41d183a9c0a8dc91308fe3b590c148f276b2668116af0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_009.pdf",
+      "filename": "figu_sonder_bulletin_009.pdf",
+      "status": "skipped_existing",
+      "bytes": 100055,
+      "sha256": "8dbdffad76755b3532bce7a2780ac99d4da64a4088c11b2f7e4df29bf6dd76f3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_008.pdf",
+      "filename": "figu_sonder_bulletin_008.pdf",
+      "status": "skipped_existing",
+      "bytes": 95266,
+      "sha256": "03c882772932d5b1fd637e07b1487d6819426657f7be24e68de75d775c940c5c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_007.pdf",
+      "filename": "figu_sonder_bulletin_007.pdf",
+      "status": "skipped_existing",
+      "bytes": 338764,
+      "sha256": "452285997b515dfbd8938cd3d4124fe50a70c022aba3787c50c1fecabf62faf6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_006.pdf",
+      "filename": "figu_sonder_bulletin_006.pdf",
+      "status": "skipped_existing",
+      "bytes": 113109,
+      "sha256": "e1578e706087c7cc9685d5e209e22a7e369f9a33047a4c99a2db1f34c84bfa8f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_005.pdf",
+      "filename": "figu_sonder_bulletin_005.pdf",
+      "status": "skipped_existing",
+      "bytes": 847793,
+      "sha256": "c690eb48ad07f02efcc64d924ac71baeb8e1bb9d84966c9ea98c17210ce974e5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_004.pdf",
+      "filename": "figu_sonder_bulletin_004.pdf",
+      "status": "skipped_existing",
+      "bytes": 118023,
+      "sha256": "776282da2abb155bbdb25967c5f7178af964fa1afacc5914ff9588b112cecb85"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_003.pdf",
+      "filename": "figu_sonder_bulletin_003.pdf",
+      "status": "skipped_existing",
+      "bytes": 198133,
+      "sha256": "5382cb5f67754bbc2068100539131f1eb501cb7445fe155956b5d9b4c95a83db"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_002.pdf",
+      "filename": "figu_sonder_bulletin_002.pdf",
+      "status": "skipped_existing",
+      "bytes": 117564,
+      "sha256": "64473c6bff1b5274a4b5833350cd066f6865d58c4f24b1b27d122693a7a895ed"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_sonderbulletin/figu_sonder_bulletin_001.pdf",
+      "filename": "figu_sonder_bulletin_001.pdf",
+      "status": "skipped_existing",
+      "bytes": 193460,
+      "sha256": "48fe1d3be8453b998af2a43da46487d8caebed28c0b26a5e94d905f76e52fc8b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

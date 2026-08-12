@@ -1,0 +1,29 @@
+id,title,category,language,original_url,source_kind,description,rights_status,last_verified
+beam-home,BEAM Portal,BEAM Portal,de,https://beam.figu.org/,webpage,Official portal entry point,link-only,2026-08-12
+beam-welcome,Willkommen,BEAM Portal,de,https://beam.figu.org/willkommen,webpage,Portal introduction and signed text,link-only,2026-08-12
+beam-articles,BEAM Artikelregister,BEAM Portal,de,https://beam.figu.org/node,webpage,Article index and excerpts,link-only,2026-08-12
+beam-all-feed,BEAM alle Texte RSS,BEAM Portal,de,https://beam.figu.org/rss.xml,feed,All portal texts,link-only,2026-08-12
+beam-article-feed,BEAM Artikel RSS,BEAM Portal,de,https://beam.figu.org/rss/artikel.xml,feed,Article feed,link-only,2026-08-12
+beam-quote-feed,BEAM Zitate RSS,BEAM Portal,de,https://beam.figu.org/rss/zitate.xml,feed,Quotation feed,link-only,2026-08-12
+figu-lehren,Lehren,FIGU webpage,de,https://www.figu.org/lehren,webpage,German text about the teaching,link-only,2026-08-12
+figu-meditation,Meditation,FIGU webpage,de,https://www.figu.org/meditation,webpage,Meditation text and consciousness sentences,link-only,2026-08-12
+figu-environment,Ueberbevoelkerung und Umwelt,FIGU webpage,de,https://www.figu.org/ueberbevoelkerungumwelt,webpage,Environment and population text,link-only,2026-08-12
+figu-extraterrestrials,Erdfremde,FIGU webpage,de,https://www.figu.org/erdfremde,webpage,Text about Billy Meier and contact reports,link-only,2026-08-12
+figu-contact-excerpt,Kontaktberichte Auszug,FIGU webpage,de,https://www.figu.org/kontaktberichte,webpage,Contact report excerpt,link-only,2026-08-12
+figu-writings,Schriften Gesamtregister,FIGU index,de,https://www.figu.org/schriften,index,Publication index,link-only,2026-08-12
+figu-essays,Artikel und Essays,FIGU index,de,https://www.figu.org/artikel-und-essays,index,Articles and essays index,link-only,2026-08-12
+figu-bulletin,FIGU Bulletin,FIGU index,de,https://www.figu.org/bulletin,index,Bulletin PDF index,link-only,2026-08-12
+figu-special-bulletin,FIGU Sonderbulletin,FIGU index,de,https://www.figu.org/sonder-bulletin,index,Special bulletin PDF index,link-only,2026-08-12
+figu-contact-reports,FIGU Kontaktberichte,FIGU index,de,https://www.figu.org/figu-kontaktberichte,index,Contact report PDF index,link-only,2026-08-12
+figu-reader-questions,FIGU Leserfragen,FIGU index,de,https://www.figu.org/leserfragen,index,Reader questions PDF index,link-only,2026-08-12
+figu-open-letter,FIGU Offener Brief,FIGU index,de,https://www.figu.org/offener-brief,index,Open letter index,link-only,2026-08-12
+figu-open-words,FIGU Offene Worte,FIGU index,de,https://www.figu.org/offene-worte,index,Open words index,link-only,2026-08-12
+figu-advisor,FIGU Ratgeber,FIGU index,de,https://www.figu.org/ratgeber,index,Guide PDF index,link-only,2026-08-12
+figu-time-signs,FIGU Zeitzeichen,FIGU index,de,https://www.figu.org/zeitzeichen,index,Periodical PDF index,link-only,2026-08-12
+gratisschriften,Gratisschriften,FIGU index,de,https://www.figu.org/gratisschriften,index,Direct PDF links collected in this repository,link-only,2026-08-12
+figu-information-writings,Informationsschriften,FIGU index,de,https://www.figu.org/informationsschriften,index,Information PDF index,link-only,2026-08-12
+figu-small-writings,Kleinschriften,FIGU index,de,https://www.figu.org/kleinschriften,index,Small publication PDF index,link-only,2026-08-12
+figu-reading-samples,Leseproben,FIGU index,de,https://www.figu.org/leseproben,index,Reading sample PDF index,link-only,2026-08-12
+figu-teaching-literature,Literatur zur Lehre,FIGU index,de,https://www.figu.org/literatur-lehre,index,Teaching literature entry point,link-only,2026-08-12
+figu-extraterrestrial-literature,Literatur zu Erdfremden,FIGU index,de,https://www.figu.org/literatur-erdfremde,index,Extraterrestrial literature entry point,link-only,2026-08-12
+figu-literature,Literatur Meditation und Frieden,FIGU index,de,https://www.figu.org/literatur,index,General literature entry point,link-only,2026-08-12

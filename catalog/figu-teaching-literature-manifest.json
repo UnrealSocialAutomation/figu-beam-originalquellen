@@ -1,0 +1,36 @@
+{
+  "page_url": "https://www.figu.org/literatur-lehre",
+  "fetched_at": "2026-08-12T09:00:21.159941+00:00",
+  "local_directory": "documents/figu-teaching-literature",
+  "pdf_count": 4,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/der_wahre_motor_des_denkens.pdf",
+      "filename": "der_wahre_motor_des_denkens.pdf",
+      "status": "skipped_existing",
+      "bytes": 68996,
+      "sha256": "c97ecf3e73ac9f6b0b9f5870164d0c82d9be49e70d2e2a9db050bbe9b685424c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/mensch_du_bist_ein_schoepferisches_wesen.pdf",
+      "filename": "mensch_du_bist_ein_schoepferisches_wesen.pdf",
+      "status": "skipped_existing",
+      "bytes": 66802,
+      "sha256": "ab974dfcb9812992d969e25a9401b69d3da763ed42c8110e8c069b1a2c5b7484"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

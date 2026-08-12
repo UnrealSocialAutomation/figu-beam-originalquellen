@@ -1,0 +1,1387 @@
+{
+  "page_url": "https://www.figu.org/zeitzeichen",
+  "fetched_at": "2026-08-12T09:00:20.442339+00:00",
+  "local_directory": "documents/figu-time-signs",
+  "pdf_count": 197,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_001.pdf",
+      "filename": "figu_zeitzeichen_001.pdf",
+      "status": "skipped_existing",
+      "bytes": 513360,
+      "sha256": "eb48788612f4e11695ccaa09907442bf3981478bc8167d85e9bb07546e25fc0a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_002.pdf",
+      "filename": "figu_zeitzeichen_002.pdf",
+      "status": "skipped_existing",
+      "bytes": 184077,
+      "sha256": "c62313bb8f528203e73ee7c987e1ec25ce796afb8717565d77a2ad196a5a4464"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_003.pdf",
+      "filename": "figu_zeitzeichen_003.pdf",
+      "status": "skipped_existing",
+      "bytes": 167693,
+      "sha256": "51b6b95cb495f553a4f564b0a652fce96b28edef51e43879f2f14a29a16be82d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_004.pdf",
+      "filename": "figu_zeitzeichen_004.pdf",
+      "status": "skipped_existing",
+      "bytes": 133977,
+      "sha256": "e04ff9a7d2f7c548b8cca36ee6ced4703f29cc4c920602530efe5915e17e79e7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_005.pdf",
+      "filename": "figu_zeitzeichen_005.pdf",
+      "status": "skipped_existing",
+      "bytes": 5548593,
+      "sha256": "c7842c4a48af0dba11ce1b78f87a34f93b76ab21de3549306fdc796c3f0414f4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_006.pdf",
+      "filename": "figu_zeitzeichen_006.pdf",
+      "status": "skipped_existing",
+      "bytes": 240285,
+      "sha256": "aff141ea6421f95a65bd7084bdb05534d1a1e5ed0690a1817fede6f300e7b07d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_007.pdf",
+      "filename": "figu_zeitzeichen_007.pdf",
+      "status": "skipped_existing",
+      "bytes": 523163,
+      "sha256": "3039279caa3aad0a79426586462c3c02f34488500733791139c92af5fee9339f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_008.pdf",
+      "filename": "figu_zeitzeichen_008.pdf",
+      "status": "skipped_existing",
+      "bytes": 210477,
+      "sha256": "fbc3fe22a215a0d54fc3a2918868261d7029f9b0bfb30b9d7e8574d68d002327"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_009.pdf",
+      "filename": "figu_zeitzeichen_009.pdf",
+      "status": "skipped_existing",
+      "bytes": 244214,
+      "sha256": "eb3f8118514d211498af908a6826809fdb2d55e6017456dd654bd154ca1d6507"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_010.pdf",
+      "filename": "figu_zeitzeichen_010.pdf",
+      "status": "skipped_existing",
+      "bytes": 228653,
+      "sha256": "235a87a4e99478974b2a7f60bbc95c0c350c09662c107574961108c82423608a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_011.pdf",
+      "filename": "figu_zeitzeichen_011.pdf",
+      "status": "skipped_existing",
+      "bytes": 261105,
+      "sha256": "d7f05250cb7fd377b62e49402eb8169cd579e2965d0faebd7db3c92b0779f3e3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_012.pdf",
+      "filename": "figu_zeitzeichen_012.pdf",
+      "status": "skipped_existing",
+      "bytes": 1712473,
+      "sha256": "1965786d207e011412bc7e93b03214291f91377ab828b7b537dbeae0ee50f1d6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_013.pdf",
+      "filename": "figu_zeitzeichen_013.pdf",
+      "status": "skipped_existing",
+      "bytes": 411837,
+      "sha256": "a98db52cec033556837e58979d697e9c0e93180decd89c8b9a75928982769187"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_014.pdf",
+      "filename": "figu_zeitzeichen_014.pdf",
+      "status": "skipped_existing",
+      "bytes": 336582,
+      "sha256": "387c0e14c5e2fa9fad2ee74695fa957c591ad70ab34f0cf6b524668f97500e01"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_015.pdf",
+      "filename": "figu_zeitzeichen_015.pdf",
+      "status": "skipped_existing",
+      "bytes": 258247,
+      "sha256": "429aa6489545a8563d5401eac720b71a4c0b75b4be26c74651fd2c426fa81447"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_016.pdf",
+      "filename": "figu_zeitzeichen_016.pdf",
+      "status": "skipped_existing",
+      "bytes": 1948701,
+      "sha256": "feadc2ffcbc125e4ae2787ad467acd26329e82abb485ff7856a2ffec78797ab8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_017.pdf",
+      "filename": "figu_zeitzeichen_017.pdf",
+      "status": "skipped_existing",
+      "bytes": 194592,
+      "sha256": "6416c7fcfa070f3f795328899b835a93789d14766b76090dc6b5a3ed3e08d130"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_018.pdf",
+      "filename": "figu_zeitzeichen_018.pdf",
+      "status": "skipped_existing",
+      "bytes": 201433,
+      "sha256": "b51f70336d4730d7c1f6843c2b7017f8658ac4c1962295a3b3bd1a18d7d38ec7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_019.pdf",
+      "filename": "figu_zeitzeichen_019.pdf",
+      "status": "skipped_existing",
+      "bytes": 146919,
+      "sha256": "e5da00403ecd84a613e3bf8bc9accc9e9a39870f9a8f9bec238934e22f2cf587"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_020.pdf",
+      "filename": "figu_zeitzeichen_020.pdf",
+      "status": "skipped_existing",
+      "bytes": 500524,
+      "sha256": "56952c24cda2fac6ef9827ad3d0c5511288f4115af6ed4b198ce7b0c64342496"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_021.pdf",
+      "filename": "figu_zeitzeichen_021.pdf",
+      "status": "skipped_existing",
+      "bytes": 338281,
+      "sha256": "238adc3dad134a2ac974df955b64e7a2b646335e3a23dcd62b06080dc7b762c9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_022.pdf",
+      "filename": "figu_zeitzeichen_022.pdf",
+      "status": "skipped_existing",
+      "bytes": 556847,
+      "sha256": "e0a8216d657cafecb88bc04b288cf4d5151da166367cc7f6424c772bfae6f56d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_023.pdf",
+      "filename": "figu_zeitzeichen_023.pdf",
+      "status": "skipped_existing",
+      "bytes": 660527,
+      "sha256": "7ba124f49a2ae6cedc2d234820ac2c7880ff40e13f0234b334342a199b63edff"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_024.pdf",
+      "filename": "figu_zeitzeichen_024.pdf",
+      "status": "skipped_existing",
+      "bytes": 429007,
+      "sha256": "dfa8636b194286a7bbacd250ed807dbb227d6016494ecd3ae3c877e4eda8611b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_025.pdf",
+      "filename": "figu_zeitzeichen_025.pdf",
+      "status": "skipped_existing",
+      "bytes": 3162892,
+      "sha256": "b37b68ae1cb0a69d4fc3e74f539f2405c2fe4cf34ee86b7ac783bf3bdac81363"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_026.pdf",
+      "filename": "figu_zeitzeichen_026.pdf",
+      "status": "skipped_existing",
+      "bytes": 3368866,
+      "sha256": "8e595ed3fc09a3b00b171a9b432132f3581e1c4918cbafd210a35e0cee9332a8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_027.pdf",
+      "filename": "figu_zeitzeichen_027.pdf",
+      "status": "skipped_existing",
+      "bytes": 2670285,
+      "sha256": "f9919c7d7ad469ab800d9c8903bfbf3ad2960f7b705374c79441a8d596a91711"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_028.pdf",
+      "filename": "figu_zeitzeichen_028.pdf",
+      "status": "skipped_existing",
+      "bytes": 1393286,
+      "sha256": "d2ee3d27cf7961416395135e1f26c75306fa96c511751107a70f7a1dc44bd89a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_029.pdf",
+      "filename": "figu_zeitzeichen_029.pdf",
+      "status": "skipped_existing",
+      "bytes": 963233,
+      "sha256": "10dbfe99756c92798d09e59fd1f8aff2c7ef6c6e5080a99b1733d107c7303e9d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_030.pdf",
+      "filename": "figu_zeitzeichen_030.pdf",
+      "status": "skipped_existing",
+      "bytes": 5390199,
+      "sha256": "d03adb122d5dda14f9a3261fdc8f2610bbca05a7868de4996b556379622de10e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_031.pdf",
+      "filename": "figu_zeitzeichen_031.pdf",
+      "status": "skipped_existing",
+      "bytes": 527615,
+      "sha256": "5e2e9cafd6959f786763e3e6c5039baf4c52297f42c7518f8ae64300638b9fa6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_032.pdf",
+      "filename": "figu_zeitzeichen_032.pdf",
+      "status": "skipped_existing",
+      "bytes": 1208961,
+      "sha256": "fa508944dd24fdd6008b0f13bace72001cea178d64f62c9878bfefc7cab65245"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_033.pdf",
+      "filename": "figu_zeitzeichen_033.pdf",
+      "status": "skipped_existing",
+      "bytes": 648898,
+      "sha256": "c27841a45162f691ba57a708cecc7778943a6d8da412d4e1842014f00246432d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_034.pdf",
+      "filename": "figu_zeitzeichen_034.pdf",
+      "status": "skipped_existing",
+      "bytes": 2782172,
+      "sha256": "68008f1e4b0d6a89a6799868d84dfc7f8f00feecf40962823672ca7511eb42ca"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_035.pdf",
+      "filename": "figu_zeitzeichen_035.pdf",
+      "status": "skipped_existing",
+      "bytes": 1142242,
+      "sha256": "06526ff18d885086ee4910c6f444cf0dbb80f2dc3fc8e03bf69638e73a878a60"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_036.pdf",
+      "filename": "figu_zeitzeichen_036.pdf",
+      "status": "skipped_existing",
+      "bytes": 1447581,
+      "sha256": "8d5e7dcd226bc2e04b1c5cc9b9d1a038899422239a758ca03c522c96c5a60832"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_037.pdf",
+      "filename": "figu_zeitzeichen_037.pdf",
+      "status": "skipped_existing",
+      "bytes": 536093,
+      "sha256": "b926c9bed553e4005428ba19b1639d07d7cb9ad22fd8e94cacb2d81da925e79a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_038.pdf",
+      "filename": "figu_zeitzeichen_038.pdf",
+      "status": "skipped_existing",
+      "bytes": 1148654,
+      "sha256": "657750a26c50ee9bb313f2f7a2054180eca128e21f5e62983c57808019d91502"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_039.pdf",
+      "filename": "figu_zeitzeichen_039.pdf",
+      "status": "skipped_existing",
+      "bytes": 1474946,
+      "sha256": "37f209079b74b22b28d03ae3e8a3cf4c19d19cf15fb65f09513fe4afc1d30b89"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_040.pdf",
+      "filename": "figu_zeitzeichen_040.pdf",
+      "status": "skipped_existing",
+      "bytes": 1166770,
+      "sha256": "d172a3e76edada4813656990ce1adf3dc47f3bd6e918b4dc93255ccb64d02536"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_041.pdf",
+      "filename": "figu_zeitzeichen_041.pdf",
+      "status": "skipped_existing",
+      "bytes": 1095019,
+      "sha256": "aa03990a9aeb718ff384e844dca0803d9cb0d40322588b309bfef1507acaae3e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_042.pdf",
+      "filename": "figu_zeitzeichen_042.pdf",
+      "status": "skipped_existing",
+      "bytes": 2335171,
+      "sha256": "fdb860ef5fa03052673d320a9128e4942b03f0b1fafe2b08895bdbd6d643a253"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_043.pdf",
+      "filename": "figu_zeitzeichen_043.pdf",
+      "status": "skipped_existing",
+      "bytes": 1887781,
+      "sha256": "08218250b0b56b3c6869423b6c5db20ec0ade1bba4b04e45ff39bc5afd4aebf4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_044.pdf",
+      "filename": "figu_zeitzeichen_044.pdf",
+      "status": "skipped_existing",
+      "bytes": 1388869,
+      "sha256": "165199741c7aa17afc4fedf3e3737fe317c94875c9c492fda490dce4f7a25a73"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_045.pdf",
+      "filename": "figu_zeitzeichen_045.pdf",
+      "status": "skipped_existing",
+      "bytes": 677972,
+      "sha256": "ebe4606cafbbbecc4bd3d168539a6cd23c92e9fa071091db901d7d8f33312ff3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_046.pdf",
+      "filename": "figu_zeitzeichen_046.pdf",
+      "status": "skipped_existing",
+      "bytes": 1883853,
+      "sha256": "353468c00d437dc917dedf1620c280bf13cf558222a4b398613bee3c4fbd86ef"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_047.pdf",
+      "filename": "figu_zeitzeichen_047.pdf",
+      "status": "skipped_existing",
+      "bytes": 10471859,
+      "sha256": "d7d3e89163ebd1685fe32c539f5c5c79a94d073cb3a8c310971a046bcfb583ae"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_048.pdf",
+      "filename": "figu_zeitzeichen_048.pdf",
+      "status": "skipped_existing",
+      "bytes": 1936684,
+      "sha256": "92c567ec56468dee17e12184876905b87536251bba4914bcaae8dd08e36c12c6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_049.pdf",
+      "filename": "figu_zeitzeichen_049.pdf",
+      "status": "skipped_existing",
+      "bytes": 1658979,
+      "sha256": "2aa2136fcf5a1f305ad01ce271fcda93f17c8c4ceaa0d97a587e3189dd3a52d4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_050.pdf",
+      "filename": "figu_zeitzeichen_050.pdf",
+      "status": "skipped_existing",
+      "bytes": 2478548,
+      "sha256": "27ee34f19267fb0d9875ed9f5e43062d24c09e247d40cb81a52712025bb9e761"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_051.pdf",
+      "filename": "figu_zeitzeichen_051.pdf",
+      "status": "skipped_existing",
+      "bytes": 969431,
+      "sha256": "9b6c77e6d16763786b5140ecc4b4c9a48a8cb9c76021bedd9ca2df35b9eb289a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_052.pdf",
+      "filename": "figu_zeitzeichen_052.pdf",
+      "status": "skipped_existing",
+      "bytes": 802933,
+      "sha256": "24db86d6531e96443eb6145c39d31c3df80b3750d7b10f61bb7188fdebae12dc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_053.pdf",
+      "filename": "figu_zeitzeichen_053.pdf",
+      "status": "skipped_existing",
+      "bytes": 385166,
+      "sha256": "a747b16f12e0fdc189c68b2c98d68e56265900cf57c7e432be885b92d8dddead"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_054.pdf",
+      "filename": "figu_zeitzeichen_054.pdf",
+      "status": "skipped_existing",
+      "bytes": 3076793,
+      "sha256": "6eeed0eac865913e4a64eb8e09e92fbd02937a34da7860100b23c742b11c361e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_055.pdf",
+      "filename": "figu_zeitzeichen_055.pdf",
+      "status": "skipped_existing",
+      "bytes": 449677,
+      "sha256": "a82307a5ae23c543e1b25c067a8bbe8e4d54020a7039a583e35a1e46a21993e2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_056.pdf",
+      "filename": "figu_zeitzeichen_056.pdf",
+      "status": "skipped_existing",
+      "bytes": 650396,
+      "sha256": "5137331f729a1f58a0260680aa2655782ff622cd7f1a25f98b94aeb2a2d80271"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_057.pdf",
+      "filename": "figu_zeitzeichen_057.pdf",
+      "status": "skipped_existing",
+      "bytes": 463846,
+      "sha256": "b3a0dd364590f186b8749e8466af44b9d7d456dfe3f44420be735cf379e6d1ec"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_058.pdf",
+      "filename": "figu_zeitzeichen_058.pdf",
+      "status": "skipped_existing",
+      "bytes": 477305,
+      "sha256": "471c1f4c671c2d4b97cc9ba11e6e5b76c87fc603d2ead9ed8718108caf46f063"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_059.pdf",
+      "filename": "figu_zeitzeichen_059.pdf",
+      "status": "skipped_existing",
+      "bytes": 646610,
+      "sha256": "598c45f970a4e2703f8e9614622b46bc66532c7643f16b64eb56d9d31fe091c0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_060.pdf",
+      "filename": "figu_zeitzeichen_060.pdf",
+      "status": "skipped_existing",
+      "bytes": 598564,
+      "sha256": "5ec0e7e27eb96c617937e328bdedd9ac953e380288d46e700c5881ea4a0260dd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_061.pdf",
+      "filename": "figu_zeitzeichen_061.pdf",
+      "status": "skipped_existing",
+      "bytes": 566510,
+      "sha256": "0374e8030afbab0a8565b5afa1e1c6f1150da13272f9e1f8ea04c2f099f7e407"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_062.pdf",
+      "filename": "figu_zeitzeichen_062.pdf",
+      "status": "skipped_existing",
+      "bytes": 649975,
+      "sha256": "92482833570ffc26d76ad20b303bdd58e920a8bcfdc6cf475f511c5eed4737cb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_063.pdf",
+      "filename": "figu_zeitzeichen_063.pdf",
+      "status": "skipped_existing",
+      "bytes": 697566,
+      "sha256": "7ff03889fbd2f26d5dd1d1713af2a0571c8763b7940fdeae8a1f840bed988d14"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_064.pdf",
+      "filename": "figu_zeitzeichen_064.pdf",
+      "status": "skipped_existing",
+      "bytes": 716714,
+      "sha256": "55903c4098a8b891f0cd8cddaa39062b3c3cafd0745b3e6515aa74b53b3b09d3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_065.pdf",
+      "filename": "figu_zeitzeichen_065.pdf",
+      "status": "skipped_existing",
+      "bytes": 687605,
+      "sha256": "44765b1e57c1bb41c431ae4ffe5d4b4a74ec45418d2172e0d37c18ea1ef556fb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_066.pdf",
+      "filename": "figu_zeitzeichen_066.pdf",
+      "status": "skipped_existing",
+      "bytes": 728379,
+      "sha256": "c0c20569291e4f5681fa8f548815454722c033e8c994f5c6041ee046a42a92ac"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_067.pdf",
+      "filename": "figu_zeitzeichen_067.pdf",
+      "status": "skipped_existing",
+      "bytes": 670521,
+      "sha256": "891e9665c52f5c734972f5781b6609be69414527b424f558dfa6b8103a3e9c11"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_068.pdf",
+      "filename": "figu_zeitzeichen_068.pdf",
+      "status": "skipped_existing",
+      "bytes": 494268,
+      "sha256": "248be4420c6ff6d405e82a83d632242703cf67dff201727e9f009c605a5a5d74"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_069.pdf",
+      "filename": "figu_zeitzeichen_069.pdf",
+      "status": "skipped_existing",
+      "bytes": 616938,
+      "sha256": "81d0e3e717d6599da4b04a179ccfe26f25fce81ae270018d0ba45e4292e36e4c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_070.pdf",
+      "filename": "figu_zeitzeichen_070.pdf",
+      "status": "skipped_existing",
+      "bytes": 958355,
+      "sha256": "1992a1c661e410e7850b33cbd5e9949d1de508d497a30cdb0cea72858625c2b0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_071.pdf",
+      "filename": "figu_zeitzeichen_071.pdf",
+      "status": "skipped_existing",
+      "bytes": 3184106,
+      "sha256": "199d8d4e629362a57f16cbf27f46f44dcef40490ac66b3a661436489edb19134"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_072.pdf",
+      "filename": "figu_zeitzeichen_072.pdf",
+      "status": "skipped_existing",
+      "bytes": 630500,
+      "sha256": "462c7ba20919ef3295dde986ea12845ab237ee53d63a54db46fdd560410231f6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_073.pdf",
+      "filename": "figu_zeitzeichen_073.pdf",
+      "status": "skipped_existing",
+      "bytes": 3379097,
+      "sha256": "cc1543c3f791af266a762acc42cbdb8b4767c7c882ea69af3ebf8d23c4a7884f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_074.pdf",
+      "filename": "figu_zeitzeichen_074.pdf",
+      "status": "skipped_existing",
+      "bytes": 822891,
+      "sha256": "de5bd9fad7b910b1b26edfbd285dc546911c0291cf83a16301a08d562f3ae9eb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_075.pdf",
+      "filename": "figu_zeitzeichen_075.pdf",
+      "status": "skipped_existing",
+      "bytes": 462168,
+      "sha256": "acadc3c2a46f89c080ab10ec88f65d0bfe4aba5df92d246d8cc91c95c80ba3d4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_076.pdf",
+      "filename": "figu_zeitzeichen_076.pdf",
+      "status": "skipped_existing",
+      "bytes": 594093,
+      "sha256": "125a01ef73ca310aa4f0bade0376f91f14a2de734a031a1075bbe5b7bed22ff7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_077.pdf",
+      "filename": "figu_zeitzeichen_077.pdf",
+      "status": "skipped_existing",
+      "bytes": 560183,
+      "sha256": "69b5223191c170c1828b6667398a10410d31f38dbf7d1a19ccfbc90d9a6981ba"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_078.pdf",
+      "filename": "figu_zeitzeichen_078.pdf",
+      "status": "skipped_existing",
+      "bytes": 666005,
+      "sha256": "93445def5353e9aa6dba0ae9fc8d3c5a08c67a8c8059e223ab9a2eca5e289df3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_079.pdf",
+      "filename": "figu_zeitzeichen_079.pdf",
+      "status": "skipped_existing",
+      "bytes": 614711,
+      "sha256": "5e6e2752419494f83e2c3b51fe8c3b48f34aa397e61678283f0c8f7f2ea7a2a9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_080.pdf",
+      "filename": "figu_zeitzeichen_080.pdf",
+      "status": "skipped_existing",
+      "bytes": 583168,
+      "sha256": "a2ce87fe69f2b0a52ca14231058b463853899c21071f736a0d7c8e78d9f83a73"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_081.pdf",
+      "filename": "figu_zeitzeichen_081.pdf",
+      "status": "skipped_existing",
+      "bytes": 651977,
+      "sha256": "6e3363a7923b7bb1bacf4c676b08dbcf88e576289b58154c38a3b144ff9a5268"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_082.pdf",
+      "filename": "figu_zeitzeichen_082.pdf",
+      "status": "skipped_existing",
+      "bytes": 791657,
+      "sha256": "84e7774c7e79580612e5bedace61cf7b594ed1350cbf1277bc2f722800e4e5e4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_083.pdf",
+      "filename": "figu_zeitzeichen_083.pdf",
+      "status": "skipped_existing",
+      "bytes": 551015,
+      "sha256": "27bf2a3ab69d0ed03d20ba9f5956d2869a2fd8792d7d48967c64ea733fc7ea4c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_083_n.pdf",
+      "filename": "figu_zeitzeichen_083_n.pdf",
+      "status": "skipped_existing",
+      "bytes": 551015,
+      "sha256": "27bf2a3ab69d0ed03d20ba9f5956d2869a2fd8792d7d48967c64ea733fc7ea4c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_084.pdf",
+      "filename": "figu_zeitzeichen_084.pdf",
+      "status": "skipped_existing",
+      "bytes": 779538,
+      "sha256": "12c53abd881e1bf971f51ab6675910161a9927122630d971bc90700c95adb08c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_085.pdf",
+      "filename": "figu_zeitzeichen_085.pdf",
+      "status": "skipped_existing",
+      "bytes": 636844,
+      "sha256": "222346cdc0d106cc755b20482c92da42080c0695363ffc91d26ad2d661fe00c5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_086.pdf",
+      "filename": "figu_zeitzeichen_086.pdf",
+      "status": "skipped_existing",
+      "bytes": 1009072,
+      "sha256": "bfc682b3a87e5e6a04ee0ecd9067b7c7d93ca5c3a88558a7494fd5039f310902"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_088.pdf",
+      "filename": "figu_zeitzeichen_088.pdf",
+      "status": "skipped_existing",
+      "bytes": 620435,
+      "sha256": "2df9fff366f2fa101fa75d605d3db7592e49382c5dd16ce9349ccecc31d3e2da"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_089.pdf",
+      "filename": "figu_zeitzeichen_089.pdf",
+      "status": "skipped_existing",
+      "bytes": 636616,
+      "sha256": "aa461c78d4ab77f5640f440d929f27645d92a18898719dde0ecd8baded031ba9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_090.pdf",
+      "filename": "figu_zeitzeichen_090.pdf",
+      "status": "skipped_existing",
+      "bytes": 3225116,
+      "sha256": "7ffd770e1dac82eb1d4241c7ccb3ee2356ad8f8e112fb7f4043f2d36119f8008"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_091.pdf",
+      "filename": "figu_zeitzeichen_091.pdf",
+      "status": "skipped_existing",
+      "bytes": 4161454,
+      "sha256": "d889f995a6dbda1cf5d50a69ebdff12ee8786bce363f9b0230c5553275bfc481"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_092.pdf",
+      "filename": "figu_zeitzeichen_092.pdf",
+      "status": "skipped_existing",
+      "bytes": 5728342,
+      "sha256": "8a7bce19e674477042f32a55b55c4d155d3a798a99f71cf2f28e87aa17f57436"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_093.pdf",
+      "filename": "figu_zeitzeichen_093.pdf",
+      "status": "skipped_existing",
+      "bytes": 807436,
+      "sha256": "fefc711c2028fbf2d65c3a7cee1963cd77bd3af692e71730c55b63d8483b6410"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_094.pdf",
+      "filename": "figu_zeitzeichen_094.pdf",
+      "status": "skipped_existing",
+      "bytes": 1470170,
+      "sha256": "b66fbe3b624a5b41dc0cb3780eceb3d37c5a30c9d225fa7876a920bdc03ccc3e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_095.pdf",
+      "filename": "figu_zeitzeichen_095.pdf",
+      "status": "skipped_existing",
+      "bytes": 971684,
+      "sha256": "fe61a64eab34db8301c541284b45c0222d4c21e17d711eec0e664dd274d8aa5e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_096.pdf",
+      "filename": "figu_zeitzeichen_096.pdf",
+      "status": "skipped_existing",
+      "bytes": 1151975,
+      "sha256": "4c1eb3f444e83b2a4ba479ea34a0117ae45408bdb431f801378aeb65fc98cc26"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_097.pdf",
+      "filename": "figu_zeitzeichen_097.pdf",
+      "status": "skipped_existing",
+      "bytes": 500765,
+      "sha256": "f4850928b2af02b82ee86c5fee9e3a31ebdbcc6f662bc581cb45debc20306176"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_098.pdf",
+      "filename": "figu_zeitzeichen_098.pdf",
+      "status": "skipped_existing",
+      "bytes": 851953,
+      "sha256": "0fd94a3b17904814429a6deff4ab410bd2ad2a98eb07091c61401636c89e534b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_099.pdf",
+      "filename": "figu_zeitzeichen_099.pdf",
+      "status": "skipped_existing",
+      "bytes": 635492,
+      "sha256": "8b706a3cf57701e1efe08237e0d6f41b867773d94e436602efad15d86ac049b6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_100n.pdf",
+      "filename": "figu_zeitzeichen_100n.pdf",
+      "status": "skipped_existing",
+      "bytes": 586519,
+      "sha256": "13475e1325950d149d58167f48892878578f49e713bd342fe14d0047f84985de"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_101.pdf",
+      "filename": "figu_zeitzeichen_101.pdf",
+      "status": "skipped_existing",
+      "bytes": 572520,
+      "sha256": "854685b12d13090d752e94462b55abac32c431394159c687ee9888274a996a54"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_102.pdf",
+      "filename": "figu_zeitzeichen_102.pdf",
+      "status": "skipped_existing",
+      "bytes": 568347,
+      "sha256": "f7c3ba6b99a9f7a8a58ba68b735125eeb1aa1f8ab8a91269ce0eed513a43caa6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_103.pdf",
+      "filename": "figu_zeitzeichen_103.pdf",
+      "status": "skipped_existing",
+      "bytes": 1093539,
+      "sha256": "d0d9e5858bc2d6c6105dd5c5902b23526b94e643fd5131cc45de339430cb19b6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_104.pdf",
+      "filename": "figu_zeitzeichen_104.pdf",
+      "status": "skipped_existing",
+      "bytes": 1049597,
+      "sha256": "236fa3f2b6c4415a7a4c653d7fa5ed8ad093e3736274f441319cdf95fef4930e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_105.pdf",
+      "filename": "figu_zeitzeichen_105.pdf",
+      "status": "skipped_existing",
+      "bytes": 2165632,
+      "sha256": "5e2b5fefe0fea65b5e758881d93d4f5aa892bcc1b32dc09550e2afb60ca1df85"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_106.pdf",
+      "filename": "figu_zeitzeichen_106.pdf",
+      "status": "skipped_existing",
+      "bytes": 1090631,
+      "sha256": "6fec92ac3ea71621232dcec6d284744c361693064b78d298807e0b733ec602e6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_107.pdf",
+      "filename": "figu_zeitzeichen_107.pdf",
+      "status": "skipped_existing",
+      "bytes": 1258261,
+      "sha256": "94ddc693822522107e6c2e5a245e21cd4f15781ed5a3ae6f6cff90f344ab0bbf"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_108.pdf",
+      "filename": "figu_zeitzeichen_108.pdf",
+      "status": "skipped_existing",
+      "bytes": 1097708,
+      "sha256": "d6011ead7bd3c993f555454841bd39fb637982397bfbc2e142bdeb88f9b21d41"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_109.pdf",
+      "filename": "figu_zeitzeichen_109.pdf",
+      "status": "skipped_existing",
+      "bytes": 2081910,
+      "sha256": "a070e86775459d37e9601a9a994792c1601fb20796bf2ee6c15faafab148c624"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_110.pdf",
+      "filename": "figu_zeitzeichen_110.pdf",
+      "status": "skipped_existing",
+      "bytes": 1673593,
+      "sha256": "8703e04e4dd8ca8121a4443ba9d6a322aad1005655d270493fdf5e5029832b2b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_111.pdf",
+      "filename": "figu_zeitzeichen_111.pdf",
+      "status": "skipped_existing",
+      "bytes": 1334947,
+      "sha256": "2ccf8061db1bb20421435a19273bb147f28ea6be3c044abae8516de92f543c5e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_112.pdf",
+      "filename": "figu_zeitzeichen_112.pdf",
+      "status": "skipped_existing",
+      "bytes": 2034231,
+      "sha256": "f9b33c2594c3c3de31fd6eccd721734071b5e1567f24d845b3b1d6556486c429"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_113.pdf",
+      "filename": "figu_zeitzeichen_113.pdf",
+      "status": "skipped_existing",
+      "bytes": 1165455,
+      "sha256": "4d9a16a3d1e5e7f08cead067239dbc0d09a1bc031a31646de14540e767a29ad7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_114.pdf",
+      "filename": "figu_zeitzeichen_114.pdf",
+      "status": "skipped_existing",
+      "bytes": 994866,
+      "sha256": "85cb391d8fd259daf5dc3da98d846ebcb77094cfb5e7a3dc6258a98ef50f17cc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_115.pdf",
+      "filename": "figu_zeitzeichen_115.pdf",
+      "status": "skipped_existing",
+      "bytes": 1098387,
+      "sha256": "5cc06785957fc630b9bb8920b5a8aedf7bedb5bc7566dab5a11b27f1e36dd0b7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_116.pdf",
+      "filename": "figu_zeitzeichen_116.pdf",
+      "status": "skipped_existing",
+      "bytes": 2034155,
+      "sha256": "a800d673a1193c21356ae7bd2f44c5b2b263da07b5c734d0846243df039b8a7d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_117.pdf",
+      "filename": "figu_zeitzeichen_117.pdf",
+      "status": "skipped_existing",
+      "bytes": 838736,
+      "sha256": "ab690bf705428220d8c55917edda02570e98d1aae40f417d782fcdc9e4a1fd20"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_118.pdf",
+      "filename": "figu_zeitzeichen_118.pdf",
+      "status": "skipped_existing",
+      "bytes": 956995,
+      "sha256": "f6feefb8a0ecce761b87d04fe9992859ad69e9d9dd916a8067bc3c821e2f2eb5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_119.pdf",
+      "filename": "figu_zeitzeichen_119.pdf",
+      "status": "skipped_existing",
+      "bytes": 2784835,
+      "sha256": "1f3b00c08afd8ca14908b0ac43e217219435c92b871322577ef10d08e6636c8c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_120.pdf",
+      "filename": "figu_zeitzeichen_120.pdf",
+      "status": "skipped_existing",
+      "bytes": 3669551,
+      "sha256": "d65f2d84d81fe8b5445fc0e4f1d26dfde5e46847678a20289ac8d21f96935599"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_121.pdf",
+      "filename": "figu_zeitzeichen_121.pdf",
+      "status": "skipped_existing",
+      "bytes": 987198,
+      "sha256": "b8b8728b8bd0932f64eb12da68f9d86c328f0a9db79ac7313037f72f40bc3437"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_122.pdf",
+      "filename": "figu_zeitzeichen_122.pdf",
+      "status": "skipped_existing",
+      "bytes": 1025412,
+      "sha256": "4a7b0e8b586223aea93a6ce48e621f762c5300e1a234312b23b97eac21d6a0ef"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_123.pdf",
+      "filename": "figu_zeitzeichen_123.pdf",
+      "status": "skipped_existing",
+      "bytes": 1063431,
+      "sha256": "e69880933a30d7f3ae04320aa63720669f61fd0b85ea884b678ed5585eb85d59"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_124.pdf",
+      "filename": "figu_zeitzeichen_124.pdf",
+      "status": "skipped_existing",
+      "bytes": 1096184,
+      "sha256": "7aec5e724ccd6f7fca6558ecd25f9c92b76a0ad7df74559d680e55c03347c2df"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_125.pdf",
+      "filename": "figu_zeitzeichen_125.pdf",
+      "status": "skipped_existing",
+      "bytes": 1576623,
+      "sha256": "2199bfb5c9afb0503475cb66571d060fca43492afb2a07199a67c4346f231702"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_126.pdf",
+      "filename": "figu_zeitzeichen_126.pdf",
+      "status": "skipped_existing",
+      "bytes": 3138138,
+      "sha256": "7a56e10681146f70ec2dee83e1f3578e08c035071ff03c95d9916f03bf64876e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_127n.pdf",
+      "filename": "figu_zeitzeichen_127n.pdf",
+      "status": "skipped_existing",
+      "bytes": 2399481,
+      "sha256": "cea9be021eee36db6acd3f0515d65dbbbf17c0d6423e5b5c0784a26a33cff6e8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_128.pdf",
+      "filename": "figu_zeitzeichen_128.pdf",
+      "status": "skipped_existing",
+      "bytes": 2564003,
+      "sha256": "10e2cd1f10d7abcc0bdd1fa6285b2da9b4ca17ddfd78049122ddd30939d94180"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_129.pdf",
+      "filename": "figu_zeitzeichen_129.pdf",
+      "status": "skipped_existing",
+      "bytes": 2204801,
+      "sha256": "331649d78566980d1473759bca9a0e8802e86d3474b6d039e25cc32cfd6e4cac"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_130.pdf",
+      "filename": "figu_zeitzeichen_130.pdf",
+      "status": "skipped_existing",
+      "bytes": 1022869,
+      "sha256": "3fcb67f7eb6a32d4d4389ea13f4ad13372d0dddd53b9519736dd0760c0153eb0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_131.pdf",
+      "filename": "figu_zeitzeichen_131.pdf",
+      "status": "skipped_existing",
+      "bytes": 4034686,
+      "sha256": "2beada7c790c255cff547735bd96d3cc796b800130f0251754d35010c745ffa5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_132.pdf",
+      "filename": "figu_zeitzeichen_132.pdf",
+      "status": "skipped_existing",
+      "bytes": 1388441,
+      "sha256": "b2daf247a5eb0909216e6204e66cc9ae9e2b3981128a53369af69cdf98e4ce1a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_133.pdf",
+      "filename": "figu_zeitzeichen_133.pdf",
+      "status": "skipped_existing",
+      "bytes": 1767580,
+      "sha256": "a3767164da46f1df0c24177093712c6176c66a34b45b6ed34773bb5041943d9b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_134.pdf",
+      "filename": "figu_zeitzeichen_134.pdf",
+      "status": "skipped_existing",
+      "bytes": 1789140,
+      "sha256": "a322416144f9221411d5f0391bbdb1ff7fc0ece0838a62c9b0658e842ae8cd6b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_135.pdf",
+      "filename": "figu_zeitzeichen_135.pdf",
+      "status": "skipped_existing",
+      "bytes": 3886537,
+      "sha256": "0a3c35f9e3876fbb8b08c19b432df2423eef348439ce7ceefe1e9a9ef14360ce"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_136.pdf",
+      "filename": "figu_zeitzeichen_136.pdf",
+      "status": "skipped_existing",
+      "bytes": 2233401,
+      "sha256": "4f8c21bc6ad3d69e07850e7385c56c7127817eb680631e8200232383770dd8ab"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_137.pdf",
+      "filename": "figu_zeitzeichen_137.pdf",
+      "status": "skipped_existing",
+      "bytes": 5126528,
+      "sha256": "29a53bac4d84318e82b3eb86cbdead66201c8f27d9e275c44f84621fde989ac4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_138.pdf",
+      "filename": "figu_zeitzeichen_138.pdf",
+      "status": "skipped_existing",
+      "bytes": 1908643,
+      "sha256": "6b5ce0dbf085eefb6764f087291a2a3b21310ea2821940d81421037442d6e499"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_139.pdf",
+      "filename": "figu_zeitzeichen_139.pdf",
+      "status": "skipped_existing",
+      "bytes": 4425775,
+      "sha256": "192975f5de2bb1200dc13fa0bd2cf95c698ff0fc8962760cef00b01da3c0b484"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_140.pdf",
+      "filename": "figu_zeitzeichen_140.pdf",
+      "status": "skipped_existing",
+      "bytes": 1165878,
+      "sha256": "8ff8f0c255a2e63d7cb52c93c72fae50bc50bb96af75e21a3a26404c34fa7173"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_141.pdf",
+      "filename": "figu_zeitzeichen_141.pdf",
+      "status": "skipped_existing",
+      "bytes": 1024925,
+      "sha256": "fffd1f4d77dca65ac4b37682f72f9e04e5b38fdaac5ff4f69968dbe4940bc014"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_142.pdf",
+      "filename": "figu_zeitzeichen_142.pdf",
+      "status": "skipped_existing",
+      "bytes": 839610,
+      "sha256": "e5b1b429a94892fb21c8868fcda8b06ad53088a0bf7e6ada8bd083f03cd9338a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_143.pdf",
+      "filename": "figu_zeitzeichen_143.pdf",
+      "status": "skipped_existing",
+      "bytes": 708931,
+      "sha256": "8ccbe03371ffe685342740f00166f5b130b1cb5567da76bc1af06202aa0a7074"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_143_.pdf",
+      "filename": "figu_zeitzeichen_143_.pdf",
+      "status": "skipped_existing",
+      "bytes": 733484,
+      "sha256": "d2100e69db02e31fbc29b33c1b8c24c42b86d7f04f3322ec49a3cd89902e3c25"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_144.pdf",
+      "filename": "figu_zeitzeichen_144.pdf",
+      "status": "skipped_existing",
+      "bytes": 925694,
+      "sha256": "a5de631510bfcd2f110b20e29000bb39955d23697854dd5823216d5ef37958eb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_145.pdf",
+      "filename": "figu_zeitzeichen_145.pdf",
+      "status": "skipped_existing",
+      "bytes": 2729366,
+      "sha256": "343bd65216ea9b65ce2c3bf4777b2026c5f0e9bd8d8905f4a97feef8795209da"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_146.pdf",
+      "filename": "figu_zeitzeichen_146.pdf",
+      "status": "skipped_existing",
+      "bytes": 9077013,
+      "sha256": "c6e59e1cf89b7594408b3c159e683075cdf8770cf48d05bf0c35876fa6f38b3e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_147.pdf",
+      "filename": "figu_zeitzeichen_147.pdf",
+      "status": "skipped_existing",
+      "bytes": 4224627,
+      "sha256": "19d0a36b776c28408ba79dcd62e32c4c84f9a84266012de6dee2ad113e1f7f0c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_148.pdf",
+      "filename": "figu_zeitzeichen_148.pdf",
+      "status": "skipped_existing",
+      "bytes": 6033402,
+      "sha256": "14eff22167099ffa2669bf840d019442d9f83221ecb7ac61f33cccc0c9143462"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_149.pdf",
+      "filename": "figu_zeitzeichen_149.pdf",
+      "status": "skipped_existing",
+      "bytes": 2159864,
+      "sha256": "705b71eb058fc0384e764b5f5a017e25491eb666cd43d3bc1705881955a43f33"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_150.pdf",
+      "filename": "figu_zeitzeichen_150.pdf",
+      "status": "skipped_existing",
+      "bytes": 1102100,
+      "sha256": "e9c6e8468bf412541be192f6ca77af0f9daca05104cbe27bdc3c8367eef83284"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_151.pdf",
+      "filename": "figu_zeitzeichen_151.pdf",
+      "status": "skipped_existing",
+      "bytes": 3996236,
+      "sha256": "77bbb47aed48adff69a3ddbe935e9e4e17a593bca8dbbacf1d8013c5b1f1cba4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_152.pdf",
+      "filename": "figu_zeitzeichen_152.pdf",
+      "status": "skipped_existing",
+      "bytes": 1432493,
+      "sha256": "afa6031f67e924567e086bc8f5ed83bff47448f0e2ea5d4505ee91d52edf5a7d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_153.pdf",
+      "filename": "figu_zeitzeichen_153.pdf",
+      "status": "skipped_existing",
+      "bytes": 752592,
+      "sha256": "e03f337e52cc9fdf76a4940668e85d8b9a12d21b6e630ad9ab7c40e484909702"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_154.pdf",
+      "filename": "figu_zeitzeichen_154.pdf",
+      "status": "skipped_existing",
+      "bytes": 863250,
+      "sha256": "e351a4668e01af49e700118f8f086eec9a37e36fdafa6606fefebdd575990616"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_155.pdf",
+      "filename": "figu_zeitzeichen_155.pdf",
+      "status": "skipped_existing",
+      "bytes": 1088478,
+      "sha256": "fa1d7a7d20d37fd1584456ca7e229850abc7ad4e05b90a2c98299b291e193bfb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_156.pdf",
+      "filename": "figu_zeitzeichen_156.pdf",
+      "status": "skipped_existing",
+      "bytes": 2461437,
+      "sha256": "255a59f1b0feb3a8b592c8df0c34395faea4e50a42e56c5a23d107dbbc5cedc7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_157.pdf",
+      "filename": "figu_zeitzeichen_157.pdf",
+      "status": "skipped_existing",
+      "bytes": 1303815,
+      "sha256": "652537e71be2a138831d960412e1a13d8ff87b3a4006def9998f4cf6ef316cfd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_158.pdf",
+      "filename": "figu_zeitzeichen_158.pdf",
+      "status": "skipped_existing",
+      "bytes": 889484,
+      "sha256": "48b4d96cd3a2a2f3a1b89785809ccf6c89d15c34048f6581d2e0cf2dc0b46c28"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_159.pdf",
+      "filename": "figu_zeitzeichen_159.pdf",
+      "status": "skipped_existing",
+      "bytes": 995055,
+      "sha256": "70ae2ed9b635a5745932acf7c4c924a2c64e415d984accbf2944db61b424dd25"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_160.pdf",
+      "filename": "figu_zeitzeichen_160.pdf",
+      "status": "skipped_existing",
+      "bytes": 6798367,
+      "sha256": "bbf3aa89eb213eb5e023317639e7fbb5fc87cf54258eb353376846e86e73e633"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_161.pdf",
+      "filename": "figu_zeitzeichen_161.pdf",
+      "status": "skipped_existing",
+      "bytes": 1074236,
+      "sha256": "d386d5a92cace5cb6b1a35649428a768fae39754b2b51a3e378bc71aba85b8f2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_162.pdf",
+      "filename": "figu_zeitzeichen_162.pdf",
+      "status": "skipped_existing",
+      "bytes": 931311,
+      "sha256": "82aebe86ae00d149061cd7f0215465db0f61cc4ef0d0c59e3ef349c641a286e2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_163.pdf",
+      "filename": "figu_zeitzeichen_163.pdf",
+      "status": "skipped_existing",
+      "bytes": 1079131,
+      "sha256": "20d8832105a651a4945a5ffe90ff3a240ef7555f6ae9271966287e673ddcf841"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_164.pdf",
+      "filename": "figu_zeitzeichen_164.pdf",
+      "status": "skipped_existing",
+      "bytes": 1147538,
+      "sha256": "6a2439f59840c8b712e7a10db0da0cbc82b06475bfd669633cdeb68096b035ab"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_165.pdf",
+      "filename": "figu_zeitzeichen_165.pdf",
+      "status": "skipped_existing",
+      "bytes": 785566,
+      "sha256": "7729d97568039d5f0072edc599bf91c8f1e52320a348b0178852f4cb57e6c2db"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_166.pdf",
+      "filename": "figu_zeitzeichen_166.pdf",
+      "status": "skipped_existing",
+      "bytes": 825762,
+      "sha256": "885e5be5d4655795cc896cf8139f3b8a8e43cbdb200c8594b4036a97da3203bb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_167.pdf",
+      "filename": "figu_zeitzeichen_167.pdf",
+      "status": "skipped_existing",
+      "bytes": 635506,
+      "sha256": "b94353ab870673d423a4d340c855b8d9f389fc039ef0da0a8fc78e3e46fea125"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_168.pdf",
+      "filename": "figu_zeitzeichen_168.pdf",
+      "status": "skipped_existing",
+      "bytes": 957292,
+      "sha256": "7271c0d5cb2fa714b908a7c3e754142763498f4895fd21dfd5960bd6592cb51b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_169.pdf",
+      "filename": "figu_zeitzeichen_169.pdf",
+      "status": "skipped_existing",
+      "bytes": 5551525,
+      "sha256": "1eb885df4ea0cd547bc8eb8dd89ab42d0c333a4a46071af498e99857efb48ca9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_170.pdf",
+      "filename": "figu_zeitzeichen_170.pdf",
+      "status": "skipped_existing",
+      "bytes": 4881788,
+      "sha256": "78b03b6a1f598a1dd3b7db8f8bf9002463ee0f64c39218b7c3ef4f7492edf69d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_171.pdf",
+      "filename": "figu_zeitzeichen_171.pdf",
+      "status": "skipped_existing",
+      "bytes": 1219182,
+      "sha256": "e0647c7e39dd5fe91975b785982faf1ebb4027a2b01af93ddb7b4285700b1045"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_172.pdf",
+      "filename": "figu_zeitzeichen_172.pdf",
+      "status": "skipped_existing",
+      "bytes": 1101698,
+      "sha256": "c80a1bb281fe35e5344d2a04fed3da53b876871bf49c357316037abae64469e2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_173.pdf",
+      "filename": "figu_zeitzeichen_173.pdf",
+      "status": "skipped_existing",
+      "bytes": 1514645,
+      "sha256": "5f3e081e8c53dacc1f84d88678daf67d268a280348557bb82a2994019b889891"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_174.pdf",
+      "filename": "figu_zeitzeichen_174.pdf",
+      "status": "skipped_existing",
+      "bytes": 1428851,
+      "sha256": "e67de07597468820cee997dc69cb6f0df4464e9d5dd2c929e776c445e0c4f0e2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_175.pdf",
+      "filename": "figu_zeitzeichen_175.pdf",
+      "status": "skipped_existing",
+      "bytes": 1432448,
+      "sha256": "4d40a6cda1abf7e5cd6b4f068a2eba3c186f4454faba64fcef821594d729c499"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_176.pdf",
+      "filename": "figu_zeitzeichen_176.pdf",
+      "status": "skipped_existing",
+      "bytes": 1262832,
+      "sha256": "3c8cfb5bac66af61889b6387878bddd31253e062190febdc0f5d0fd65122530c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_177.pdf",
+      "filename": "figu_zeitzeichen_177.pdf",
+      "status": "skipped_existing",
+      "bytes": 5171435,
+      "sha256": "19abdb359f670fbdeeb8660c3204400b6fe45615aaac020519787845ebe61a4f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_178.pdf",
+      "filename": "figu_zeitzeichen_178.pdf",
+      "status": "skipped_existing",
+      "bytes": 1229012,
+      "sha256": "892f8dfed479df384b387dfe97c77e492dc80c3c05eba7a67f005f53d0b1e01a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_179.pdf",
+      "filename": "figu_zeitzeichen_179.pdf",
+      "status": "skipped_existing",
+      "bytes": 1233623,
+      "sha256": "e93433cd2ac2a9e0686987f7f9c642272ea6c77acfe856cf782a38fb8c8f129e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_180.pdf",
+      "filename": "figu_zeitzeichen_180.pdf",
+      "status": "skipped_existing",
+      "bytes": 1141507,
+      "sha256": "ac6a4195eba48c480a6868c3b33119dd9213a60e45ea1a421ab206ce542d3a63"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_181.pdf",
+      "filename": "figu_zeitzeichen_181.pdf",
+      "status": "skipped_existing",
+      "bytes": 956099,
+      "sha256": "4bbebf3e1e0439c9828603986fae54062939cdc87942cfec82f089b16dda09e6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_182.pdf",
+      "filename": "figu_zeitzeichen_182.pdf",
+      "status": "skipped_existing",
+      "bytes": 1062526,
+      "sha256": "77391ac38fc396349a8e9cde72818a979122e8a820e673bd82246b93761ec861"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_183.pdf",
+      "filename": "figu_zeitzeichen_183.pdf",
+      "status": "skipped_existing",
+      "bytes": 882594,
+      "sha256": "b2f7e600bbfd33ac5998bfd85498fedc54a971fde35b1c68ee291a4e201b7069"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_184.pdf",
+      "filename": "figu_zeitzeichen_184.pdf",
+      "status": "skipped_existing",
+      "bytes": 1030119,
+      "sha256": "8d7389895247bb231c5fd79df5cbcbd09f2c25de0f72ff8b3a06d72d2953f6f0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_185.pdf",
+      "filename": "figu_zeitzeichen_185.pdf",
+      "status": "skipped_existing",
+      "bytes": 1114343,
+      "sha256": "38d19cd09f534c3e2ef741e0902769c25ec01612c2c177551872c97061263d12"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_186.pdf",
+      "filename": "figu_zeitzeichen_186.pdf",
+      "status": "skipped_existing",
+      "bytes": 1295126,
+      "sha256": "be96bf917efa35b26d3f72655d2259cbf829afc1e3175b474f802dfe5fc803f8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_187.pdf",
+      "filename": "figu_zeitzeichen_187.pdf",
+      "status": "skipped_existing",
+      "bytes": 1291421,
+      "sha256": "032c42bab6ddc7faf7c4d7f138a38b257488d86ca7f2242f4aa8fbe20278881a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_188.pdf",
+      "filename": "figu_zeitzeichen_188.pdf",
+      "status": "skipped_existing",
+      "bytes": 1176996,
+      "sha256": "56f3fc3a09bcfd135789982c4780929546db8926231c8709a7ac016a30338751"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_189.pdf",
+      "filename": "figu_zeitzeichen_189.pdf",
+      "status": "skipped_existing",
+      "bytes": 798863,
+      "sha256": "4057a951abd84fbf848fa5fe2a82efbe2d89b0cf4e19219dcbea6456207dda7b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_190.pdf",
+      "filename": "figu_zeitzeichen_190.pdf",
+      "status": "skipped_existing",
+      "bytes": 940715,
+      "sha256": "40411a68ddd4a3d8f9eb77ba8db81dafcca31bb671b5ed55d5a0c290ba3e2ebe"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_191.pdf",
+      "filename": "figu_zeitzeichen_191.pdf",
+      "status": "skipped_existing",
+      "bytes": 1307952,
+      "sha256": "55578f94069945d1b3e49634e94540a88c8bd3dcd6f7ae252eb568e8e017da2e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_192.pdf",
+      "filename": "figu_zeitzeichen_192.pdf",
+      "status": "skipped_existing",
+      "bytes": 2260754,
+      "sha256": "f5d7cf889857eaeda662be1bc1475205bd10bef4123c43941bb25b539ef26d40"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_193.pdf",
+      "filename": "figu_zeitzeichen_193.pdf",
+      "status": "skipped_existing",
+      "bytes": 1200837,
+      "sha256": "51625f035450f1d5d39e8e147587fd72897305c719e9e5fe8e0091e8fac599bc"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_zeitzeichen/figu_zeitzeichen_194.pdf",
+      "filename": "figu_zeitzeichen_194.pdf",
+      "status": "skipped_existing",
+      "bytes": 1239781,
+      "sha256": "a141c78b8d231b6cf77cf5cb4a4be2e20465cf0a9d6bdab6215a992879be545b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

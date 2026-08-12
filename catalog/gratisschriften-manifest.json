@@ -1,0 +1,820 @@
+{
+  "page_url": "https://www.figu.org/gratisschriften",
+  "fetched_at": "2026-08-12T09:00:20.659655+00:00",
+  "local_directory": "documents/gratisschriften",
+  "pdf_count": 116,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/FIGU_Ueber_die_Lehre_der_Wahrheit.pdf",
+      "filename": "FIGU_Ueber_die_Lehre_der_Wahrheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 6708712,
+      "sha256": "b76eb4fa603520d89fc8da0ea14a97f17cdee537f73172c475d0d603332b88a6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/alle_sieben_gebetsformen_von_nokodemion.pdf",
+      "filename": "alle_sieben_gebetsformen_von_nokodemion.pdf",
+      "status": "skipped_existing",
+      "bytes": 84654,
+      "sha256": "943b0f5da957a4f9b441ca1a7203be3657b4c9a520c35e630db9ea71f4319d28"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/an_alle_menschen-verantwortlichen_und_regierenden_der_erde.pdf",
+      "filename": "an_alle_menschen-verantwortlichen_und_regierenden_der_erde.pdf",
+      "status": "skipped_existing",
+      "bytes": 93464,
+      "sha256": "a95f7acb97d7434c4240221f2831cbaff26764b2d3d383b755de0c6d36354c20"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/and_there_shall_be_peace_on_earth.pdf",
+      "filename": "and_there_shall_be_peace_on_earth.pdf",
+      "status": "skipped_existing",
+      "bytes": 115440,
+      "sha256": "ab246c868778626331fc5286b916cf763704764bf6e7ccd384fd0fc4fa6eabdf"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/auf_dem_weg_zum_erfolg.pdf",
+      "filename": "auf_dem_weg_zum_erfolg.pdf",
+      "status": "skipped_existing",
+      "bytes": 50984,
+      "sha256": "700e100896022e4ba0bba23db8240744d849b1e0c4ad86f37ddd62c8c3667d71"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/aufruf_zu_friedenumfassend_friedlichen_massnahmen.pdf",
+      "filename": "aufruf_zu_friedenumfassend_friedlichen_massnahmen.pdf",
+      "status": "skipped_existing",
+      "bytes": 169565,
+      "sha256": "f991d2a170c5c973333a8e50343c378f86897482a0c79e53bf5965c7a8018576"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/auswirkung_von_guter_und_schlechter_musik.pdf",
+      "filename": "auswirkung_von_guter_und_schlechter_musik.pdf",
+      "status": "skipped_existing",
+      "bytes": 254292,
+      "sha256": "bf7a1c54e555d93a05e0a99f0e78a459819153f07268c1fa5f1b06823145ee5f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/bemerkenswerte_dankbriefe_an_billy.pdf",
+      "filename": "bemerkenswerte_dankbriefe_an_billy.pdf",
+      "status": "skipped_existing",
+      "bytes": 133902,
+      "sha256": "d45be9bf8340433117203c70ab5ccea11ebc0c385ec9f8d9a9aee84a7f678db4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/bestaendiger_frieden_auf_der_erde_ist_moeglich.pdf",
+      "filename": "bestaendiger_frieden_auf_der_erde_ist_moeglich.pdf",
+      "status": "skipped_existing",
+      "bytes": 698786,
+      "sha256": "458bbf409d9ceb2f5e113b13989338b792d30389e2fac8e1794031ff01e1946d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/bewusst_evolutionieren.pdf",
+      "filename": "bewusst_evolutionieren.pdf",
+      "status": "skipped_existing",
+      "bytes": 50751,
+      "sha256": "1258fb6f05cac443ab774cbf88dcbea4d3a035f2fdbf904c6cf326ca764330e1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/bewusst_liebe_wissen_weisheit_und_mitgefuehl_entwickeln_und_anwenden.pdf",
+      "filename": "bewusst_liebe_wissen_weisheit_und_mitgefuehl_entwickeln_und_anwenden.pdf",
+      "status": "skipped_existing",
+      "bytes": 84350,
+      "sha256": "3a6544f91a2e86c1af8fdbd0cef640386989d2adcb648c18560b9af444fe8d2c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/billys_weg.pdf",
+      "filename": "billys_weg.pdf",
+      "status": "skipped_existing",
+      "bytes": 59497,
+      "sha256": "9d1ec37a870d25b9adbd447807c8858382929384e1480728288830850c051f86"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/blick_auf_die_gegenwart_von_2017_und_die.pdf",
+      "filename": "blick_auf_die_gegenwart_von_2017_und_die.pdf",
+      "status": "skipped_existing",
+      "bytes": 375310,
+      "sha256": "6107640cd9723ab4036e64ca7af3b84db8fb64078382d32f6eda17a4e3b352dd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/broschuere_kelch_der_wahrheit.pdf",
+      "filename": "broschuere_kelch_der_wahrheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 161854,
+      "sha256": "785876ced986776cb2929d61365484afcea12510eaf6fa85c03c2814f5f4f345"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/contact_conversation_and_predictions_of_sfath_1948.pdf",
+      "filename": "contact_conversation_and_predictions_of_sfath_1948.pdf",
+      "status": "skipped_existing",
+      "bytes": 225255,
+      "sha256": "fb7fbf2fc9dc609745b78115ac8c6a6f04fb18ed8224c077f371742cb9ef0848"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/das_gute_und_das_boese.pdf",
+      "filename": "das_gute_und_das_boese.pdf",
+      "status": "skipped_existing",
+      "bytes": 92713,
+      "sha256": "4b8362c9b76f7ee0ff53fb87c1e72493aaab8096e91ce32304583340015f99c6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/der_mensch_muss_in_seinem_leben_alles_bejahend_und_bewusst_tun.pdf",
+      "filename": "der_mensch_muss_in_seinem_leben_alles_bejahend_und_bewusst_tun.pdf",
+      "status": "skipped_existing",
+      "bytes": 64265,
+      "sha256": "dbbb497bcba30ffb6a30bd64af5632b7c12194ab3e398583e80ad0d057505677"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/der_mensch_und_das_schicksal_gestern_und_heute.pdf",
+      "filename": "der_mensch_und_das_schicksal_gestern_und_heute.pdf",
+      "status": "skipped_existing",
+      "bytes": 102678,
+      "sha256": "7f3893e661b520ae23ee88320bc33b0b11a39b0ca5cfec7fe2250b2c50387f14"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/der_plejaren_kontakt_fall.pdf",
+      "filename": "der_plejaren_kontakt_fall.pdf",
+      "status": "skipped_existing",
+      "bytes": 1629551,
+      "sha256": "bb4a63d123e9361f1ffcd84dfe6f771e97b4aa6e69ef8d2f8db10aa86a65bf12"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/der_wahre_motor_des_denkens.pdf",
+      "filename": "der_wahre_motor_des_denkens.pdf",
+      "status": "skipped_existing",
+      "bytes": 68996,
+      "sha256": "c97ecf3e73ac9f6b0b9f5870164d0c82d9be49e70d2e2a9db050bbe9b685424c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/des_menschen_macht_durch_seine_gedanken_und_gef.pdf",
+      "filename": "des_menschen_macht_durch_seine_gedanken_und_gef.pdf",
+      "status": "skipped_existing",
+      "bytes": 87503,
+      "sha256": "d0f575d0d07c31b41dc04763495d631ce58e87477c2820b887a0dd8101c35cc2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/desiderata.pdf",
+      "filename": "desiderata.pdf",
+      "status": "skipped_existing",
+      "bytes": 24249,
+      "sha256": "0059388cf8e66780f36989ec88c7e3a254289abbe122c8a0972b77974fc0e885"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_belebung_des_bewussts_lehre-geistes.pdf",
+      "filename": "die_belebung_des_bewussts_lehre-geistes.pdf",
+      "status": "skipped_existing",
+      "bytes": 237413,
+      "sha256": "1acce63f840bb74297478365f7e7d0d5b6c5aa4be2f2d8a3341e62c16f04168c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_entstehung_der_heiligen_buecher_des_christentum_und_islam.pdf",
+      "filename": "die_entstehung_der_heiligen_buecher_des_christentum_und_islam.pdf",
+      "status": "skipped_existing",
+      "bytes": 295303,
+      "sha256": "4f12756c402a872a153c7ae627ddf52a01bad2b7099da269356c5dd4dec27dd4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_eu-diktatur.pdf",
+      "filename": "die_eu-diktatur.pdf",
+      "status": "skipped_existing",
+      "bytes": 653262,
+      "sha256": "a6a2a6b563012320a7ca3182cd19cea173afd9bb46fcffd32dc10b5b1b803bca"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_geisteslehre_.pdf",
+      "filename": "die_geisteslehre_.pdf",
+      "status": "skipped_existing",
+      "bytes": 401475,
+      "sha256": "488f1f649c3c48d0de5cb9a39f8188e843316135f32a496749305be0120a1215"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_lehre-kelch_der_wahrheit-und_allgemein_geisteslehre.pdf",
+      "filename": "die_lehre-kelch_der_wahrheit-und_allgemein_geisteslehre.pdf",
+      "status": "skipped_existing",
+      "bytes": 78929,
+      "sha256": "abf39857cd2b7e50f475287fea1131bb471871c98cb4fdb13c377a437db70c7a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_machenschaften-imperialen_weltmacht_usa.pdf",
+      "filename": "die_machenschaften-imperialen_weltmacht_usa.pdf",
+      "status": "skipped_existing",
+      "bytes": 595889,
+      "sha256": "fc3cfbb2bbaa9fe7bdc429e36871a150e32137e7c2e26890bd33892548024cb6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_ueberbevoelkerung_durch_kriminellen_machenschaften_viele_folgen.pdf",
+      "filename": "die_ueberbevoelkerung_durch_kriminellen_machenschaften_viele_folgen.pdf",
+      "status": "skipped_existing",
+      "bytes": 119056,
+      "sha256": "3bfbb5b1e2f97751c22d33b7eb73ac861c4045456a6470ca18ef23bd2ebd2c96"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_uhr_schlaegt_eben_12_info_1.pdf",
+      "filename": "die_uhr_schlaegt_eben_12_info_1.pdf",
+      "status": "skipped_existing",
+      "bytes": 262855,
+      "sha256": "24063cc44a6be9d6269bc41de0fac87a99d93f184e950a9d37ad3667aebdf654"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_uhr_schlaegt_info_1.pdf",
+      "filename": "die_uhr_schlaegt_info_1.pdf",
+      "status": "skipped_existing",
+      "bytes": 262855,
+      "sha256": "24063cc44a6be9d6269bc41de0fac87a99d93f184e950a9d37ad3667aebdf654"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/die_uhr_schlug_eben_12-info_2.pdf",
+      "filename": "die_uhr_schlug_eben_12-info_2.pdf",
+      "status": "skipped_existing",
+      "bytes": 615376,
+      "sha256": "bf62d43ce968251f9dc1cf790e4a6416fbd321bf53177cc208301ee31f2b78b9"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/dreht_das_falsche_friedens-symbol_auf_den_Kopf.pdf",
+      "filename": "dreht_das_falsche_friedens-symbol_auf_den_Kopf.pdf",
+      "status": "skipped_existing",
+      "bytes": 267782,
+      "sha256": "ea229cfa1684d6b17623945ff903ec9977bcf70d5ce16a115703ede449837244"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ein_annaeherungsversuch_an_den_verein_figu.pdf",
+      "filename": "ein_annaeherungsversuch_an_den_verein_figu.pdf",
+      "status": "skipped_existing",
+      "bytes": 278854,
+      "sha256": "e4fa1ac39886e531e8f0f28f20ecac7f7b830938add0bafe94861754e43543f4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ein_offenes_wort_des_plejaren_ptaah.pdf",
+      "filename": "ein_offenes_wort_des_plejaren_ptaah.pdf",
+      "status": "skipped_existing",
+      "bytes": 111608,
+      "sha256": "044ed7aac7d7bd37d1bdcffb570999452382911378ddba81c9794fe2cfcf4044"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ein_wort_zu_mann_und_frau.pdf",
+      "filename": "ein_wort_zu_mann_und_frau.pdf",
+      "status": "skipped_existing",
+      "bytes": 98990,
+      "sha256": "39c1459373e5e9d7f5f7eea4c203a7fb7648013ccfdce8dda8ca73d872d5f22e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/einfuehrungserklaerung_und_voraussage-sfath_17_februar_1945.pdf",
+      "filename": "einfuehrungserklaerung_und_voraussage-sfath_17_februar_1945.pdf",
+      "status": "skipped_existing",
+      "bytes": 170315,
+      "sha256": "b2a89f2d6ecedcf0398b6874e66460bbc56a172722a83b4643e92a5c7e176e31"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/einige_worte_ueber_die_religioes-sektiererischen_kulte.pdf",
+      "filename": "einige_worte_ueber_die_religioes-sektiererischen_kulte.pdf",
+      "status": "skipped_existing",
+      "bytes": 111666,
+      "sha256": "ea8fb2f9897b8950e312a772a87552f7e81357214be1b2b896c2d21d0a7c1fcd"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/farbenlehre_erklaerung_ptaah-billy.pdf",
+      "filename": "farbenlehre_erklaerung_ptaah-billy.pdf",
+      "status": "skipped_existing",
+      "bytes": 114130,
+      "sha256": "8487e3ef2c4e4258ab419da596776105a72d6e830ace9b41719f00200b18beb8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/feinstofflichkeit_der_empfindungen.pdf",
+      "filename": "feinstofflichkeit_der_empfindungen.pdf",
+      "status": "skipped_existing",
+      "bytes": 65549,
+      "sha256": "1f17796c94e6ba4c12d8ca0f30b561581f9dea4e983000fc226a6456a04ad2c1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/figu_gruppen-figu_groups.pdf",
+      "filename": "figu_gruppen-figu_groups.pdf",
+      "status": "skipped_existing",
+      "bytes": 137940,
+      "sha256": "eef75aa7f5b4bd8f203f453252a9de093f62fa021617f6ae3c7c8710e4dab7c3"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/figu_klimazerstoerung_3.pdf",
+      "filename": "figu_klimazerstoerung_3.pdf",
+      "status": "skipped_existing",
+      "bytes": 136716,
+      "sha256": "f32a84addbf2d5d2d39c716df4e0f1fac2e2f0a7cc7ef16b8c36a22b5ae89104"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/figu_kurz_und_buendig_de_en.pdf",
+      "filename": "figu_kurz_und_buendig_de_en.pdf",
+      "status": "skipped_existing",
+      "bytes": 275403,
+      "sha256": "4c03da3156436b0dd415a0658ed9a008f4525a9289fdf9da8f903182ea71cd79"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/figu_nicht_geschenkt.pdf",
+      "filename": "figu_nicht_geschenkt.pdf",
+      "status": "skipped_existing",
+      "bytes": 157122,
+      "sha256": "9a9a196b489700bfc2eba6b2098493931ecf895e51f689e1219b23b98aba8829"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/figu_voraussagen_und_prophetien_1951_und_1958.pdf",
+      "filename": "figu_voraussagen_und_prophetien_1951_und_1958.pdf",
+      "status": "skipped_existing",
+      "bytes": 218198,
+      "sha256": "369c29d499a41e759d559f08ff543bc48c3cc1d5c93d6d64279c35668f4d093c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/fragen_und_antworten_zu_nokodemion.pdf",
+      "filename": "fragen_und_antworten_zu_nokodemion.pdf",
+      "status": "skipped_existing",
+      "bytes": 316261,
+      "sha256": "dbdbfe2ee113a669173c9b56e7fe18e446a0cf16e0c8eb47812c4075cce32518"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/frieden_freiheit_liebe_und_sicherheit.pdf",
+      "filename": "frieden_freiheit_liebe_und_sicherheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 238383,
+      "sha256": "274bbb42e295739e90f8b17a474e41b1deb5dba65001df8c2369783f74ee16e4"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/fuer_den_naechsten_etwas_tun.pdf",
+      "filename": "fuer_den_naechsten_etwas_tun.pdf",
+      "status": "skipped_existing",
+      "bytes": 51771,
+      "sha256": "778a198da5071696673b31173e317a52d41b9569cf11c3b9a0e5556a402a4616"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/gedanken_um_die_aktive_sterbehilfe.pdf",
+      "filename": "gedanken_um_die_aktive_sterbehilfe.pdf",
+      "status": "skipped_existing",
+      "bytes": 116154,
+      "sha256": "5f907647a529447c75d747d1266d7eea0fab9bd87bf6ae6a08992b749b825081"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/gedanken_zu_sorgen_im_gestern_heute.pdf",
+      "filename": "gedanken_zu_sorgen_im_gestern_heute.pdf",
+      "status": "skipped_existing",
+      "bytes": 58233,
+      "sha256": "0235a11382b5239af9b7b18f0b5e873bbecaccd57321ba4548a06ccca5ddbbf2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/geist.pdf",
+      "filename": "geist.pdf",
+      "status": "skipped_existing",
+      "bytes": 144751,
+      "sha256": "e1cfe3e6d6143c289f477cc9db588a119547fbcbec25a9562a614d2c9ddf8790"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/geist_resp_geistform_und_bew.pdf",
+      "filename": "geist_resp_geistform_und_bew.pdf",
+      "status": "skipped_existing",
+      "bytes": 90385,
+      "sha256": "8943bc426f5071a4667c88cc12886d29a80938c8f716d67b1ae9325ba41c0a6d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/geisteslehre_was_sie_ist_und_was_sie_bewirkt.pdf",
+      "filename": "geisteslehre_was_sie_ist_und_was_sie_bewirkt.pdf",
+      "status": "skipped_existing",
+      "bytes": 275754,
+      "sha256": "65c4255e949caba6829f596b05e76bced6cbb8c051668e2c26b2abdfb757ee9f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/gewichtige_worte_zum_tod.pdf",
+      "filename": "gewichtige_worte_zum_tod.pdf",
+      "status": "skipped_existing",
+      "bytes": 111262,
+      "sha256": "e621cb850f788dd846836f3e3eeb332f4ea90c2c65d7aa004e1c306fe559fbff"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/gleichwertigkeit_gleichberechtigung_gleichheit.pdf",
+      "filename": "gleichwertigkeit_gleichberechtigung_gleichheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 129607,
+      "sha256": "3cf296fd8be3cf4cb18216e7a943c626aec25de9ebcee4a2e82ea6638faf1098"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/gotteswahn_und_gotteswahnkrankheit.pdf",
+      "filename": "gotteswahn_und_gotteswahnkrankheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 676156,
+      "sha256": "9d22e99753a03cf97e8f604ed174fea680330a3699d8286e23f3267833a1b230"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/grundregeln_des_menschen.pdf",
+      "filename": "grundregeln_des_menschen.pdf",
+      "status": "skipped_existing",
+      "bytes": 97367,
+      "sha256": "4c034d57e57546a9c687e62480b9790436947023001fcd566d3e7e8b981fd074"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/hass_macht_den_menschen_zum_unmenschen.pdf",
+      "filename": "hass_macht_den_menschen_zum_unmenschen.pdf",
+      "status": "skipped_existing",
+      "bytes": 56862,
+      "sha256": "8fa47a5728f6bad2323605d46621bb37af3e2ae6ad8039391b548bcec4db3b1b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ihr_seid_ja_auch_nur_eine_sekte.pdf",
+      "filename": "ihr_seid_ja_auch_nur_eine_sekte.pdf",
+      "status": "skipped_existing",
+      "bytes": 275061,
+      "sha256": "5f7ab8f7aa97b9d0a23b299c34178a5ecd8a9eb449b63cf10d0c5d1f187f5478"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ihr_selbst_tragt_die_verantwortung.pdf",
+      "filename": "ihr_selbst_tragt_die_verantwortung.pdf",
+      "status": "skipped_existing",
+      "bytes": 64220,
+      "sha256": "76476f32b3995f1a6892a6a168384d51371a35a3a639894ed0ea1c20b058469a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/info_3-9.pdf",
+      "filename": "info_3-9.pdf",
+      "status": "skipped_existing",
+      "bytes": 362797,
+      "sha256": "f83bc93ea447769508c1256e8cd9d4cb6fb5aedb4b05de49d53fb52b0075ba97"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/insekten_spinnen_und_ihre_wichtige_funktion.pdf",
+      "filename": "insekten_spinnen_und_ihre_wichtige_funktion.pdf",
+      "status": "skipped_existing",
+      "bytes": 80617,
+      "sha256": "4dc7ddadd22513da01784d6a8237a7ee919cdc67fb1aabffd59ed78984b16f89"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ist_die_kerngruppe_der_figu_eine.pdf",
+      "filename": "ist_die_kerngruppe_der_figu_eine.pdf",
+      "status": "skipped_existing",
+      "bytes": 139738,
+      "sha256": "d0dd0500dd185467001dab8a60ab05463730f2948e8092984143fbac286d608f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/kontaktgespraech_und_voraussagen_von_sfath__1948.pdf",
+      "filename": "kontaktgespraech_und_voraussagen_von_sfath__1948.pdf",
+      "status": "skipped_existing",
+      "bytes": 263404,
+      "sha256": "5a869e3643594223d5c70ba5535f8e2b4e05eb1b597b2d665f4f56c85e9b7163"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/kontaktgespraechsauszug_und_voraussagen_vom_5_mai_1946.pdf",
+      "filename": "kontaktgespraechsauszug_und_voraussagen_vom_5_mai_1946.pdf",
+      "status": "skipped_existing",
+      "bytes": 1739552,
+      "sha256": "8e4411330b5c20785ea97e33e3eaa809e4b8e886c26eaa5692f16542ae98beff"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/kurze_beschreibung_der_mission.pdf",
+      "filename": "kurze_beschreibung_der_mission.pdf",
+      "status": "skipped_existing",
+      "bytes": 254434,
+      "sha256": "b1fca7a6ee3e4b3339a67673f4d37c741bc8ac31172a1bdeafaa6783973a9df1"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/leben_und_tod_sind_untrennbar_miteinander_verbunden.pdf",
+      "filename": "leben_und_tod_sind_untrennbar_miteinander_verbunden.pdf",
+      "status": "skipped_existing",
+      "bytes": 49007,
+      "sha256": "92a7a9079727372c927c977a776d0fe3801d682716c37793b500c6fa5e871957"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/leiter_und_fuehrer_der_figu.pdf",
+      "filename": "leiter_und_fuehrer_der_figu.pdf",
+      "status": "skipped_existing",
+      "bytes": 61867,
+      "sha256": "e9b574f640f3593205aa4e93443bd88522e8c80f67a3f8f4b5134dff39c6c712"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/meditation_ueber_den_tod_ist_wichtig.pdf",
+      "filename": "meditation_ueber_den_tod_ist_wichtig.pdf",
+      "status": "skipped_existing",
+      "bytes": 92117,
+      "sha256": "82715413677c8a923810d5177737fc3877e37799a64316075e437b89caef6b43"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/meditaton_und_das_leben.pdf",
+      "filename": "meditaton_und_das_leben.pdf",
+      "status": "skipped_existing",
+      "bytes": 127148,
+      "sha256": "de54fdfe34c37016045cb826eddb7cf690d31a8fa0ff645bddca2090cd82cb56"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/mensch_der_erde_es_ist_fuer_dich_dringend_zeit.pdf",
+      "filename": "mensch_der_erde_es_ist_fuer_dich_dringend_zeit.pdf",
+      "status": "skipped_existing",
+      "bytes": 76007,
+      "sha256": "f7d31207e2187df7d287f512c1a73c675f61a54537fc1d996a29684975bf2710"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/mensch_du_bist_ein_schoepferisches_wesen.pdf",
+      "filename": "mensch_du_bist_ein_schoepferisches_wesen.pdf",
+      "status": "skipped_existing",
+      "bytes": 66802,
+      "sha256": "ab974dfcb9812992d969e25a9401b69d3da763ed42c8110e8c069b1a2c5b7484"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/mensch_und_menschsein.pdf",
+      "filename": "mensch_und_menschsein.pdf",
+      "status": "skipped_existing",
+      "bytes": 58381,
+      "sha256": "519de266a717dc9e87ac9f07fb30997202ee69fa9b436b9bdbe479f4c7cc5973"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/menschliche_verkommenheit.pdf",
+      "filename": "menschliche_verkommenheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 76528,
+      "sha256": "2eb8c9d6be68bfdddba8ca95c79ee0ad7472c9ea5d48caa1ce8592519f313017"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/mobbing-schikane.pdf",
+      "filename": "mobbing-schikane.pdf",
+      "status": "skipped_existing",
+      "bytes": 135140,
+      "sha256": "21e666bf842e0f878b36f1c4794dc7a7726360590cec14e501106e5b8049b1c6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/moral-tugenden.pdf",
+      "filename": "moral-tugenden.pdf",
+      "status": "skipped_existing",
+      "bytes": 59963,
+      "sha256": "9442757170af600ddd7e4644718118bdb8c051c1d265b5007bb04cb447d9522a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/nokodemion.pdf",
+      "filename": "nokodemion.pdf",
+      "status": "skipped_existing",
+      "bytes": 65408,
+      "sha256": "389fb27688dabc6be765c4183ed39cb4bfe576890d4142b5f48f5280b1b9e573"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ohne_arbeit_oder_sonstige_wertvolle_taetigkeit_vargammeln_die_menschen.pdf",
+      "filename": "ohne_arbeit_oder_sonstige_wertvolle_taetigkeit_vargammeln_die_menschen.pdf",
+      "status": "skipped_existing",
+      "bytes": 69614,
+      "sha256": "b6a4a0e6c7dcd8f38942428d7cbafb39bacca500ee0666fa4b767b27336a5057"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/partnerschaftsvorstellungen.pdf",
+      "filename": "partnerschaftsvorstellungen.pdf",
+      "status": "skipped_existing",
+      "bytes": 53944,
+      "sha256": "7f0b76ceaa5bac9f7e1ca48e70f8929f3d9f8c5968c02dffdd4a80ce640e1867"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/philosophie_des_lebens.pdf",
+      "filename": "philosophie_des_lebens.pdf",
+      "status": "skipped_existing",
+      "bytes": 237080,
+      "sha256": "8ce71721009c0643803e612fed5b1b06a7de320b9b248330a3ef1b94e241ad3d"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ptaahs_worte.pdf",
+      "filename": "ptaahs_worte.pdf",
+      "status": "skipped_existing",
+      "bytes": 31162,
+      "sha256": "c17eef8d55562a4eee9261eb325716854eca5dbbb324858c58af5202f3b6e233"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/reichtum_der_gewaltlosigkeittiefgreifende_geisteslehreauslegungen.pdf",
+      "filename": "reichtum_der_gewaltlosigkeittiefgreifende_geisteslehreauslegungen.pdf",
+      "status": "skipped_existing",
+      "bytes": 102183,
+      "sha256": "2d0f304b26577b0d01eb7e2a8ce0743ec566fb28172a37c366f75b4a5e1d672e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/sapere_aude.pdf",
+      "filename": "sapere_aude.pdf",
+      "status": "skipped_existing",
+      "bytes": 34180,
+      "sha256": "98e21bf4e3ab8bf26d93ec49dde326433a1e0eafc4033e1d82d84f3591cfa7fb"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/schaedliche_computerspiele_spielfilme_und_theaterstuecke_usw.pdf",
+      "filename": "schaedliche_computerspiele_spielfilme_und_theaterstuecke_usw.pdf",
+      "status": "skipped_existing",
+      "bytes": 96077,
+      "sha256": "e37b25e5260a497812061e545eb3f2c29ae5a3f4ddbcd14022ce4b7924195aa2"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/schikane_resp_mobbing.pdf",
+      "filename": "schikane_resp_mobbing.pdf",
+      "status": "skipped_existing",
+      "bytes": 95312,
+      "sha256": "ee2f3a710bbf66983b8aaf16d70711be50897eafa2f68db61c000e908169bc82"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/sieben_wertvolle_schritte_der_meditation.pdf",
+      "filename": "sieben_wertvolle_schritte_der_meditation.pdf",
+      "status": "skipped_existing",
+      "bytes": 66247,
+      "sha256": "1b4e90f5a92bf01bf54efde7c26873de181561d5d0deb92468220f1a190ab34f"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/sieger_und_verlierer.pdf",
+      "filename": "sieger_und_verlierer.pdf",
+      "status": "skipped_existing",
+      "bytes": 85663,
+      "sha256": "a2533b72f6b502e6eb102fe6027ac09416d6085a42e3c3b52e81d065c563b8ec"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/stellung_billy_frau_mitgl.pdf",
+      "filename": "stellung_billy_frau_mitgl.pdf",
+      "status": "skipped_existing",
+      "bytes": 173918,
+      "sha256": "9ea4da3ce28ff537ad6e8e065348d5a483f755280c31202d26004cf19b7ebd7c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/stumme_andacht.pdf",
+      "filename": "stumme_andacht.pdf",
+      "status": "skipped_existing",
+      "bytes": 44090,
+      "sha256": "b7d821d57e45b2bbbe035235840307a4da19c8fb2f93981f7398cba46476b246"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/things_to_come.pdf",
+      "filename": "things_to_come.pdf",
+      "status": "skipped_existing",
+      "bytes": 746207,
+      "sha256": "4c5997f664d9e6253f10152ada95dd8eb44134761f8cf2c4cfa65afcedf96eb8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ueber_die_auswuechse_der_ueberbevoelkerung.pdf",
+      "filename": "ueber_die_auswuechse_der_ueberbevoelkerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 129322,
+      "sha256": "f2a1ca2a77f1f308e5c10b5789d3352e7ebe4818ae29fa28d903c471362f7102"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/umweltzerstoerung_als_folge-ueberbevoelkerung.pdf",
+      "filename": "umweltzerstoerung_als_folge-ueberbevoelkerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 390316,
+      "sha256": "35ab69d4cb53352247ada36f561024bcb20fd4097d111f9e16fb84d26749ec77"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/und_es_sei_frieden_auf_erden.pdf",
+      "filename": "und_es_sei_frieden_auf_erden.pdf",
+      "status": "skipped_existing",
+      "bytes": 96426,
+      "sha256": "e3205378916a9f5fa20df279cb9b3d64ede847e46a8abb79b73dd8933ffac921"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/ungeduld_und_unzufriedenheit.pdf",
+      "filename": "ungeduld_und_unzufriedenheit.pdf",
+      "status": "skipped_existing",
+      "bytes": 70449,
+      "sha256": "44a491d12dd7e87dc6f92504f0333c6dae2452f99e771d3612f3091c2e4c8056"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/unterschiede_zwischen_mann_und_frau_unterschiede.pdf",
+      "filename": "unterschiede_zwischen_mann_und_frau_unterschiede.pdf",
+      "status": "skipped_existing",
+      "bytes": 73041,
+      "sha256": "fde71a8edbc8c6f0ed957b41671009e1027c653dd8a189ca5d9944e8fea2c2d7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/voraussage_von_hilak.pdf",
+      "filename": "voraussage_von_hilak.pdf",
+      "status": "skipped_existing",
+      "bytes": 102203,
+      "sha256": "26d33b05e8927f2473cc2ad8c0e75a41ec082bb138467a790c2eae40386c2875"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/waffen_falsche_erziehung_toeten_krieg.pdf",
+      "filename": "waffen_falsche_erziehung_toeten_krieg.pdf",
+      "status": "skipped_existing",
+      "bytes": 58996,
+      "sha256": "4cab0eb73581daf63e7a3331368b5077bf65dde886cb7d799d2c901e830defa5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/wahrsagen_sterndeutung_hellsehenselbstverwirklichung.pdf",
+      "filename": "wahrsagen_sterndeutung_hellsehenselbstverwirklichung.pdf",
+      "status": "skipped_existing",
+      "bytes": 89795,
+      "sha256": "17ee1c302bc92ef8413b2c66c18d4229ca8f2876c0d15931b99f98d5fbb8d6e5"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/warnung_an_alle_regierungen_europas.pdf",
+      "filename": "warnung_an_alle_regierungen_europas.pdf",
+      "status": "skipped_existing",
+      "bytes": 102739,
+      "sha256": "84ae29108f9e021e77c8d830800858d00107bdfcb012776b02e2a7c7916622ec"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/warum_der_billy-meier-fall_kein_schwindel_ist.pdf",
+      "filename": "warum_der_billy-meier-fall_kein_schwindel_ist.pdf",
+      "status": "skipped_existing",
+      "bytes": 74001,
+      "sha256": "c5edf4b81e740635df847a87886fe5c97e5462cad04a0731a02e680a69561529"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/was_der_mensch_sucht.pdf",
+      "filename": "was_der_mensch_sucht.pdf",
+      "status": "skipped_existing",
+      "bytes": 43967,
+      "sha256": "17ff9f717c5a27bbcc172cce3cf0a1faf8d5a4566d1cd1c3a02c1cde699f58e6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/was_die_plejaren_den_erdenmenschen_wuenschen.pdf",
+      "filename": "was_die_plejaren_den_erdenmenschen_wuenschen.pdf",
+      "status": "skipped_existing",
+      "bytes": 62642,
+      "sha256": "96895bdbfa317d8b4848f6f97dbadab2256db0b3df2ce5d27af43d70a835d56a"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/was_die_zukunft_bringt.pdf",
+      "filename": "was_die_zukunft_bringt.pdf",
+      "status": "skipped_existing",
+      "bytes": 60152,
+      "sha256": "f09710db40d7a9b0edd0043bb6a3eea70122181fb926c516aacf9fc44b5171a6"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/was_fuer_das_dritte_jahrtausend.pdf",
+      "filename": "was_fuer_das_dritte_jahrtausend.pdf",
+      "status": "skipped_existing",
+      "bytes": 70102,
+      "sha256": "21ab07baa37f3151e9cada98df38d21459a21a78481f1da47a64d38adc0b2d1b"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/was_ist_die_wahre_selbstliebe_und_was_ist_die_schedliche_narzisstische_eigenliebe.pdf",
+      "filename": "was_ist_die_wahre_selbstliebe_und_was_ist_die_schedliche_narzisstische_eigenliebe.pdf",
+      "status": "skipped_existing",
+      "bytes": 112699,
+      "sha256": "5f0b3485585f11874bdfb3cff4911176d42b4901574c509512c8b9e561c96664"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/wenn_der_mensch_ungluecklich_und_unzufrieden_ist.pdf",
+      "filename": "wenn_der_mensch_ungluecklich_und_unzufrieden_ist.pdf",
+      "status": "skipped_existing",
+      "bytes": 92220,
+      "sha256": "37382bb218883a95502f04b6ef18c17969b66badf14fb660e8bca861b9e82438"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/weshalb_ist_es_fuer_uns_so_wichtig.pdf",
+      "filename": "weshalb_ist_es_fuer_uns_so_wichtig.pdf",
+      "status": "skipped_existing",
+      "bytes": 59719,
+      "sha256": "e638aa4892623d51b74a21683bd6215753bbdcb2705a131acdf81f5377a6ed2e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/weshalb_ist_es_fuer_uns_so_wichtig_de-en.pdf",
+      "filename": "weshalb_ist_es_fuer_uns_so_wichtig_de-en.pdf",
+      "status": "skipped_existing",
+      "bytes": 98664,
+      "sha256": "bc2274cb6a7b43f976be6930084ac244727f6b8937aa42f0ed9ace78152a4f16"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/wichtiges_ueber_gehirnerschuetterungen_und_suizid.pdf",
+      "filename": "wichtiges_ueber_gehirnerschuetterungen_und_suizid.pdf",
+      "status": "skipped_existing",
+      "bytes": 2795081,
+      "sha256": "ff1bea318d94d5e8e16891fd58898aa987d57d69f2f699fe206e05777c5d1366"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/wir_sind_nicht_allein_in_den_weiten_des_alls.pdf",
+      "filename": "wir_sind_nicht_allein_in_den_weiten_des_alls.pdf",
+      "status": "skipped_existing",
+      "bytes": 168308,
+      "sha256": "448de20e4f573762b063ccb7c235b199e44d3c59464f52fd590c63447750b823"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/woran_ein_mensch_als_psychpath_zu_erkennen_ist.pdf",
+      "filename": "woran_ein_mensch_als_psychpath_zu_erkennen_ist.pdf",
+      "status": "skipped_existing",
+      "bytes": 95821,
+      "sha256": "5fcbde78907517edd48de64397f5d47cb290aac617de018392e4dea5e4659aab"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/worte_ueber_die_sektenkulte.pdf",
+      "filename": "worte_ueber_die_sektenkulte.pdf",
+      "status": "skipped_existing",
+      "bytes": 110615,
+      "sha256": "968e9c01df328cc0934291f40cd0669cf3338f1ac234460fde536642bdb023b8"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/wut_und_zorn.pdf",
+      "filename": "wut_und_zorn.pdf",
+      "status": "skipped_existing",
+      "bytes": 66144,
+      "sha256": "70a3c1628a59ee9a673e4011ba6a5e271e95033053dcaca5cf886340e1fe32c0"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/zehn_verblendete_wahnvorstellungen-nutzen_des_krieges.pdf",
+      "filename": "zehn_verblendete_wahnvorstellungen-nutzen_des_krieges.pdf",
+      "status": "skipped_existing",
+      "bytes": 322021,
+      "sha256": "789bfcd3742833864fd1aee57ac566e8bc02c916f3e19f23d4e9024c4194ec2e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

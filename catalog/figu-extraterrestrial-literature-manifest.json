@@ -1,0 +1,29 @@
+{
+  "page_url": "https://www.figu.org/literatur-erdfremde",
+  "fetched_at": "2026-08-12T09:00:21.246633+00:00",
+  "local_directory": "documents/figu-extraterrestrial-literature",
+  "pdf_count": 3,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_gratisschriften/der_plejaren_kontakt_fall.pdf",
+      "filename": "der_plejaren_kontakt_fall.pdf",
+      "status": "skipped_existing",
+      "bytes": 1629551,
+      "sha256": "bb4a63d123e9361f1ffcd84dfe6f771e97b4aa6e69ef8d2f8db10aa86a65bf12"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

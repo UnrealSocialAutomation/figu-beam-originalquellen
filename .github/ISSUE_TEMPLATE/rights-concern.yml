@@ -1,0 +1,18 @@
+name: Rights concern
+description: Report a copyright, attribution, or redistribution concern
+title: "Rights concern: "
+labels: [rights]
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Repository path or URL
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern and requested action
+      description: Provide the exact source and explain whether the file should be removed, corrected, or changed to link-only.
+    validations:
+      required: true

@@ -1,0 +1,64 @@
+{
+  "page_url": "https://www.figu.org/offene-worte",
+  "fetched_at": "2026-08-12T09:00:19.919996+00:00",
+  "local_directory": "documents/figu-open-words",
+  "pdf_count": 8,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_offeneworte/figu_offene_worte_der_wahrheit_und_zeit_006.pdf",
+      "filename": "figu_offene_worte_der_wahrheit_und_zeit_006.pdf",
+      "status": "skipped_existing",
+      "bytes": 1192123,
+      "sha256": "b2dfba57fb047e1226af24b585cca1a048da032eed762649437bbd7399f77c96"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offeneworte/figu_offene_worte_der_wahrheit_und_zeit_005.pdf",
+      "filename": "figu_offene_worte_der_wahrheit_und_zeit_005.pdf",
+      "status": "skipped_existing",
+      "bytes": 579171,
+      "sha256": "59abf85ca5a4bf018b08e0746f96f3ee9905783580f0a4cf4114ddf87edc93ce"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offeneworte/figu_offene_worte_der_wahrheit_und_zeit_004.pdf",
+      "filename": "figu_offene_worte_der_wahrheit_und_zeit_004.pdf",
+      "status": "skipped_existing",
+      "bytes": 684588,
+      "sha256": "209bee7c51c3fb1f3dd344011793c71a3e2445ccc271fc2ed87c2c1849eca629"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offeneworte/figu_offene_worte_der_wahrheit_und_zeit_003.pdf",
+      "filename": "figu_offene_worte_der_wahrheit_und_zeit_003.pdf",
+      "status": "skipped_existing",
+      "bytes": 346748,
+      "sha256": "99b696fa49f54fa454ed626da426a619a86f30adf77586ba8239c68f860101d7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offeneworte/figu_offene_worte_der_wahrheit_und_zeit_002.pdf",
+      "filename": "figu_offene_worte_der_wahrheit_und_zeit_002.pdf",
+      "status": "skipped_existing",
+      "bytes": 159356,
+      "sha256": "f9d7ec0003ef64b22cc75cafd3491468945c5113e7a4ba5d64495856706b62ca"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_offeneworte/figu_offene_worte_der_wahrheit_und_zeit_001.pdf",
+      "filename": "figu_offene_worte_der_wahrheit_und_zeit_001.pdf",
+      "status": "skipped_existing",
+      "bytes": 216398,
+      "sha256": "af93ce4507c5d3d1efb7996e96e008eed66f64dcb5ab69c040df9ef1da6ac23e"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

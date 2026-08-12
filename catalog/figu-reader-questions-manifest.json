@@ -1,0 +1,43 @@
+{
+  "page_url": "https://www.figu.org/leserfragen",
+  "fetched_at": "2026-08-12T09:00:19.731107+00:00",
+  "local_directory": "documents/figu-reader-questions",
+  "pdf_count": 5,
+  "files": [
+    {
+      "url": "https://www.figu.org/files/figu_leserfragen/figu_leserfragen-beantwortung_003.pdf",
+      "filename": "figu_leserfragen-beantwortung_003.pdf",
+      "status": "skipped_existing",
+      "bytes": 518407,
+      "sha256": "f5e9fd8bbb15f32f3020daee9fe75ce4421b782f5f66aca5ac1d92e01a5efd42"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leserfragen/figu_leserfragen-beantwortung_002.pdf",
+      "filename": "figu_leserfragen-beantwortung_002.pdf",
+      "status": "skipped_existing",
+      "bytes": 340816,
+      "sha256": "4008b2d8dc53cc2751789f84127d4e3d6cc4b7b57a756a31c9f3225013e4da9c"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_leserfragen/figu_leserfragen-beantwortung_001.pdf",
+      "filename": "figu_leserfragen-beantwortung_001.pdf",
+      "status": "skipped_existing",
+      "bytes": 344494,
+      "sha256": "c6133ae273734130a134ee3d2b923b63f851d15cd26ff41863cd8597eedd94ab"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/impressum.pdf",
+      "filename": "impressum.pdf",
+      "status": "skipped_existing",
+      "bytes": 429275,
+      "sha256": "b243a7712d8226ec4a1251317c3bfb13da2004e469bb337afd63410e0f860ab7"
+    },
+    {
+      "url": "https://www.figu.org/files/figu_diverses/figu_datenschutzerklaerung.pdf",
+      "filename": "figu_datenschutzerklaerung.pdf",
+      "status": "skipped_existing",
+      "bytes": 511731,
+      "sha256": "7db0a757747d4d9ed194e69731098c35b2b94d2e058c7da24db8c9b5281fb763"
+    }
+  ]
+}

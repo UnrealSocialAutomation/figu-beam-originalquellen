@@ -1,0 +1,19 @@
+name: New source
+description: Suggest an official FIGU or BEAM source URL
+title: "New source: "
+labels: [source]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Original URL
+      placeholder: https://www.figu.org/...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be added?
+      description: Include title, author, category, language, and retrieval date when known.
+    validations:
+      required: true
