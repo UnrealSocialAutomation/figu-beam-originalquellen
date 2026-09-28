@@ -75,7 +75,7 @@ class TestCommunityBundle(unittest.TestCase):
             }
             self.assertEqual(
                 bundle_files,
-                {"app.py", "requirements.txt", "catalog/documents.json"},
+                {"app.py", "app_theme.py", "requirements.txt", "catalog/documents.json"},
             )
             exported = json.loads((output_dir / "catalog" / "documents.json").read_text(encoding="utf-8"))
             self.assertEqual(len(exported), 1)

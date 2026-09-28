@@ -16,6 +16,7 @@ python scripts/build_community_bundle.py
 The default output is `dist/community-cloud/`. It contains only:
 
 - `app.py`
+- `app_theme.py` (the same stylesheet used by the local app)
 - `requirements.txt` with the Streamlit PDF viewer extra
 - `catalog/documents.json` with allowlisted descriptive metadata, rights status,
   and original-source URLs

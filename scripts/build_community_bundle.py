@@ -28,7 +28,7 @@ PUBLIC_FIELDS = (
     "source_host",
     "rights_status",
 )
-EXPECTED_FILES = {"app.py", "requirements.txt", "catalog/documents.json"}
+EXPECTED_FILES = {"app.py", "app_theme.py", "requirements.txt", "catalog/documents.json"}
 
 
 def is_https_url(value: str) -> bool:
@@ -90,6 +90,7 @@ def build_bundle(catalog_path: Path, output_dir: Path) -> int:
 
     (output_dir / "catalog").mkdir(parents=True, exist_ok=True)
     shutil.copyfile(APP_SOURCE, output_dir / "app.py")
+    shutil.copyfile(ROOT / "app_theme.py", output_dir / "app_theme.py")
     (output_dir / "requirements.txt").write_text(REQUIREMENTS, encoding="utf-8")
     catalog_output = output_dir / "catalog" / "documents.json"
     catalog_output.write_text(
