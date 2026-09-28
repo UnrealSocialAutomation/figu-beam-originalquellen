@@ -4,6 +4,7 @@ Use this checklist before making the repository public or publishing a release.
 
 - [ ] Confirm that every included PDF may be redistributed, or change uncleared files to `link-only`.
 - [ ] Confirm that `CONTENT-LICENSE.md` does not imply rights that have not been granted.
+- [ ] For a Community Cloud release, build the isolated bundle and verify it contains no local PDFs, extracted text, paths, hashes, or FTS database.
 - [ ] Confirm that no credentials, personal data, or local machine paths are present.
 - [ ] Run `python scripts/build_catalog.py`.
 - [ ] Run `python scripts/validate_catalog.py`.

@@ -16,4 +16,5 @@ reports/
 # Generated local search index
 catalog/search-index.sqlite3
 catalog/search-index.sqlite3-*
+dist/
 posts/

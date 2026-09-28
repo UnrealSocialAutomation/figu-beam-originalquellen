@@ -12,6 +12,7 @@ smallest tool that fits the task; all workflows search the same files under
 | One-off, reliable PDF search | `search_pdfs.py` | Yes | `requirements-search.txt` | Exact page-aware review |
 | Repeated searches | SQLite FTS5 | Yes | Build a local index | Many keyword and phrase searches |
 | Scanned/image PDFs | PyMuPDF + OCR | Yes | Tesseract plus search requirements | Pages without an embedded text layer |
+| Public catalog | Streamlit Community Cloud bundle | No | `python scripts/build_community_bundle.py` | Browse metadata and view PDFs from original URLs |
 
 ## Option 1: rga
 
@@ -86,6 +87,21 @@ The default OCR language is `deu+eng`; change it with `--ocr-language`. OCR can
 be significantly slower and may introduce recognition errors. Every result marks
 whether OCR was used, so OCR-derived text should always be checked against the
 original page image.
+
+## Public Streamlit Catalog
+
+The Community Cloud catalog searches document metadata, not extracted PDF text.
+Build its isolated deployment bundle with:
+
+```powershell
+python scripts/build_community_bundle.py
+```
+
+The output under `dist/community-cloud/` contains only `app.py`, `requirements.txt`,
+and an allowlisted `catalog/documents.json`. Its PDF viewer loads the catalog's
+original URL, with separate links to the original PDF and source page. Local PDF
+copies, extracted text, local paths, hashes, and the SQLite FTS index are not bundled.
+See [the Community Cloud deployment guide](community-cloud.md).
 
 ## Quote Review Workflow
 

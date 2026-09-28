@@ -87,6 +87,14 @@ Choose the search variant that fits your workflow:
 See [Search workflows](docs/search-workflows.md) for setup, trade-offs, JSON
 output, OCR, and quote-review guidance.
 
+## Streamlit Community Cloud
+
+Build the isolated public catalog bundle with `python scripts/build_community_bundle.py`.
+It contains the Streamlit app, a metadata-only catalog, and its dependencies; PDF
+viewing and outbound links use the original source URLs. Local PDFs, extracted text,
+and the FTS database are not included. Deploy the bundle from a separate clean GitHub
+repository using Streamlit Community Cloud. See [the deployment guide](docs/community-cloud.md).
+
 ## Updating the catalog
 
 From the repository root:
