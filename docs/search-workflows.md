@@ -72,6 +72,23 @@ and rights status with every result. The generated
 `catalog/search-index.sqlite3` is intentionally ignored by Git and can be
 rebuilt at any time. Use `--limit` while testing or `--ocr` when indexing scans.
 
+## Agent-readable local text cache
+
+Some workspace agents can search ordinary text files but cannot execute the PDF
+search scripts or query SQLite. Export the built index to one Markdown file per
+PDF before delegating corpus research:
+
+```powershell
+python scripts/search_text_index.py --export-markdown
+```
+
+The exporter writes page headings, extracted page text, and source metadata to
+`.agent-readable/`, mirroring paths from `documents/`. This directory is ignored
+by Git because it contains local text extracted from source documents. Rebuild
+the cache after rebuilding the SQLite index. Do not commit or publish the
+generated text files. Agents should search `**/.agent-readable/**/*.md` with
+ignored files included, then cite the original PDF path and page heading.
+
 ## Option 4: OCR for Scanned PDFs
 
 OCR is optional and only needed when a PDF has no usable text layer. Install

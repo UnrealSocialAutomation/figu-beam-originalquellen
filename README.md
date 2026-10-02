@@ -81,6 +81,7 @@ Choose the search variant that fits your workflow:
 - **Fast discovery:** `rga -i -n "frieden" documents/`
 - **Page-aware search:** `python scripts/search_pdfs.py "frieden" documents/`
 - **Repeated searches:** `python scripts/build_search_index.py` followed by `python scripts/search_text_index.py frieden`
+- **Agent-readable PDF text:** `python scripts/search_text_index.py --export-markdown`; agents can search `.agent-readable/` as Markdown, including ignored files
 - **Scanned PDFs:** add `--ocr` to the page-aware search or index build after installing Tesseract
 - **Small local UI:** install `requirements-search.txt`, build the index, then run `streamlit run app.py`
 
