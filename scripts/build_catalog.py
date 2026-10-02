@@ -28,20 +28,23 @@ def main() -> int:
             rows.append(
                 {
                     "filename": filename,
-                    "title": Path(filename).stem.replace("_", " "),
+                    "title": item.get("title") or Path(filename).stem.replace("_", " "),
                     "author": "",
                     "language": "de",
                     "category": manifest_path.stem.removesuffix("-manifest"),
                     "original_url": item["url"],
                     "source_page": source_page,
                     "source_host": urlsplit(item["url"]).netloc,
-                    "rights_status": "unknown",
-                    "license_url": "",
+                    "rights_status": item.get("rights_status", "unknown"),
+                    "license_url": item.get("license_url", ""),
                     "local_path": f"{local_directory}/{filename}",
                     "bytes": item.get("bytes", ""),
                     "sha256": item.get("sha256", ""),
                     "retrieved_at": manifest.get("fetched_at", ""),
-                    "notes": "Verify title page, author, publisher, and redistribution rights.",
+                    "notes": item.get(
+                        "notes",
+                        "Verify title page, author, publisher, and redistribution rights.",
+                    ),
                 }
             )
 
