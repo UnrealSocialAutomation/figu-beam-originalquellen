@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read how the notebook selects spreadsheet entries, composes short videos and tracks delivery by platform.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Workflow · Short Video Automation</title>
+  <link rel="icon" type="image/png" sizes="1024x1024" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html"><img src="./assets/app-icon.png" alt="" width="42" height="42"><span>Short Video<br>Automation</span></a>
+      <nav aria-label="Main navigation"><ul><li><a href="./index.html">Overview</a></li>
+        <li><a href="./workflow.html" aria-current="page">Workflow</a></li>
+        <li><a href="./sources.html">Library</a></li>
+        <li><a href="./tiktok.html">TikTok</a></li></ul></nav>
+      <a class="repo-link" href="https://github.com/Unreal9er/Youtube-Shorts-Automation-Workflow">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap page-head">
+      <p class="eyebrow"><span></span> Workflow</p>
+      <h1>From source text to a finished clip.</h1>
+      <p class="lead">A local Python and Jupyter workflow brings text, background artwork and audio together. YAML settings control rendering and which publishing destinations are enabled.</p>
+    </section>
+    <div class="wrap page-layout section">
+      <div class="reading">
+        <section id="inputs"><h2>1. Prepare text and media</h2><p>Choose an original in the <a href="./sources.html">document library</a> and <a href="./sources.html#quote-draft">prepare a quote draft</a> with its source and page or section. After checking attribution and permission, add the approved text to the <code>Zitat</code> column of the local <code>Zitate.xlsx</code> workbook and assign a unique <code>Zitat-ID</code>. Keep the reference with your editorial records and include the appropriate credit in your post metadata.</p><p>The quote workbook tracks publication dates by platform. The music workbook tracks audio sources and available segments. Supply a background image and check permission to use each image and audio track before posting.</p></section>
+        <section id="render"><h2>2. Render a vertical MP4</h2><p>The notebook selects a passage for each enabled platform, splits longer text into readable parts when configured and prepares a music segment. It can optionally generate speech locally and mix it with music. MoviePy assembles the clip and FFmpeg handles media processing.</p></section>
+        <section id="publish"><h2>3. Send and record</h2><p>The notebook can reuse an existing MP4 for another platform. Each destination uses its own credentials and metadata. The publication record is updated for the individual platform after a successful response.</p></section>
+        <section id="platforms"><h2>Platform integrations</h2>
+          <dl class="platform-list">
+            <div><dt>YouTube Shorts</dt><dd>Uses the YouTube Data API to upload the MP4 with video metadata and the configured visibility.</dd></div>
+            <div><dt>Instagram Reels</dt><dd>Stages the MP4 in configured Cloudflare R2 storage so Instagram can fetch it by URL. The Instagram Graph API creates a Reels container, waits for processing and publishes it.</dd></div>
+            <div><dt>TikTok</dt><dd>Uses the Content Posting API’s Direct Post flow with a local file transfer. TikTok is disabled in the repository configuration. <a href="./tiktok.html">Read about authorization and review status</a>.</dd></div>
+          </dl>
+        </section>
+      </div>
+      <aside class="aside-card"><h2>Project documentation</h2><ul class="resource-list">
+        <li><a href="https://github.com/Unreal9er/Youtube-Shorts-Automation-Workflow#readme">Repository README</a></li>
+        <li><a href="https://github.com/Unreal9er/Youtube-Shorts-Automation-Workflow/blob/main/QUICK_START.md">Audio segmentation quick start</a></li>
+        <li><a href="https://github.com/Unreal9er/Youtube-Shorts-Automation-Workflow/blob/main/docs/TIKTOK_UPLOAD_IMPLEMENTATION.md">TikTok implementation notes</a></li>
+      </ul><p>Run the workflow in your own environment with your own platform configuration.</p></aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./index.html"><img src="./assets/app-icon.png" alt="" width="42" height="42"><span>Short Video<br>Automation</span></a>
+      <nav aria-label="Footer"><ul>
+        <li><a href="./privacy.html">Privacy Policy</a></li>
+        <li><a href="./terms.html">Terms of Service</a></li>
+        <li><a href="https://github.com/Unreal9er/Youtube-Shorts-Automation-Workflow">Repository <span aria-hidden="true">↗</span></a></li>
+      </ul></nav>
+    </div>
+  </footer>
+</body>
+</html>

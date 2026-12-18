@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TikTok OAuth scopes, Direct Post file transfer, and implementation status for the local workflow.">
+  <meta name="theme-color" content="#ffffff">
+  <title>TikTok integration · Short Video Automation</title>
+  <link rel="icon" type="image/png" sizes="1024x1024" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html"><img src="./assets/app-icon.png" alt="" width="42" height="42"><span>Short Video<br>Automation</span></a>
+      <nav aria-label="Main navigation"><ul><li><a href="./index.html">Overview</a></li>
+        <li><a href="./workflow.html">Workflow</a></li>
+        <li><a href="./sources.html">Library</a></li>
+        <li><a href="./tiktok.html" aria-current="page">TikTok</a></li></ul></nav>
+      <a class="repo-link" href="https://github.com/Unreal9er/Youtube-Shorts-Automation-Workflow">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap page-head">
+      <p class="eyebrow"><span></span> Platform integration</p>
+      <h1>TikTok authorization and Direct Post.</h1>
+      <p class="lead">The local notebook can send a rendered MP4 to an authorized TikTok account using the Content Posting API. This website documents that integration. Authorization starts from the local OAuth helper.</p>
+    </section>
+    <div class="wrap page-layout section">
+      <div class="reading">
+        <section id="authorization"><h2>Authorize the local workflow</h2><p>The operator starts the OAuth helper, signs in and grants permissions on TikTok’s website, then pastes the redirected URL into the local terminal. The helper validates the OAuth state, exchanges the authorization code and saves the returned tokens locally. Supported desktop authorization includes a PKCE option.</p></section>
+        <section id="permissions"><h2>Requested permissions</h2><p>The helper currently requests the following scopes by default:</p>
+          <dl class="platform-list">
+            <div><dt><code>video.publish</code></dt><dd>Used by Direct Post to submit the video for publication on the authorized account.</dd></div>
+            <div><dt><code>user.info.basic</code></dt><dd>Requested by the helper. The reviewed implementation uses the creator-info operation in the posting flow and has no separate basic-profile API call.</dd></div>
+            <div><dt><code>video.upload</code></dt><dd>Requested by the helper. The implementation uses Direct Post and has no TikTok inbox or draft-upload flow.</dd></div>
+          </dl>
+        </section>
+        <section id="posting"><h2>How posting works</h2><ol class="timeline">
+          <li>Load the local access token and attempt a refresh when supported and needed.</li>
+          <li>Query creator information and check available visibility, interaction restrictions and video duration limits.</li>
+          <li>Initialize a Direct Post with the caption and configured settings, then transfer the MP4 to TikTok using <code>FILE_UPLOAD</code>.</li>
+          <li>Poll the processing status and report completion, failure or a timeout. Update notebook tracking on success.</li>
+        </ol></section>
+        <section id="status"><h2>Implementation and review status</h2><p>The checked-in configuration disables TikTok. The implementation notes describe mocked API tests and leave live authorization unverified. TikTok restricts posts from unaudited clients to private viewing (<code>SELF_ONLY</code>).</p><p>The notebook uses configured posting options. TikTok’s Direct Post guidelines require a creator-facing export experience with preview, account and setting selection, and express consent before transfer. The reviewed project has no dedicated export screen for that flow. Review the current scope requests and intended use against TikTok’s requirements before submitting.</p></section>
+      </div>
+      <aside class="aside-card"><h2>Further reading</h2><ul class="resource-list">
+        <li><a href="https://github.com/Unreal9er/Youtube-Shorts-Automation-Workflow/blob/main/docs/TIKTOK_UPLOAD_IMPLEMENTATION.md">Repository implementation notes</a></li>
+        <li><a href="https://developers.tiktok.com/docs/en/content-posting-api-get-started">TikTok Direct Post guide</a></li>
+        <li><a href="https://developers.tiktok.com/docs/en/content-sharing-guidelines">TikTok content sharing guidelines</a></li>
+        <li><a href="https://developers.tiktok.com/docs/en/app-review-guidelines">TikTok app review guidelines</a></li>
+      </ul></aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./index.html"><img src="./assets/app-icon.png" alt="" width="42" height="42"><span>Short Video<br>Automation</span></a>
+      <nav aria-label="Footer"><ul>
+        <li><a href="./privacy.html">Privacy Policy</a></li>
+        <li><a href="./terms.html">Terms of Service</a></li>
+        <li><a href="https://github.com/Unreal9er/Youtube-Shorts-Automation-Workflow">Repository <span aria-hidden="true">↗</span></a></li>
+      </ul></nav>
+    </div>
+  </footer>
+</body>
+</html>
